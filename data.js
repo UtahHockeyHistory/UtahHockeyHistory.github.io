@@ -2386,42 +2386,42 @@ window.UHH_DATA = {
  "today": [
   {
    "name": "Utah Mammoth",
-   "category": "Watch",
+   "category": "Pro & semi-pro",
    "meta": "NHL · Salt Lake City",
    "summary": "Utah's NHL team at the Delta Center. Tickets, schedule, and the Dec 31, 2026 Winter Classic at Rice-Eccles.",
    "url": "https://www.nhl.com/utah/"
   },
   {
    "name": "Ogden Mustangs",
-   "category": "Watch",
+   "category": "Pro & semi-pro",
    "meta": "NAHL junior · Ogden",
    "summary": "Tier II junior hockey at the Weber County Ice Sheet; charter team in the NAHL Mountain Division.",
    "url": "https://www.ogdenmustangs.com/usphl"
   },
   {
    "name": "Park City Outliers",
-   "category": "Watch",
+   "category": "Pro & semi-pro",
    "meta": "NCDC junior · Heber City",
    "summary": "Formerly the Utah Outliers, now at Black Rock Event Center.",
    "url": "https://www.pcoutliers.com/news/outliers-end-and-begin-year-at-home"
   },
   {
    "name": "Vernal Oilers",
-   "category": "Watch",
+   "category": "Pro & semi-pro",
    "meta": "NCDC junior · Vernal",
    "summary": "Back-to-back USPHL Premier national champions, moved up to the NCDC.",
    "url": "https://www.vernaloilers.com/news/vernal-oilers-capture-back-to-back-usphl-premier-n"
   },
   {
    "name": "Iron County Yeti",
-   "category": "Watch",
+   "category": "Pro & semi-pro",
    "meta": "USPHL Premier junior · Enoch",
    "summary": "Southern Utah's junior team at KJ's Ice Barn.",
    "url": "https://ironcountyyeti.com/billets/"
   },
   {
    "name": "Salt Lake Ghost Riders",
-   "category": "Watch",
+   "category": "Pro & semi-pro",
    "meta": "USPHL Premier junior · Salt Lake Valley",
    "summary": "New expansion junior team for 2026–27; check the league page for current home rink.",
    "url": "https://usphl.com/usphl-announces-addition-of-salt-lake-ghost-riders-to-west-division/"
@@ -2470,343 +2470,343 @@ window.UHH_DATA = {
   },
   {
    "name": "Utah Junior Grizzlies",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "Travel · Salt Lake Valley",
    "summary": "Wasatch Mountain Amateur Hockey Association travel program.",
    "url": "https://www.utahjuniorgrizzlies.com/news_article/show/53078-tryouts-a-successful-event"
   },
   {
    "name": "Wasatch Renegades",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "Tier I AAA 13U–18U",
    "summary": "Utah's Tier I AAA development program.",
    "url": "https://wasatchrenegades.com/2025-tryouts#registration-link"
   },
   {
    "name": "Utah Lady Grizzlies",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "Girls to 19U Tier I",
    "summary": "Girls travel hockey, including Tier I at 19U.",
    "url": "https://www.utahladygrizzlies.org/"
   },
   {
    "name": "Utah Mammoth Amateur Hockey",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "Learn to Play · Sandy",
    "summary": "NHL Learn to Play, Continue to Play, and Rookie League through the Mammoth.",
    "url": "https://www.utahmammothyouth.com/utah-youth-hockey/"
   },
   {
    "name": "Davis County Youth Hockey",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "Rec & travel · Bountiful",
    "summary": "DC Wind rec hockey and Utah Golden Eagles travel, at South Davis Recreation Center.",
    "url": "https://www.davisyouthhockey.org/"
   },
   {
    "name": "Ogden Jr. Mustangs",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "House & travel · Ogden",
    "summary": "Youth pathway at the Weber County Ice Sheet.",
    "url": "https://jrmustangshockey.com/house-rec-teams/"
   },
   {
    "name": "Park City Ice Miners",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "House & travel · Park City",
    "summary": "Youth hockey at Park City Ice Arena.",
    "url": "https://www.pciceminers.org/"
   },
   {
    "name": "Peaks Youth Hockey League",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "Rec · Provo",
    "summary": "City-run youth league at Peaks Ice Arena, with a new-to-hockey path.",
    "url": "https://www.peaksyouthhockey.org/provo-predators"
   },
   {
    "name": "Utah Olympic Oval Dawgs",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "House & travel · Kearns",
    "summary": "Oval Dawgs and Lady Wildcats at the Utah Olympic Oval.",
    "url": "http://utahovalhockey.hockeyshift.com/about"
   },
   {
    "name": "Cache Valley Jr. Aggies",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "House & travel · North Logan",
    "summary": "Jr. Aggies travel and Eccles Penguins house league.",
    "url": "http://www.cachehockey.com/news"
   },
   {
    "name": "Ashley Valley Raptors",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "House & travel · Vernal",
    "summary": "Learn to Play, house league, and travel in the Uintah Basin.",
    "url": "https://www.avaha.net/program/house-league-6u-8u/20769"
   },
   {
    "name": "Southern Utah Yeti Youth",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "House & travel · Enoch",
    "summary": "Youth programs at KJ's Ice Barn.",
    "url": "https://www.suyeti.com/"
   },
   {
    "name": "Select Health Ice Center",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Sandy · 2 sheets",
    "summary": "Mammoth practice facility: public skate, Learn to Skate, NHL Learn to Play, adult and women's leagues.",
    "url": "https://www.mammothicecenter.com/program-landing-page/adult-league"
   },
   {
    "name": "Salt Lake City Sports Complex",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Salt Lake City · 2 sheets",
    "summary": "Olympic-size rinks: public skate, lessons, youth/adult and sled hockey.",
    "url": "https://www.saltlakecounty.gov/Sports-Complex/"
   },
   {
    "name": "County Ice Center",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Murray",
    "summary": "County rink in Murray Park: public skate, lessons, hockey programs.",
    "url": "https://www.saltlakecounty.gov/county-ice"
   },
   {
    "name": "Cottonwood Heights Ice Arena",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Cottonwood Heights",
    "summary": "Public skating, Learn to Skate, stick & puck, adult league.",
    "url": "https://www.chparksandrecut.gov/ice-arena"
   },
   {
    "name": "Utah Olympic Oval",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Kearns · oval + 2 sheets",
    "summary": "400m oval plus two hockey rinks: public skate, lessons, adult league, speed skating, curling.",
    "url": "https://utaholympiclegacy.org/location/utah-olympic-oval/"
   },
   {
    "name": "Acord Ice Center — closed for repairs",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "West Valley City",
    "summary": "Closed since August 2026 for major cooling-system repairs; check the county page for reopening.",
    "url": "https://www.saltlakecounty.gov/acord-ice"
   },
   {
    "name": "Peaks Ice Arena",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Provo · 2 sheets",
    "summary": "2002 Olympic venue: public skate, youth and adult leagues, sticktime, broomball.",
    "url": "https://www.provo.gov/394/Peaks-Ice-Arena"
   },
   {
    "name": "Weber County Ice Sheet",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Ogden · 2 sheets",
    "summary": "2002 curling venue at Weber State: open skate, lessons, Ogden Hockey League, gear co-op for new players.",
    "url": "https://www.icesheetwcsc.com/"
   },
   {
    "name": "South Davis Recreation Center",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Bountiful",
    "summary": "Public skating, Learn to Skate, stick & puck, senior hockey league.",
    "url": "https://www.southdavisrecreation.gov/ice-rink"
   },
   {
    "name": "George S. Eccles Ice Center",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "North Logan",
    "summary": "Nonprofit rink: public skate, Penguins youth league, adult rec, Utah State hockey.",
    "url": "http://www.ecclesice.com/"
   },
   {
    "name": "Park City Ice Arena",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Park City",
    "summary": "Year-round Olympic sheet: academy from Mini Pucksters to Hockey 4, adult Gold/Silver/Bronze and Ladies leagues, sled hockey.",
    "url": "https://www.parkcity.gov/ice-arena"
   },
   {
    "name": "Western Park Ice Rink",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Vernal · seasonal",
    "summary": "Seasonal indoor rink, home of the Vernal Oilers.",
    "url": "https://www.westernpark.org/general-7"
   },
   {
    "name": "KJ's Ice Barn",
-   "category": "Rinks",
+   "category": "Venues & rinks",
    "meta": "Enoch",
    "summary": "Southern Utah's rink: public skate, learn to skate/hockey, adult league, Yeti junior hockey.",
    "url": "https://kjsicebarn.org/"
   },
   {
    "name": "NHL Learn to Play — Utah Mammoth",
-   "category": "Learn to play",
+   "category": "Community rec & learn to play",
    "meta": "Beginners · Sandy",
    "summary": "Eight-week beginner program with a full gear set to keep.",
    "url": "https://www.learntoplay.nhl.com/locations/utah-mammoth"
   },
   {
    "name": "Mammoth Street Hockey",
-   "category": "Learn to play",
+   "category": "Community rec & learn to play",
    "meta": "No ice needed · statewide",
    "summary": "Street hockey clinics and leagues across Utah — the zero-barrier entry.",
    "url": "https://www.utahmammothyouth.com/street-hockey-registration/"
   },
   {
    "name": "USA Hockey Try Hockey For Free",
-   "category": "Learn to play",
+   "category": "Community rec & learn to play",
    "meta": "Beginners · find a rink",
    "summary": "National free-try days with loaner gear; find a Utah rink by ZIP.",
    "url": "https://www.usahockey.com/comeplayyouthhockey"
   },
   {
    "name": "Utah Hockey League",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Adult rec · Salt Lake area",
    "summary": "Adult divisions across Salt Lake-area rinks, with free-agent intake.",
    "url": "https://www.chparksandrecut.gov/adult-hockey-league"
   },
   {
    "name": "Park City Hockey League",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Adult · Park City",
    "summary": "Gold, Silver, Bronze, and Ladies leagues.",
    "url": "https://www.parkcity.gov/explore/ice_arena/park_city_hockey_league/index.php"
   },
   {
    "name": "Utah Women's Hockey Association",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Women · statewide",
    "summary": "Wasatch Wings (est. 1996), Ice Vixen, Logan Freeze, Silver Queens, Howl, Black Diamonds, Valkyrie — via the UAHA directory.",
    "url": "https://www.utah-hockey.com/organizations"
   },
   {
    "name": "National Ability Center Sled Hockey",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Sled/adaptive · Park City",
    "summary": "Ages 4+, sleds and gear provided, with competitive progression.",
    "url": "https://nationalabilitycenter.org/program/sled-hockey-in-park-city-utah/"
   },
   {
    "name": "Gallivan Center Ice Rink",
-   "category": "Outdoor",
+   "category": "Venues & rinks",
    "meta": "Salt Lake City · seasonal",
    "summary": "Downtown outdoor rink, walk-up skating and rentals.",
    "url": "https://thegallivancenter.com/ice-rink/"
   },
   {
    "name": "Millcreek Common Skate Loop",
-   "category": "Outdoor",
+   "category": "Venues & rinks",
    "meta": "Millcreek · seasonal",
    "summary": "Utah's largest outdoor rink and loop, with beginner classes.",
    "url": "https://millcreekcommon.org/"
   },
   {
    "name": "Herriman Ice Ribbon",
-   "category": "Outdoor",
+   "category": "Venues & rinks",
    "meta": "Herriman · seasonal",
    "summary": "Winding outdoor ribbon with reserved sessions.",
    "url": "https://www.herriman.org/ice-ribbon/"
   },
   {
    "name": "Bountiful Ice Ribbon",
-   "category": "Outdoor",
+   "category": "Venues & rinks",
    "meta": "Bountiful · seasonal",
    "summary": "Outdoor ribbon at Town Square (skating only, no hockey).",
    "url": "https://www.southdavisrecreation.gov/bountiful-ice-ribbon"
   },
   {
    "name": "Midway Ice Rink",
-   "category": "Outdoor",
+   "category": "Venues & rinks",
    "meta": "Midway · seasonal",
    "summary": "Town Square outdoor rink with warming hut, rentals, and lessons.",
    "url": "https://midwayicerink.com/"
   },
   {
    "name": "Carbon County Ice Pond",
-   "category": "Outdoor",
+   "category": "Venues & rinks",
    "meta": "Price · weather permitting",
    "summary": "Free natural pond at the fairgrounds when it's cold enough; call ahead for conditions.",
    "url": "https://www.carbon.utah.gov/amenity/carbon-county-events-center/"
   },
   {
    "name": "Wasatch Wild",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "Travel · Provo",
    "summary": "Provo's travel club at Peaks Ice Arena, 10U–18U; UAHA-approved.",
    "url": "https://www.utah-hockey.com/organizations"
   },
   {
    "name": "Salt Lake Effect",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "AAU travel · Salt Lake Valley",
    "summary": "AAU-affiliated travel program (not USA Hockey/UAHA) playing NAPHL; compare affiliation, cost, and pathway before signing.",
    "url": "https://www.facebook.com/groups/1735701673533080"
   },
   {
    "name": "Utah Avangard",
-   "category": "Youth & travel",
+   "category": "Youth travel & tier (USA/AAU)",
    "meta": "AAU · Salt Lake City",
    "summary": "New AAU program launching a 16U team for 2026–27, seeking UAHA/USA Hockey affiliation.",
    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ttVhgAUboYpNCG7TfqnAa9f4hm5MyBCgXoexCtihR5Z9eNq2ZC4obNkHUnSko3Dxl&id=61590210764772"
   },
   {
    "name": "Bountiful Senior Hockey League",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Adult · Bountiful",
    "summary": "UAHA-approved adult league at South Davis Recreation Center.",
    "url": "https://www.utah-hockey.com/organizations"
   },
   {
    "name": "Northern Utah Senior Hockey League",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Adult · Logan",
    "summary": "UAHA-approved adult league in Cache Valley.",
    "url": "https://www.utah-hockey.com/organizations"
   },
   {
    "name": "Ogden Hockey League",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Adult 18+ · Ogden",
    "summary": "Rookie-friendly adult league at the Weber County Ice Sheet, with a gear co-op for new players.",
    "url": "https://www.icesheetwcsc.com/ice-hockey"
   },
   {
    "name": "Olympic Oval Adult Hockey League",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Adult · Kearns",
    "summary": "UAHA-approved adult league at the Utah Olympic Oval.",
    "url": "https://www.utah-hockey.com/organizations"
   },
   {
    "name": "Southern Utah Yeti Adult",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Adult · Enoch",
    "summary": "Adult league at KJ's Ice Barn.",
    "url": "https://www.suyeti.com/"
   },
   {
    "name": "Utah Mammoths Adult League",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Adult · Sandy",
    "summary": "A–D, Women's, and Beginner divisions at Select Health Ice Center.",
    "url": "https://www.mammothicecenter.com/program-landing-page/adult-league"
   },
   {
    "name": "Utah Sled Hockey",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Sled · statewide",
    "summary": "Competitive co-ed sled hockey; contact via the UAHA directory.",
    "url": "https://www.utah-hockey.com/organizations"
   },
   {
    "name": "Utah Warriors Veteran Hockey",
-   "category": "Adult & rec",
+   "category": "Community rec & learn to play",
    "meta": "Veterans · Salt Lake & northern Utah",
    "summary": "Veteran/military hockey, expanding statewide.",
    "url": "https://www.utah-hockey.com/organizations"
