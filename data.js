@@ -2389,7 +2389,13 @@ window.UHH_DATA = {
    "category": "Pro & semi-pro",
    "meta": "NHL · Salt Lake City",
    "summary": "Utah's NHL team at the Delta Center. Tickets, schedule, and the Dec 31, 2026 Winter Classic at Rice-Eccles.",
-   "url": "https://www.nhl.com/utah/"
+   "url": "https://www.nhl.com/utah/",
+   "social": {
+    "facebook": "https://www.facebook.com/UtahMammoth/",
+    "instagram": "https://www.instagram.com/utahmammoth/",
+    "x": "https://x.com/utahmammoth",
+    "youtube": "https://www.youtube.com/@UtahMammoth"
+   }
   },
   {
    "name": "Ogden Mustangs",
@@ -2424,28 +2430,48 @@ window.UHH_DATA = {
    "category": "Pro & semi-pro",
    "meta": "USPHL Premier junior · Salt Lake Valley",
    "summary": "New expansion junior team for 2026–27; check the league page for current home rink.",
-   "url": "https://usphl.com/usphl-announces-addition-of-salt-lake-ghost-riders-to-west-division/"
+   "url": "https://usphl.com/usphl-announces-addition-of-salt-lake-ghost-riders-to-west-division/",
+   "social": {
+    "facebook": "https://facebook.com/people/Ghost-Riders-Hockey-Club/61587523966738/",
+    "instagram": "https://www.instagram.com/grhockeyclub",
+    "youtube": "https://www.youtube.com/@SALTLAKEGHOSTRIDERS"
+   }
   },
   {
    "name": "University of Utah Skatin' Utes",
    "category": "College",
    "meta": "ACHA M1/M2/W1 · Salt Lake City",
    "summary": "Three club teams — men's D1 and D2, women's D1 — at the Salt Lake City Sports Complex.",
-   "url": "https://universityofutahhockey.com"
+   "url": "https://universityofutahhockey.com",
+   "social": {
+    "facebook": "https://www.facebook.com/skatinutes",
+    "instagram": "https://www.instagram.com/utahhockey",
+    "x": "https://x.com/utahhockey",
+    "youtube": "https://www.youtube.com/channel/UCbGekDgWRNbAorFh53eEoUA"
+   }
   },
   {
    "name": "Utah State Aggies",
    "category": "College",
    "meta": "ACHA M2 · North Logan",
    "summary": "Club hockey at the George S. Eccles Ice Center.",
-   "url": "https://www.usu.edu/campusrec/competitive-sports/club-sports/mens-hockey"
+   "url": "https://www.usu.edu/campusrec/competitive-sports/club-sports/mens-hockey",
+   "social": {
+    "facebook": "https://www.facebook.com/ustatehockey",
+    "instagram": "https://www.instagram.com/usuhockeyclub",
+    "youtube": "https://www.youtube.com/channel/UCyXJwyH0goNhVx_W7Uzdmmg"
+   }
   },
   {
    "name": "Weber State Wildcats",
    "category": "College",
    "meta": "ACHA M2 · Ogden",
    "summary": "Club program founded in 1994, at the Weber County Ice Sheet.",
-   "url": "https://www.weberhockey.com/"
+   "url": "https://www.weberhockey.com/",
+   "social": {
+    "instagram": "https://www.instagram.com/wsumenshockey",
+    "youtube": "https://www.youtube.com/@WeberStateHockey"
+   }
   },
   {
    "name": "Utah Valley Wolverines",
@@ -2480,7 +2506,12 @@ window.UHH_DATA = {
    "category": "Youth travel & tier (USA/AAU)",
    "meta": "Tier I AAA 13U–18U",
    "summary": "Utah's Tier I AAA development program.",
-   "url": "https://wasatchrenegades.com/"
+   "url": "https://wasatchrenegades.com/",
+   "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61557120315444",
+    "instagram": "https://www.instagram.com/wasatchrenegade",
+    "youtube": "https://www.youtube.com/@wasatchrenegadeshockey"
+   }
   },
   {
    "name": "Utah Lady Grizzlies",
@@ -2494,7 +2525,13 @@ window.UHH_DATA = {
    "category": "Youth travel & tier (USA/AAU)",
    "meta": "Learn to Play · Sandy",
    "summary": "NHL Learn to Play, Continue to Play, and Rookie League through the Mammoth.",
-   "url": "https://www.utahmammothyouth.com/utah-youth-hockey/"
+   "url": "https://www.utahmammothyouth.com/utah-youth-hockey/",
+   "social": {
+    "facebook": "https://www.facebook.com/UtahMammoth/",
+    "instagram": "https://www.instagram.com/utahmammoth/",
+    "x": "https://x.com/utahmammoth",
+    "youtube": "https://www.youtube.com/@UtahMammoth"
+   }
   },
   {
    "name": "Davis County Youth Hockey",
@@ -2537,7 +2574,13 @@ window.UHH_DATA = {
    "category": "Youth travel & tier (USA/AAU)",
    "meta": "House & travel · Kearns",
    "summary": "Oval Dawgs and Lady Wildcats at the Utah Olympic Oval.",
-   "url": "http://utahovalhockey.hockeyshift.com/about"
+   "url": "http://utahovalhockey.hockeyshift.com/about",
+   "social": {
+    "facebook": "https://www.facebook.com/UtahOlympicOval/",
+    "instagram": "https://www.instagram.com/UtahOlympicOval",
+    "x": "https://www.twitter.com/UtahOlympicOval",
+    "youtube": "https://www.youtube.com/user/UtahOlympicOval"
+   }
   },
   {
    "name": "Cache Valley Jr. Aggies",
@@ -2597,7 +2640,11 @@ window.UHH_DATA = {
    "category": "Venues & rinks",
    "meta": "Cottonwood Heights",
    "summary": "Public skating, Learn to Skate, stick & puck, adult league.",
-   "url": "https://www.chparksandrecut.gov/ice-arena"
+   "url": "https://www.chparksandrecut.gov/ice-arena",
+   "social": {
+    "facebook": "https://www.facebook.com/chparksandrec",
+    "instagram": "https://www.instagram.com/chparksandrec/"
+   }
   },
   {
    "name": "Utah Olympic Oval",
@@ -2659,7 +2706,12 @@ window.UHH_DATA = {
    "category": "Venues & rinks",
    "meta": "North Logan",
    "summary": "Nonprofit rink: public skate, Penguins youth league, adult rec, Utah State hockey.",
-   "url": "http://www.ecclesice.com/"
+   "url": "http://www.ecclesice.com/",
+   "social": {
+    "facebook": "https://www.facebook.com/ecclesice/",
+    "instagram": "https://www.instagram.com/ecclesice/",
+    "x": "https://twitter.com/ecclesice"
+   }
   },
   {
    "name": "Park City Ice Arena",
@@ -2677,7 +2729,11 @@ window.UHH_DATA = {
    "category": "Venues & rinks",
    "meta": "Vernal · seasonal",
    "summary": "Seasonal indoor rink, home of the Vernal Oilers.",
-   "url": "https://www.westernpark.org/general-7"
+   "url": "https://www.westernpark.org/general-7",
+   "social": {
+    "facebook": "https://www.facebook.com/wpicerink",
+    "instagram": "https://www.instagram.com/_westernparkicerink"
+   }
   },
   {
    "name": "KJ's Ice Barn",
