@@ -22,6 +22,7 @@
     <!-- crossed sticks over the hive -->
     <g stroke="#101418" stroke-width="9" stroke-linecap="round"><path d="M52 62 L150 180"/><path d="M188 62 L90 180"/></g>
     <g stroke="#101418" stroke-width="9" stroke-linecap="round"><path d="M150 180 L178 180"/><path d="M90 180 L62 180"/></g>
+    <text x="120" y="172" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="700" letter-spacing="3" fill="#002B5C">1906</text>
     <!-- puck -->
     <ellipse cx="120" cy="194" rx="26" ry="10" fill="#101418"/><ellipse cx="120" cy="189" rx="26" ry="10" fill="#2b2f36"/>
   </g>
