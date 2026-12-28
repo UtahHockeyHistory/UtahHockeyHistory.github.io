@@ -286,5 +286,77 @@
     "summary": "PWHL player living in Utah offseason; girls' clinic leader.",
     "confidence": "Reported",
     "source": "https://thehockeywriters.com/consider-utah-why-salt-lake-city-makes-sense-for-a-pwhl-team/"
+  },
+  {
+    "name": "Ted Hodgson",
+    "role": "Golden Eagles debut hero",
+    "years": "1969",
+    "place": "Salt Lake City",
+    "summary": "Scored a hat trick in the Golden Eagles' first game, a 4–2 win over San Diego on October 10, 1969.",
+    "confidence": "Verified",
+    "source": "https://thehockeynews.com/hockey-history/history/golden-eagles-brought-pro-hockey-to-utah"
+  },
+  {
+    "name": "Steve Harrison",
+    "role": "Golden Eagles defenseman",
+    "years": "1978–1987",
+    "place": "Salt Lake City",
+    "summary": "391 games and 315 points — the highest-scoring defenseman in Golden Eagles history, fifth on the all-time list.",
+    "confidence": "Verified",
+    "source": "https://www.eliteprospects.com/team/640/salt-lake-golden-eagles/stats/all-time"
+  },
+  {
+    "name": "Golden Eagles NHL alumni",
+    "role": "Future stars developed in Utah",
+    "years": "1979–1986",
+    "place": "Salt Lake City",
+    "summary": "Joe Mullen, Paul MacLean, Jim Nill, Claude Julien, Alain Vigneault, 1980 Olympic goalie Jim Craig, Selke winner Dirk Graham and Hall of Fame goalie Mike Vernon all passed through the Golden Eagles.",
+    "confidence": "Verified",
+    "source": "https://www.nhl.com/news/former-golden-eagles-say-utah-great-hockey-market"
+  },
+  {
+    "name": "Ryan Kinasewich",
+    "role": "Grizzlies scoring record holder",
+    "years": "2009–10",
+    "place": "West Valley City",
+    "summary": "Set the Grizzlies' single-season record with 103 points in 2009–10; great-nephew of Golden Eagles first coach Ray Kinasewich.",
+    "confidence": "Verified",
+    "source": "https://echl.com/news/2021/07/utah-grizzlies"
+  },
+  {
+    "name": "Tim Branham",
+    "role": "Grizzlies head coach",
+    "years": "2013–2026",
+    "place": "West Valley City",
+    "summary": "Broke Butch Goring's franchise coaching-wins record (178) on October 12, 2018, during ten straight Grizzlies postseasons.",
+    "confidence": "Verified",
+    "source": "https://echl.com/news/2021/07/utah-grizzlies"
+  },
+  {
+    "name": "Dylan Guenther",
+    "role": "Mammoth first goal scorer",
+    "years": "2024–present",
+    "place": "Salt Lake City",
+    "summary": "Scored the first goal in Utah NHL history 4:56 into the debut, the first 40-goal season in franchise history, and the overtime winner for win No. 100.",
+    "confidence": "Verified",
+    "source": "https://utahmammothpr.com/records-history/"
+  },
+  {
+    "name": "Clayton Keller",
+    "role": "First Mammoth captain",
+    "years": "2024–present",
+    "place": "Salt Lake City",
+    "summary": "Named Utah's first NHL captain on October 4, 2024, four days before the franchise's first game.",
+    "confidence": "Verified",
+    "source": "https://utahmammothpr.com/records-history/"
+  },
+  {
+    "name": "Stan Weiss",
+    "role": "College hockey organizer",
+    "years": "2002",
+    "place": "Salt Lake City",
+    "summary": "Skatin' Utes coach who helped organize the planned ACHA Division I 'Hockey West' league in December 2002 with Weber State, Utah State and BYU.",
+    "confidence": "Verified",
+    "source": "https://archive.unews.utah.edu/news_releases/skatin039-utes-help-organize-new-division-i-hockey-league/"
   }
 ]
