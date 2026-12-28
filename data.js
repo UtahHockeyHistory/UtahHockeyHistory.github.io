@@ -332,6 +332,150 @@ window.UHH_DATA = {
    "confidence": "Reported",
    "summary": "Start year inferred from later reporting; replaced by South Davis Recreation Center in 2007.",
    "source": "https://newspapers.lib.utah.edu/"
+  },
+  {
+   "date": "Oct 10, 1969",
+   "title": "Golden Eagles win their debut, Hodgson hat trick",
+   "place": "Salt Palace, Salt Lake City",
+   "category": "Professional",
+   "confidence": "Verified",
+   "summary": "In the first Golden Eagles game, Salt Lake beat the San Diego Gulls 4–2 and Ted Hodgson scored a hat trick. Founder Dan Meyer had won unanimous WHL approval for the franchise in June 1968.",
+   "source": "https://thehockeynews.com/hockey-history/history/golden-eagles-brought-pro-hockey-to-utah"
+  },
+  {
+   "date": "1985",
+   "title": "Special Olympics Winter Games hockey at the Salt Palace",
+   "place": "Salt Lake City",
+   "category": "Olympics",
+   "confidence": "Reported",
+   "summary": "The 1985 Special Olympics Winter Games brought figure skating and ice hockey to Utah, with the Salt Palace hosting the closing ceremonies — a forerunner of 2002.",
+   "source": "https://parkcityhistory.org/the-most-magnificent-games/"
+  },
+  {
+   "date": "Jan 11, 1984",
+   "title": "BYU drops hockey",
+   "place": "Provo",
+   "category": "College",
+   "confidence": "Reported",
+   "summary": "BYU's student paper reported the university dropping hockey in January 1984, ending the era documented in BYU's 1972–1975 hockey photographs. A club team later returned, lasting until 2022.",
+   "source": "http://ia802805.us.archive.org/34/items/dailyuniverse3771prov/dailyuniverse3771prov.pdf"
+  },
+  {
+   "date": "1988–89",
+   "title": "Golden Eagles' best season: 116 points",
+   "place": "Salt Palace, Salt Lake City",
+   "category": "Professional",
+   "confidence": "Verified",
+   "summary": "The 1988–89 Golden Eagles went 56-22 with 4 overtime losses for 116 points, first in the West — the best regular season in franchise history. Their five titles: Adams Cups 1975, 1980, 1981; Turner Cups 1987, 1988.",
+   "source": "http://www.hockeydb.com/stte/salt-lake-golden-eagles-7839.html"
+  },
+  {
+   "date": "Jan 30, 1992",
+   "title": "Utah Winter Games senior hockey all-stars",
+   "place": "Park City / Provo",
+   "category": "Teams",
+   "confidence": "Reported",
+   "summary": "Park City players skated for the Utah Winter Games Senior Check Hockey All-Star Team; the Provo Icemen were a regular-season senior team — pre-Olympic senior hockey structure.",
+   "source": "https://newspapers.lib.utah.edu/udn_files/45/25/4525fff5e3a066459d4d0cf20b6806d74ea24482.pdf"
+  },
+  {
+   "date": "Sep 21, 2000",
+   "title": "Hill Air Force Base fields a hockey team",
+   "place": "Ogden Ice Sheet",
+   "category": "Teams",
+   "confidence": "Reported",
+   "summary": "A newly organized Hill Ice Hockey Team held tryouts, alongside Golden Spike fall youth league tryouts at the Ogden Ice Sheet — Utah's military hockey chapter.",
+   "source": "https://newspapers.lib.utah.edu/udn_files/f8/d9/f8d9058b4c9bf94de4d3788899ebef32928b6a18.pdf"
+  },
+  {
+   "date": "2002",
+   "title": "Canada's first women's Olympic gold, before 8,599",
+   "place": "E Center, West Valley City",
+   "category": "Olympics",
+   "confidence": "Reported",
+   "summary": "Canada won the first women's Olympic hockey gold-medal game at the E Center before 8,599 fans; women's hockey also played at Peaks Ice Arena in Provo.",
+   "source": "https://journalism.utah.edu/voices-of-utah/womens-sports/radford-jd/index.php"
+  },
+  {
+   "date": "2013",
+   "title": "Mountain West Collegiate Hockey League founded",
+   "place": "Statewide",
+   "category": "College",
+   "confidence": "Reported",
+   "summary": "The ACHA Division 2 Mountain West league founded in 2013 united BYU, Utah State, Weber State and rivals. Utah State has won five titles (2015–2018, 2024), Weber State the first in 2014, BYU in 2019.",
+   "source": "https://en.wikipedia.org/wiki/Mountain_West_Collegiate_Hockey_League"
+  },
+  {
+   "date": "Jan 31, 2015",
+   "title": "Utah wins the first Wasatch Cup",
+   "place": "Salt Lake City",
+   "category": "College",
+   "confidence": "Verified",
+   "summary": "The Skatin' Utes beat BYU, then Utah State in overtime before about 2,000 fans, to win the inaugural Wasatch Cup. BYU had won the first 17 Holy War meetings; Utah then won 19 of the next 21 through 2013.",
+   "source": "https://universityofutahhockey.com/utah-wins-1st-annual-wasatch-cup/"
+  },
+  {
+   "date": "Oct 12, 2018",
+   "title": "Branham breaks Goring's Grizzlies coaching record",
+   "place": "West Valley City",
+   "category": "Professional",
+   "confidence": "Verified",
+   "summary": "Head coach Tim Branham passed Butch Goring's franchise record of 178 coaching wins. Ryan Kinasewich holds the Grizzlies' single-season scoring record, 103 points in 2009–10; the ECHL Grizzlies made ten straight postseasons, 2008–2017.",
+   "source": "https://echl.com/news/2021/07/utah-grizzlies"
+  },
+  {
+   "date": "2019–20",
+   "title": "University of Utah women launch ACHA hockey",
+   "place": "Salt Lake City",
+   "category": "College",
+   "confidence": "Verified",
+   "summary": "Utah's women's team played its inaugural season in 2019–20, paused for the pandemic, and joined ACHA Division I in 2021–22, nearly doubling its roster in year two.",
+   "source": "https://www.achahockey.org/utah-womens-hockey-is-poised-to-send-a-message-this-season"
+  },
+  {
+   "date": "Feb 2022",
+   "title": "BYU Ice Cougars play their final game",
+   "place": "Provo",
+   "category": "College",
+   "confidence": "Reported",
+   "summary": "BYU hockey ended after 2021–22 when the university declined to renew the name/logo agreement; players transferred to UVU, Utah State and Weber State. Hockey survives at BYU as a class at Peaks Ice Arena.",
+   "source": "https://universe.byu.edu/sports/how-hockey-lives-on-at-byu-after-the-fall-of-the-ice-cougars"
+  },
+  {
+   "date": "Oct 8, 2024",
+   "title": "Utah's first NHL game: a 5–2 win",
+   "place": "Delta Center, Salt Lake City",
+   "category": "Professional",
+   "confidence": "Verified",
+   "summary": "Utah beat Chicago 5–2 in its NHL debut. Dylan Guenther scored the franchise's first goal 4:56 in; Clayton Keller, named first captain October 4, led the team that became the Mammoth on May 7, 2025.",
+   "source": "https://utahmammothpr.com/records-history/"
+  },
+  {
+   "date": "2024–25",
+   "title": "Vernal Oilers go 44–0 and win a national title",
+   "place": "Vernal",
+   "category": "Junior",
+   "confidence": "Reported",
+   "summary": "The Vernal Oilers completed a perfect 44–0–0 season and won the USPHL Premier national championship, then repeated as champions in 2025–26 — small-town Utah at the top of Tier III junior hockey.",
+   "source": "https://en.wikipedia.org/wiki/Vernal_Oilers"
+  },
+  {
+   "date": "2025–26",
+   "title": "7,532 registered players — fastest growth in America",
+   "place": "Statewide",
+   "category": "Participation",
+   "confidence": "Reported",
+   "summary": "USA Hockey registrations in Utah reached 7,532 in 2025–26, up 78% in two seasons since the NHL arrived — from about 200 players c.1970, 1,908 in 1995–96, and 4,235 in 2023–24. Girls and women grew from 580 to 1,155 in three seasons.",
+   "source": "https://www.usahockey.com/membershipstats"
+  },
+  {
+   "date": "Dec 14, 2026",
+   "title": "Mammoth's 100th win, first playoffs",
+   "place": "Colorado / Salt Lake City",
+   "category": "Professional",
+   "confidence": "Verified",
+   "summary": "Utah won its 100th franchise game 3–2 in overtime at Colorado on Dylan Guenther's winner, in a 2025–26 season that brought the first playoff berth and Guenther's first 40-goal campaign.",
+   "source": "https://www.nhl.com/news/the-road-to-100-feature-12-18-26"
   }
  ],
  "facilities": [
@@ -935,6 +1079,78 @@ window.UHH_DATA = {
    "summary": "PWHL player living in Utah offseason; girls' clinic leader.",
    "confidence": "Reported",
    "source": "https://thehockeywriters.com/consider-utah-why-salt-lake-city-makes-sense-for-a-pwhl-team/"
+  },
+  {
+   "name": "Ted Hodgson",
+   "role": "Golden Eagles debut hero",
+   "years": "1969",
+   "place": "Salt Lake City",
+   "summary": "Scored a hat trick in the Golden Eagles' first game, a 4–2 win over San Diego on October 10, 1969.",
+   "confidence": "Verified",
+   "source": "https://thehockeynews.com/hockey-history/history/golden-eagles-brought-pro-hockey-to-utah"
+  },
+  {
+   "name": "Steve Harrison",
+   "role": "Golden Eagles defenseman",
+   "years": "1978–1987",
+   "place": "Salt Lake City",
+   "summary": "391 games and 315 points — the highest-scoring defenseman in Golden Eagles history, fifth on the all-time list.",
+   "confidence": "Verified",
+   "source": "https://www.eliteprospects.com/team/640/salt-lake-golden-eagles/stats/all-time"
+  },
+  {
+   "name": "Golden Eagles NHL alumni",
+   "role": "Future stars developed in Utah",
+   "years": "1979–1986",
+   "place": "Salt Lake City",
+   "summary": "Joe Mullen, Paul MacLean, Jim Nill, Claude Julien, Alain Vigneault, 1980 Olympic goalie Jim Craig, Selke winner Dirk Graham and Hall of Fame goalie Mike Vernon all passed through the Golden Eagles.",
+   "confidence": "Verified",
+   "source": "https://www.nhl.com/news/former-golden-eagles-say-utah-great-hockey-market"
+  },
+  {
+   "name": "Ryan Kinasewich",
+   "role": "Grizzlies scoring record holder",
+   "years": "2009–10",
+   "place": "West Valley City",
+   "summary": "Set the Grizzlies' single-season record with 103 points in 2009–10; great-nephew of Golden Eagles first coach Ray Kinasewich.",
+   "confidence": "Verified",
+   "source": "https://echl.com/news/2021/07/utah-grizzlies"
+  },
+  {
+   "name": "Tim Branham",
+   "role": "Grizzlies head coach",
+   "years": "2013–2026",
+   "place": "West Valley City",
+   "summary": "Broke Butch Goring's franchise coaching-wins record (178) on October 12, 2018, during ten straight Grizzlies postseasons.",
+   "confidence": "Verified",
+   "source": "https://echl.com/news/2021/07/utah-grizzlies"
+  },
+  {
+   "name": "Dylan Guenther",
+   "role": "Mammoth first goal scorer",
+   "years": "2024–present",
+   "place": "Salt Lake City",
+   "summary": "Scored the first goal in Utah NHL history 4:56 into the debut, the first 40-goal season in franchise history, and the overtime winner for win No. 100.",
+   "confidence": "Verified",
+   "source": "https://utahmammothpr.com/records-history/"
+  },
+  {
+   "name": "Clayton Keller",
+   "role": "First Mammoth captain",
+   "years": "2024–present",
+   "place": "Salt Lake City",
+   "summary": "Named Utah's first NHL captain on October 4, 2024, four days before the franchise's first game.",
+   "confidence": "Verified",
+   "source": "https://utahmammothpr.com/records-history/"
+  },
+  {
+   "name": "Stan Weiss",
+   "role": "College hockey organizer",
+   "years": "2002",
+   "place": "Salt Lake City",
+   "summary": "Skatin' Utes coach who helped organize the planned ACHA Division I 'Hockey West' league in December 2002 with Weber State, Utah State and BYU.",
+   "confidence": "Verified",
+   "source": "https://archive.unews.utah.edu/news_releases/skatin039-utes-help-organize-new-division-i-hockey-league/"
   }
  ],
  "photos": [
@@ -2217,6 +2433,66 @@ window.UHH_DATA = {
    "holder": "Community page, est. 2012",
    "url": "https://www.facebook.com/OldTimeUtahHockey",
    "notes": "578 followers devoted to Utah amateur hockey before 2000: Hygeia, Bountiful Bubble and Salt Palace photos, SLAHA teams, jerseys, pins, and memories with identifications in the comments."
+  },
+  {
+   "title": "Park City Museum — Skating in Our Winter Wonderland",
+   "holder": "Park City Museum",
+   "url": "https://parkcityhistory.org/skating-in-our-winter-wonderland/",
+   "notes": "1908 flooded tennis-court rink, 1928 and 1937 rinks, 1939 softball on ice."
+  },
+  {
+   "title": "Park City Museum — The 'Most Magnificent Games'",
+   "holder": "Park City Museum",
+   "url": "https://parkcityhistory.org/the-most-magnificent-games/",
+   "notes": "1985 Special Olympics Winter Games hockey and figure skating at the Salt Palace."
+  },
+  {
+   "title": "Weber State oral histories: Ogden county rink",
+   "holder": "Stewart Library, Weber State",
+   "url": "https://digital.weber.edu/wsu_files/19/49/1949139370035d56421729a1f4a074a3974905c1.pdf",
+   "notes": "Kurt Anderson (2015) on the county rink west of Golden Spike Coliseum; Jesse Garcia (2002) shaved ice for admission. Quote with citation."
+  },
+  {
+   "title": "BYU Photographs of hockey, 1972–1975",
+   "holder": "L. Tom Perry Special Collections, BYU",
+   "url": "https://archives.lib.byu.edu/repositories/byu-archives/archival_objects/ref63_mqs",
+   "notes": "Metadata free; images by Aeon request. Earliest BYU hockey photo record located."
+  },
+  {
+   "title": "Harold Stanley Sanders papers — Golden Eagles folders",
+   "holder": "Marriott Library",
+   "url": "https://archiveswest.orbiscascade.org/ark:80444/xv08935",
+   "notes": "Salt Lake Golden Eagles Box 50 Folder 3 and Box 120 Folder 4; not digitized, on-site pull."
+  },
+  {
+   "title": "Alta LaRee Hill Pehrson photographs P1297",
+   "holder": "Marriott Library",
+   "url": "https://archiveswest.orbiscascade.org/ark:80444/xv531181",
+   "notes": "1,394 photos incl. 'Save the Ice Rink' campaign and Cyprus folders; not digitized."
+  },
+  {
+   "title": "USA Hockey membership statistics",
+   "holder": "USA Hockey",
+   "url": "https://www.usahockey.com/membershipstats",
+   "notes": "Utah registration growth: 1,908 (1995–96) to 7,532 (2025–26)."
+  },
+  {
+   "title": "Utah Mammoth records and history",
+   "holder": "Mammoth PR",
+   "url": "https://utahmammothpr.com/records-history/",
+   "notes": "Franchise firsts, first game, first captain, season records."
+  },
+  {
+   "title": "QuantHockey — NHL players born in Utah",
+   "holder": "QuantHockey",
+   "url": "https://www.quanthockey.com/nhl/us-state/nhl-players-born-in-utah-career-stats.html",
+   "notes": "Six Utah-born NHL players, career tables updated Dec 2026."
+  },
+  {
+   "title": "Utah Hockey Club 2024–25 Media Guide",
+   "holder": "Internet Archive",
+   "url": "https://archive.org/details/utah-hockey-club-2024-25-media-guide-c",
+   "notes": "Inaugural-season media guide, free to download; link only."
   }
  ],
  "team_histories": [
@@ -2405,6 +2681,51 @@ window.UHH_DATA = {
    "place": "Statewide",
    "confidence": "Lead",
    "notes": "The early chapters of Utah women's hockey are still being recovered."
+  },
+  {
+   "name": "Ogden Mustangs",
+   "years": "2011–present",
+   "level": "Junior Tier II",
+   "place": "Ogden",
+   "confidence": "Reported",
+   "notes": "Arrived from Bakersfield in 2011, Ogden's second junior team after the 1993–94 Blades. WSHL to USPHL Premier to NCDC; four division titles. Announced as NAHL Mountain Division charter team for 2026–27 — verify via NAHL release.",
+   "source": "https://en.wikipedia.org/wiki/Ogden_Mustangs"
+  },
+  {
+   "name": "Park City Outliers",
+   "years": "2011–present",
+   "level": "Junior Tier II",
+   "place": "Park City / Heber",
+   "confidence": "Reported",
+   "notes": "Park City Moose to Salt Lake City Moose at Acord to Utah Outliers; back-to-back USPHL Premier regular-season titles 2022–2023, promoted to NCDC Tier II in 2023.",
+   "source": "https://en.wikipedia.org/wiki/Utah_Outliers"
+  },
+  {
+   "name": "Vernal Oilers",
+   "years": "2021–present",
+   "level": "Junior Tier III",
+   "place": "Vernal",
+   "confidence": "Reported",
+   "notes": "44–0–0 USPHL Premier national champions in 2024–25; repeated 2025–26. Division titles 2023–2026.",
+   "source": "https://en.wikipedia.org/wiki/Vernal_Oilers"
+  },
+  {
+   "name": "Utah Lady Grizzlies",
+   "years": "present",
+   "level": "Girls Tier I",
+   "place": "Salt Lake City",
+   "confidence": "Reported",
+   "notes": "Described in 2025–26 reporting as Utah's only all-girls youth hockey organization, with a 19U Tier I team.",
+   "source": "https://thehockeywriters.com/consider-utah-why-salt-lake-city-makes-sense-for-a-pwhl-team/"
+  },
+  {
+   "name": "BYU Ice Cougars",
+   "years": "1972–2022",
+   "level": "College/club",
+   "place": "Provo",
+   "confidence": "Reported",
+   "notes": "Photographed 1972–75, dropped by BYU in 1984, returned as ACHA club, MWCHL champions 2019, ended February 2022 when name/logo agreement was not renewed.",
+   "source": "https://universe.byu.edu/sports/how-hockey-lives-on-at-byu-after-the-fall-of-the-ice-cougars"
   }
  ],
  "today": [
