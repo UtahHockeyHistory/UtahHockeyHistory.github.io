@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Utah Hockey History logo">
+  <defs><clipPath id="c"><circle cx="120" cy="120" r="112"/></clipPath></defs>
+  <circle cx="120" cy="120" r="112" fill="#002B5C"/>
+  <g clip-path="url(#c)">
+    <path d="M0 150 L55 92 L92 128 L128 78 L172 126 L205 96 L240 132 L240 240 L0 240 Z" fill="#6CACE4" opacity=".9"/>
+    <path d="M0 176 L70 122 L118 162 L168 116 L240 168 L240 240 L0 240 Z" fill="#FFFFFF"/>
+    <path d="M0 196 Q120 172 240 196 L240 240 L0 240 Z" fill="#EAF3FA"/>
+    <!-- beehive -->
+    <g fill="#F9A01B"><path d="M96 92 q24-30 48 0 q6 10-4 14 l-40 0 q-10-4-4-14Z"/><rect x="94" y="108" width="52" height="9" rx="4"/><rect x="98" y="120" width="44" height="9" rx="4"/></g>
+    <!-- crossed sticks -->
+    <g stroke="#101418" stroke-width="9" stroke-linecap="round"><path d="M52 66 L150 178"/><path d="M188 66 L90 178"/></g>
+    <g stroke="#101418" stroke-width="9" stroke-linecap="round"><path d="M150 178 L178 178"/><path d="M90 178 L62 178"/></g>
+    <!-- puck -->
+    <ellipse cx="120" cy="190" rx="26" ry="10" fill="#101418"/><ellipse cx="120" cy="185" rx="26" ry="10" fill="#2b2f36"/>
+  </g>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#F9A01B" stroke-width="7"/>
+  <circle cx="120" cy="120" r="100" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".65"/>
+</svg>
