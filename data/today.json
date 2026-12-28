@@ -348,5 +348,110 @@
     "meta": "Price · weather permitting",
     "summary": "Free natural pond at the fairgrounds when it's cold enough; call ahead for conditions.",
     "url": "https://www.carbon.utah.gov/amenity/carbon-county-events-center/"
+  },
+  {
+    "name": "Wasatch Wild",
+    "category": "Youth & travel",
+    "meta": "Travel · Provo",
+    "summary": "Provo's travel club at Peaks Ice Arena, 10U–18U; UAHA-approved.",
+    "url": "https://www.utah-hockey.com/organizations"
+  },
+  {
+    "name": "Salt Lake Effect",
+    "category": "Youth & travel",
+    "meta": "AAU travel · Salt Lake Valley",
+    "summary": "AAU-affiliated travel program (not USA Hockey/UAHA) playing NAPHL; compare affiliation, cost, and pathway before signing.",
+    "url": "https://www.facebook.com/groups/1735701673533080"
+  },
+  {
+    "name": "Utah Avangard",
+    "category": "Youth & travel",
+    "meta": "AAU · Salt Lake City",
+    "summary": "New AAU program launching a 16U team for 2026–27, seeking UAHA/USA Hockey affiliation.",
+    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02ttVhgAUboYpNCG7TfqnAa9f4hm5MyBCgXoexCtihR5Z9eNq2ZC4obNkHUnSko3Dxl&id=61590210764772"
+  },
+  {
+    "name": "Bountiful Senior Hockey League",
+    "category": "Adult & rec",
+    "meta": "Adult · Bountiful",
+    "summary": "UAHA-approved adult league at South Davis Recreation Center.",
+    "url": "https://www.utah-hockey.com/organizations"
+  },
+  {
+    "name": "Northern Utah Senior Hockey League",
+    "category": "Adult & rec",
+    "meta": "Adult · Logan",
+    "summary": "UAHA-approved adult league in Cache Valley.",
+    "url": "https://www.utah-hockey.com/organizations"
+  },
+  {
+    "name": "Ogden Hockey League",
+    "category": "Adult & rec",
+    "meta": "Adult 18+ · Ogden",
+    "summary": "Rookie-friendly adult league at the Weber County Ice Sheet, with a gear co-op for new players.",
+    "url": "https://www.icesheetwcsc.com/ice-hockey"
+  },
+  {
+    "name": "Olympic Oval Adult Hockey League",
+    "category": "Adult & rec",
+    "meta": "Adult · Kearns",
+    "summary": "UAHA-approved adult league at the Utah Olympic Oval.",
+    "url": "https://www.utah-hockey.com/organizations"
+  },
+  {
+    "name": "Southern Utah Yeti Adult",
+    "category": "Adult & rec",
+    "meta": "Adult · Enoch",
+    "summary": "Adult league at KJ's Ice Barn.",
+    "url": "https://www.suyeti.com/"
+  },
+  {
+    "name": "Utah Mammoths Adult League",
+    "category": "Adult & rec",
+    "meta": "Adult · Sandy",
+    "summary": "A–D, Women's, and Beginner divisions at Select Health Ice Center.",
+    "url": "https://www.mammothicecenter.com/program-landing-page/adult-league"
+  },
+  {
+    "name": "Utah Sled Hockey",
+    "category": "Adult & rec",
+    "meta": "Sled · statewide",
+    "summary": "Competitive co-ed sled hockey; contact via the UAHA directory.",
+    "url": "https://www.utah-hockey.com/organizations"
+  },
+  {
+    "name": "Utah Warriors Veteran Hockey",
+    "category": "Adult & rec",
+    "meta": "Veterans · Salt Lake & northern Utah",
+    "summary": "Veteran/military hockey, expanding statewide.",
+    "url": "https://www.utah-hockey.com/organizations"
+  },
+  {
+    "name": "Utah Hockey Players (Facebook group)",
+    "category": "Community",
+    "meta": "3,000 members · public group",
+    "summary": "Where Utah players find teams, goalies, drop-ins, and league openings.",
+    "url": "https://www.facebook.com/groups/221960317833174"
+  },
+  {
+    "name": "Utah Hockey Moms & Dads (Facebook group)",
+    "category": "Community",
+    "meta": "2,000 members · public group",
+    "summary": "Parent discussion on youth programs, tryouts, and USA Hockey vs AAU options.",
+    "url": "https://www.facebook.com/groups/1735701673533080"
+  },
+  {
+    "name": "Utah Youth Hockey Parents & Leaders (Facebook group)",
+    "category": "Community",
+    "meta": "Public group",
+    "summary": "Youth hockey events, tryouts, and program discussion for parents and leaders.",
+    "url": "https://www.facebook.com/groups/1211296364460257"
+  },
+  {
+    "name": "Utah Amateur Hockey (Facebook page)",
+    "category": "Community",
+    "meta": "UAHA official page",
+    "summary": "Announcements from Utah's USA Hockey affiliate.",
+    "url": "https://www.facebook.com/UtahAmateurHockey"
   }
 ]
