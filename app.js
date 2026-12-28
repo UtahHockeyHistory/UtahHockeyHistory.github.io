@@ -1,134 +1,140 @@
 const D = window.UHH_DATA;
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-// Public-facing confidence labels
-const LABELS = { Verified: ['Confirmed', 'confirmed'], Reported: ['Reported', 'reported'],
-  Unverified: ['Still researching', 'researching'], Lead: ['Still researching', 'researching'] };
-const badge = c => { const [text, cls] = LABELS[c] || [c, '']; return `<span class="badge ${cls}">${esc(text)}</span>`; };
+const LABELS = { Verified: ['Confirmed','confirmed'], Reported: ['Reported','reported'],
+  Unverified: ['Still researching','researching'], Lead: ['Still researching','researching'] };
+const badge = c => { const [text, cls] = LABELS[c] || [c,'']; return `<span class="badge ${cls}">${esc(text)}</span>`; };
 const statusBadge = s => s === 'Operating' ? '<span class="badge operating">Still operating</span>'
   : s === 'Lost' ? '<span class="badge lost">Lost</span>' : badge(s);
-const sourceLink = (url, text = 'Source') => url ? `<a class="source-link" href="${esc(url)}">${text} ↗</a>` : '';
-const match = (item, q) => JSON.stringify(item).toLowerCase().includes(q);
+const sourceLink = (url, text='Source') => url ? `<a class="source-link" href="${esc(url)}">${text} ↗</a>` : '';
+const match = (item,q) => JSON.stringify(item).toLowerCase().includes(q);
+const clip = (s,n=220) => { s=String(s??''); return s.length>n ? s.slice(0,n).trimEnd()+'…' : s; };
+const more = s => String(s??'').length>220 ? ' <span class="more-link">Read more</span>' : '';
 
-function renderEvents() {
-  const q = $('eventSearch').value.toLowerCase(), f = $('eventFilter').value;
-  $('events').innerHTML = D.events
-    .filter(e => (!f || e.category === f) && match(e, q))
-    .map(e => `<div class="event"><time>${esc(e.date)}</time>${badge(e.confidence)}
-      <h3>${esc(e.title)}</h3><p class="meta">${esc(e.place)} · ${esc(e.category)}</p>
-      <p>${esc(e.summary)}</p>${sourceLink(e.source)}</div>`).join('')
+// Detail pop-up: long cards open full text in a modal instead of stretching the page
+function openDetail(html){ const m=$('detailModal'); if(!m) return; $('detailBox').innerHTML=html; m.hidden=false; document.body.style.overflow='hidden'; }
+function closeDetail(){ const m=$('detailModal'); if(!m) return; m.hidden=true; document.body.style.overflow=''; }
+document.addEventListener('click', e=>{
+  const m=$('detailModal');
+  if(m && !m.hidden && (e.target===m || e.target.closest('#detailModal .lightbox-close'))){ closeDetail(); return; }
+  if(e.target.closest('a,button,input,select,img')) return;
+  const card=e.target.closest('.cards article, .timeline .event');
+  if(card && card.dataset.detail) openDetail(card.dataset.detail);
+});
+document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ closeDetail(); closeLightbox(); }});
+const detailAttr = html => ` data-detail="${esc(html)}" tabindex="0" role="button" aria-label="Open details"`;
+
+const EVENT_IMAGES = [
+  [/1906|first game|shinny/i,'assets/1906-herald-full-column.jpg'],
+  [/golden eagles|salt palace/i,'assets/salt-palace-1990.jpg'],
+  [/olympic|2002|cauldron/i,'assets/olympic-cauldron-2002.jpg'],
+  [/grizzlies|turner cup/i,'assets/doug-doull-grizzlies-2004.jpg'],
+  [/mammoth|nhl|winter classic/i,'assets/delta-center-2023.jpg'],
+  [/zamboni/i,'assets/zamboni-patent-1953.jpg'],
+  [/oval|speed skating/i,'assets/olympic-oval-2012.jpg'],
+  [/peaks|provo/i,'assets/peaks-arena-2017.jpg'],
+  [/maverik|e center|west valley/i,'assets/maverik-center-2017.jpg'],
+];
+const eventImage = e => (EVENT_IMAGES.find(([re])=>re.test(e.title+' '+e.summary+' '+e.place))||[])[1];
+const yearOf = e => { const m=String(e.date).match(/(1[89]\d\d|20\d\d)/); return m?+m[1]:0; };
+
+function eventHtml(e){
+  const img=eventImage(e);
+  const full=`${img?`<img class="detail-img" src="${img}" alt="">`:''}<time>${esc(e.date)}</time> ${badge(e.confidence)}<h3>${esc(e.title)}</h3><p class="meta">${esc(e.place)} · ${esc(e.category)}</p><p>${esc(e.summary)}</p>${sourceLink(e.source)}`;
+  return `<div class="event"${detailAttr(full)}><time>${esc(e.date)}</time>${badge(e.confidence)}
+    <h3>${esc(e.title)}</h3><p class="meta">${esc(e.place)} · ${esc(e.category)}</p>
+    <p>${esc(clip(e.summary))}${more(e.summary)}</p>${sourceLink(e.source)}</div>`;
+}
+function renderEvents(){
+  if(!$('events')) return;
+  const q=$('eventSearch').value.toLowerCase(), f=$('eventFilter').value, era=$('eraFilter')?.value||'';
+  const [lo,hi]=era?era.split('-').map(Number):[0,9999];
+  $('events').innerHTML=D.events.filter(e=>(!f||e.category===f)&&yearOf(e)>=lo&&yearOf(e)<=hi&&match(e,q)).map(eventHtml).join('')
     || '<p>No moments match your search yet.</p>';
 }
-
-function renderPeople() {
-  const q = $('peopleSearch').value.toLowerCase(), f = $('peopleFilter').value.toLowerCase();
-  $('peopleGrid').innerHTML = D.people
-    .filter(x => (!f || match(x, f)) && match(x, q))
-    .map(x => `<article><h3>${esc(x.name)}</h3>
-      <p class="meta">${esc(x.role)} · ${esc(x.years)} · ${esc(x.place)}</p>
-      <p>${esc(x.summary)}</p>${badge(x.confidence)} ${sourceLink(x.source)}</article>`).join('')
+function renderTeaser(){
+  if(!$('eventTeaser')) return;
+  const picks=[1906,1949,1957,1963,1969,1996,2002,2024];
+  const chosen=picks.map(y=>D.events.find(e=>yearOf(e)===y)).filter(Boolean);
+  $('eventTeaser').innerHTML=chosen.map(eventHtml).join('');
+}
+function cardHtml(title,meta,body,extra,source){
+  const full=`<h3>${esc(title)}</h3><p class="meta">${esc(meta)}</p><p>${esc(body)}</p>${extra||''} ${sourceLink(source)}`;
+  return `<article${detailAttr(full)}><h3>${esc(title)}</h3><p class="meta">${esc(meta)}</p>
+    <p>${esc(clip(body))}${more(body)}</p>${extra||''} ${sourceLink(source)}</article>`;
+}
+function renderPeople(){
+  if(!$('peopleGrid')) return;
+  const q=$('peopleSearch').value.toLowerCase(), f=$('peopleFilter').value.toLowerCase();
+  $('peopleGrid').innerHTML=D.people.filter(x=>(!f||match(x,f))&&match(x,q))
+    .map(x=>cardHtml(x.name,`${x.role} · ${x.years} · ${x.place}`,x.summary,badge(x.confidence),x.source)).join('')
     || '<p>No one matches your search yet.</p>';
 }
-
-function renderFacilities() {
-  const q = $('rinkSearch').value.toLowerCase(), f = $('rinkFilter').value;
-  $('facilities').innerHTML = D.facilities
-    .filter(x => (!f || x.status === f) && match(x, q))
-    .map(x => `<article><h3>${esc(x.name)}</h3>
-      <p class="meta">${esc(x.place)} · ${esc(x.type)}</p>
-      <p><strong>${esc(x.opened)} – ${esc(x.closed)}</strong>${x.sheets ? ` · ${esc(x.sheets)} sheet${x.sheets > 1 ? 's' : ''}` : ''}</p>
-      <p>${esc(x.notes)}</p>${statusBadge(x.status)} ${sourceLink(x.source)}</article>`).join('')
+function renderFacilities(){
+  if(!$('facilities')) return;
+  const q=$('rinkSearch').value.toLowerCase(), f=$('rinkFilter').value;
+  $('facilities').innerHTML=D.facilities.filter(x=>(!f||x.status===f)&&match(x,q))
+    .map(x=>cardHtml(x.name,`${x.place} · ${x.type} · ${x.opened} – ${x.closed}${x.sheets?` · ${x.sheets} sheet${x.sheets>1?'s':''}`:''}`,x.notes,statusBadge(x.status),x.source)).join('')
     || '<p>No rinks match your search yet.</p>';
 }
-
-function renderOutdoor() {
-  $('outdoorGrid').innerHTML = D.outdoor.map(x => `<article><h3>${esc(x.title)}</h3>
-    <p class="meta">${esc(x.years)} · ${esc(x.place)}</p><p>${esc(x.summary)}</p>
-    ${badge(x.confidence)} ${sourceLink(x.source)}</article>`).join('');
+function renderOutdoor(){
+  if(!$('outdoorGrid')) return;
+  $('outdoorGrid').innerHTML=D.outdoor.map(x=>cardHtml(x.title||x.era,`${x.years} · ${x.place||''}`,x.summary,badge(x.confidence),x.source)).join('');
 }
-
-function renderTeams() {
-  const q = $('teamSearch').value.toLowerCase();
-  $('teamHistories').innerHTML = D.team_histories
-    .filter(x => match(x, q))
-    .map(x => `<article><h3>${esc(x.name)}</h3>
-      <p class="meta">${esc(x.years)} · ${esc(x.level)} · ${esc(x.home)}</p>
-      <p>${esc(x.summary)}</p>${badge(x.confidence)} ${sourceLink(x.source)}</article>`).join('')
+function renderTeams(){
+  if(!$('teamHistories')) return;
+  const q=$('teamSearch').value.toLowerCase();
+  $('teamHistories').innerHTML=D.team_histories.filter(x=>match(x,q))
+    .map(x=>cardHtml(x.name,`${x.years} · ${x.level} · ${x.home}`,x.summary,badge(x.confidence),x.source)).join('')
     || '<p>No teams match your search yet.</p>';
-  $('teamGrid').innerHTML = D.teams
-    .filter(x => match(x, q))
-    .map(x => `<article><h3>${esc(x.name)}</h3>
-      <p class="meta">${esc(x.years)} · ${esc(x.level)} · ${esc(x.place)}</p>
-      <p>${esc(x.notes)}</p>${badge(x.confidence)} ${sourceLink(x.source)}</article>`).join('');
+  $('teamGrid').innerHTML=D.teams.filter(x=>match(x,q))
+    .map(x=>cardHtml(x.name,`${x.years} · ${x.level} · ${x.place}`,x.notes,badge(x.confidence),x.source)).join('');
 }
-
-function renderChart() {
-  const max = Math.max(...D.sheet_counts.map(x => x.sheets));
-  $('sheetChart').innerHTML = D.sheet_counts.map(x =>
+function renderChart(){
+  if(!$('sheetChart')) return;
+  const max=Math.max(...D.sheet_counts.map(x=>x.sheets));
+  $('sheetChart').innerHTML=D.sheet_counts.map(x=>
     `<div class="bar" title="${esc(x.year)}: ${esc(x.sheets)} sheets"><b>${esc(x.sheets)}</b>
-     <i style="height:${Math.max(4, x.sheets / max * 130)}px"></i><span>${esc(x.year)}</span></div>`).join('');
+     <i style="height:${Math.max(4,x.sheets/max*130)}px"></i><span>${esc(x.year)}</span></div>`).join('');
 }
-
-function renderGallery() {
-  const shown = D.photos.filter(x => x.publishable);
-  $('photoGrid').innerHTML = shown.map(x => `<article>
-    <a href="${esc(x.source_url || x.image_url)}"><img loading="lazy" src="${esc(x.image_url)}" alt="${esc(x.title)}"></a>
-    <div class="photo-body"><h3>${esc(x.title)}</h3>
-    <p>${esc(x.description || '')}</p>
-    <p class="meta">${esc(x.credit || x.rights)}</p>${sourceLink(x.source_url, 'View original')}</div></article>`).join('');
+function renderGallery(){
+  if(!$('photoGrid')) return;
+  $('photoGrid').innerHTML=D.photos.filter(x=>x.publishable).map(x=>`<article>
+    <a href="${esc(x.source_url||x.image_url)}"><img loading="lazy" src="${esc(x.image_url)}" alt="${esc(x.title)}"></a>
+    <div class="photo-body"><h3>${esc(x.title)}</h3><p>${esc(clip(x.description||'',160))}</p>
+    <p class="meta">${esc(x.credit||x.rights)}</p>${sourceLink(x.source_url,'View original')}</div></article>`).join('');
 }
-
-function renderSources() {
-  const card = s => `<a href="${esc(s.url)}"><strong>${esc(s.title)}</strong><span>${esc(s.holder)} — ${esc(s.notes)}</span></a>`;
-  $('sources').innerHTML = D.sources.map(card).join('');
-  const collections = D.sources.filter(s => /photo|museum|library|archive|collection/i.test(s.title + s.notes));
-  $('collections').innerHTML = (collections.length ? collections : D.sources).map(card).join('');
+function renderSources(){
+  if(!$('sources')) return;
+  const card=s=>`<a href="${esc(s.url)}"><strong>${esc(s.title)}</strong><span>${esc(s.holder)} — ${esc(s.notes)}</span></a>`;
+  $('sources').innerHTML=D.sources.map(card).join('');
+  const collections=D.sources.filter(s=>/photo|museum|library|archive|collection/i.test(s.title+s.notes));
+  if($('collections')) $('collections').innerHTML=(collections.length?collections:D.sources).map(card).join('');
 }
-
-[...new Set(D.events.map(e => e.category))].sort().forEach(c => {
-  const o = document.createElement('option'); o.value = o.textContent = c; $('eventFilter').appendChild(o);
-});
-['eventSearch', 'eventFilter'].forEach(id => $(id).addEventListener('input', renderEvents));
-['peopleSearch', 'peopleFilter'].forEach(id => $(id).addEventListener('input', renderPeople));
-['rinkSearch', 'rinkFilter'].forEach(id => $(id).addEventListener('input', renderFacilities));
-$('teamSearch').addEventListener('input', renderTeams);
-renderEvents(); renderPeople(); renderFacilities(); renderOutdoor(); renderTeams();
-renderChart(); renderGallery(); renderSources(); renderToday();
+if($('eventFilter')) [...new Set(D.events.map(e=>e.category))].sort().forEach(c=>{
+  const o=document.createElement('option'); o.value=o.textContent=c; $('eventFilter').appendChild(o); });
+[['eventSearch','input',renderEvents],['eventFilter','input',renderEvents],['eraFilter','change',renderEvents],
+ ['peopleSearch','input',renderPeople],['peopleFilter','input',renderPeople],
+ ['rinkSearch','input',renderFacilities],['rinkFilter','input',renderFacilities],
+ ['teamSearch','input',renderTeams]].forEach(([id,ev,fn])=>$(id)?.addEventListener(ev,fn));
+renderEvents(); renderTeaser(); renderPeople(); renderFacilities(); renderOutdoor(); renderTeams();
+renderChart(); renderGallery(); renderSources();
 
 // Full-resolution pop-up for gallery and story images
-const lightbox = $('lightbox');
-function openLightbox(src, captionHtml, alt) {
-  $('lightboxImg').src = src; $('lightboxImg').alt = alt || '';
-  $('lightboxCaption').innerHTML = captionHtml || '';
-  lightbox.hidden = false; document.body.style.overflow = 'hidden';
-}
-function closeLightbox() { lightbox.hidden = true; $('lightboxImg').src = ''; document.body.style.overflow = ''; }
-lightbox.addEventListener('click', e => { if (e.target === lightbox || e.target.closest('.lightbox-close')) closeLightbox(); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
-document.addEventListener('click', e => {
-  const img = e.target.closest('.photos img, .story-img, .hero-figure img');
-  if (!img) return;
+function openLightbox(src,captionHtml,alt){ const l=$('lightbox'); if(!l) return;
+  $('lightboxImg').src=src; $('lightboxImg').alt=alt||''; $('lightboxCaption').innerHTML=captionHtml||'';
+  l.hidden=false; document.body.style.overflow='hidden'; }
+function closeLightbox(){ const l=$('lightbox'); if(!l||l.hidden) return;
+  l.hidden=true; $('lightboxImg').src=''; document.body.style.overflow=''; }
+document.addEventListener('click',e=>{
+  const l=$('lightbox');
+  if(l && !l.hidden && (e.target===l || e.target.closest('#lightbox .lightbox-close'))){ closeLightbox(); return; }
+  const img=e.target.closest('.photos img, .story-img, .hero-figure img, .detail-img');
+  if(!img) return;
   e.preventDefault();
-  const card = img.closest('article, figure');
-  const title = card?.querySelector('h3')?.textContent || img.alt;
-  const credit = card?.querySelector('.meta, figcaption')?.textContent || '';
-  const source = card?.querySelector('a[href^="http"]')?.href;
-  openLightbox(img.src, `<strong>${esc(title)}</strong>${credit ? ' — ' + esc(credit) : ''}${source ? ` · <a href="${esc(source)}">View original</a>` : ''}`, img.alt);
+  const card=img.closest('article, figure, .detail-box');
+  const title=card?.querySelector('h3')?.textContent||img.alt;
+  const credit=card?.querySelector('.meta, figcaption')?.textContent||'';
+  const source=card?.querySelector('a[href^="http"]')?.href;
+  openLightbox(img.src,`<strong>${esc(title)}</strong>${credit?' — '+esc(credit):''}${source?` · <a href="${esc(source)}">View original</a>`:''}`,img.alt);
 });
-
-function renderToday() {
-  const grid = $('todayGrid'); if (!grid || !D.today) return;
-  const cats = [...new Set(D.today.map(x => x.category))];
-  const sel = $('todayFilter');
-  if (sel && sel.options.length === 1) cats.forEach(c => { const o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o); });
-  const q = ($('todaySearch')?.value || '').toLowerCase();
-  const f = sel?.value || '';
-  grid.innerHTML = D.today
-    .filter(x => (!f || x.category === f) && (!q || JSON.stringify(x).toLowerCase().includes(q)))
-    .map(x => `<article class="card"><p class="meta">${esc(x.category)} · ${esc(x.meta)}</p><h3>${esc(x.name)}</h3><p>${esc(x.summary)}</p><p><a href="${esc(x.url)}">Official site</a></p></article>`)
-    .join('') || '<p>No matches — try another search.</p>';
-}
-$('todaySearch')?.addEventListener('input', renderToday);
-$('todayFilter')?.addEventListener('change', renderToday);
-renderToday();
