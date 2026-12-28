@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rinks — Utah Hockey History</title><meta name="description" content="Lost rinks and living rinks: every indoor ice sheet in Utah history, plus outdoor ice.">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Utah Hockey History</a>
+  <nav aria-label="Sections">
+    <a href="index.html#story">Story</a><a href="timeline.html">Timeline</a><a href="people.html">People</a><a href="rinks.html">Rinks</a>
+    <a href="teams.html">Teams</a><a href="index.html#gallery">Gallery</a><a href="today.html">Hockey Today</a><a href="index.html#explore">Explore</a>
+  </nav>
+</header>
+<main><section id="rinks">
+  <div class="section-head">
+    <div><p class="kicker">Rinks</p><h2>Lost rinks, living rinks</h2>
+    <p class="section-intro">Utah went from zero indoor sheets in 1906 to more than twenty. Here's where Utah has skated — and where it skates now.</p></div>
+    <div class="controls">
+      <input id="rinkSearch" type="search" placeholder="Search rinks…" aria-label="Search rinks">
+      <select id="rinkFilter" aria-label="Filter rinks by status">
+        <option value="">All rinks</option><option value="Operating">Still operating</option><option value="Lost">Lost</option>
+      </select>
+    </div>
+  </div>
+  <div class="chart-wrap">
+    <h3>Indoor ice sheets in Utah, by benchmark year</h3>
+    <div id="sheetChart" class="chart" role="img" aria-label="Bar chart of indoor ice sheets in Utah by benchmark year"></div>
+    <p class="fine">Each permanent indoor surface counts separately. Outdoor and temporary event ice are not included.</p>
+  </div>
+  <div id="facilities" class="cards"></div>
+
+  <div class="subhead"><p class="kicker">Outdoor ice</p><h3>Before the roof: ponds, town rinks, and ribbons</h3>
+  <p class="section-intro">For most of Utah's hockey history, the rink was whatever froze: ponds, mill races, flooded schoolyards, and town sheets cleared by hand. Today, ice ribbons and skate loops carry that tradition on.</p></div>
+  <div id="outdoorGrid" class="cards"></div>
+</section>
+</main>
+<footer><p><strong>Utah Hockey History</strong> — <a href="index.html">back to the story</a> · <a href="today.html">Hockey Today</a></p></footer>
+<div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Full-size image">
+  <button class="lightbox-close" aria-label="Close">×</button>
+  <figure><img id="lightboxImg" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+</div>
+<div id="detailModal" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Details">
+  <button class="lightbox-close" aria-label="Close">×</button>
+  <div class="detail-box" id="detailBox"></div>
+</div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
