@@ -58,9 +58,12 @@ function renderTeaser(){
   const chosen=picks.map(y=>D.events.find(e=>yearOf(e)===y)).filter(Boolean);
   $('eventTeaser').innerHTML=chosen.map(eventHtml).join('');
 }
+const ACCENTS=[[/golden eagles/i,'accent-eagles'],[/grizzlies/i,'accent-grizzlies'],[/mammoth|ryan and ashley smith/i,'accent-mammoth'],
+ [/larry h\. miller/i,'accent-jazz'],[/art teece/i,'accent-eagles'],[/icelanders|seagulls/i,'accent-icelanders']];
+const accentClass=t=>(ACCENTS.find(([re])=>re.test(t))||[])[1]||'';
 function cardHtml(title,meta,body,extra,source){
   const full=`<h3>${esc(title)}</h3><p class="meta">${esc(meta)}</p><p>${esc(body)}</p>${extra||''} ${sourceLink(source)}`;
-  return `<article${detailAttr(full)}><h3>${esc(title)}</h3><p class="meta">${esc(meta)}</p>
+  return `<article class="${accentClass(title)}"${detailAttr(full)}><h3>${esc(title)}</h3><p class="meta">${esc(meta)}</p>
     <p>${esc(clip(body))}${more(body)}</p>${extra||''} ${sourceLink(source)}</article>`;
 }
 function renderPeople(){
