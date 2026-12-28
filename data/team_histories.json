@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Salt Lake Icelanders / Iceland Hockey Club",
+    "years": "1949–1958",
+    "level": "Senior/amateur",
+    "home": "Hygeia Iceland",
+    "summary": "Mid-century anchor after Hygeia opened. Played Logan, Provo Canadian Club, Utah Aggies and Intermountain opponents; 1954 regional loop with Idaho Falls, Jackson Hole and Montana School of Mines.",
+    "confidence": "Reported"
+  },
+  {
+    "name": "Salt Lake City Seagulls",
+    "years": "1958–1961",
+    "level": "Independent senior",
+    "home": "Hygeia Iceland",
+    "summary": "Bridge team between Icelanders and professional era; seasons and rosters need newspaper-level reconstruction.",
+    "confidence": "Reported"
+  },
+  {
+    "name": "Salt Lake Golden Eagles",
+    "years": "1969–1994",
+    "level": "Professional WHL/CHL/IHL",
+    "home": "Salt Palace, Delta Center",
+    "summary": "Founded by Dan Meyer in 1968; first game Oct. 10, 1969. Five championships: Adams Cups 1975, 1980, 1981; Turner Cups 1987, 1988. Ownership passed Meyer → Finley/NHL → Teece/Acord → Larry H. Miller. Left for Detroit in 1994.",
+    "confidence": "Verified"
+  },
+  {
+    "name": "Utah Grizzlies I",
+    "years": "1995–2005",
+    "level": "Professional IHL/AHL",
+    "home": "Delta Center, E Center",
+    "summary": "Arrived from Denver in 1995 and won 1996 Turner Cup before 17,381 at Delta Center. IHL to 2001, AHL 2001–05, then sold/moved toward Cleveland.",
+    "confidence": "Verified"
+  },
+  {
+    "name": "Utah Grizzlies II",
+    "years": "2005–2026",
+    "level": "Professional ECHL",
+    "home": "Maverik Center",
+    "summary": "ECHL replacement kept Grizzlies name in West Valley for two decades; more than 200 Grizzlies across eras reached NHL. Moved to Trenton for 2026–27 per reports.",
+    "confidence": "Reported"
+  },
+  {
+    "name": "Utah Mammoth",
+    "years": "2024–present",
+    "level": "NHL",
+    "home": "Delta Center",
+    "summary": "Approved Apr. 18, 2024; Utah Hockey Club in 2024–25, Mammoth from May 7, 2025. Practice sheets in Sandy and Winter Classic at Rice-Eccles mark NHL consolidation.",
+    "confidence": "Verified"
+  },
+  {
+    "name": "College hockey: Utah, Utah State, Weber State, BYU, UVU",
+    "years": "1953–present, with earlier leads",
+    "level": "College/club",
+    "home": "Logan, Ogden, Salt Lake, Provo, Orem",
+    "summary": "Utah Aggies by 1953; Weber State founded 1994 after Ogden sheet; modern ACHA programs at Utah, Utah State, Weber State, UVU and formerly BYU. BYU c.1912 pond photo remains a lead.",
+    "confidence": "Reported"
+  },
+  {
+    "name": "Junior hockey: Mustangs, Outliers, Oilers, Yeti, Blades",
+    "years": "2000s–present",
+    "level": "Junior",
+    "home": "Ogden, West Valley, Vernal, Park City",
+    "summary": "Olympic-legacy junior teams spread high-level youth hockey beyond Salt Lake; season-by-season inventory to expand.",
+    "confidence": "Reported"
+  },
+  {
+    "name": "Women's and girls' hockey",
+    "years": "2002–present documented; earlier gap",
+    "level": "Women/girls",
+    "home": "Statewide",
+    "summary": "2002 Olympic women's hockey at E Center/Peaks; Utah Lady Grizzlies are state's only all-girls organization in recent reports; University of Utah ACHA women. Pre-1990 history is a priority gap.",
+    "confidence": "Reported"
+  }
+]
