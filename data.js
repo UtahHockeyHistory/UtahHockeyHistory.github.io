@@ -476,6 +476,15 @@ window.UHH_DATA = {
    "confidence": "Verified",
    "summary": "Utah won its 100th franchise game 3–2 in overtime at Colorado on Dylan Guenther's winner, in a 2025–26 season that brought the first playoff berth and Guenther's first 40-goal campaign.",
    "source": "https://www.nhl.com/news/the-road-to-100-feature-12-18-26"
+  },
+  {
+   "date": "1963",
+   "title": "Winter Garden opens in Provo — a rink inside a dome",
+   "place": "Provo",
+   "category": "Rinks",
+   "confidence": "Verified",
+   "summary": "The Winter Garden Ice Rink debuts at BYU's 1963 Winter Carnival inside a 240-foot thin-shell concrete dome — the first modern monolithic dome, built earth-formed over a dirt mound. Sold to Paul Ream in 1967, it becomes the Ream's Turtle grocery store until demolition in 2006.",
+   "source": "https://monolithicdome.com/raising-and-razing-reams-turtle"
   }
  ],
  "facilities": [
@@ -731,6 +740,17 @@ window.UHH_DATA = {
    "status": "Lost",
    "notes": "City/WPA rink in the old baseball park; 300 children at the December 1938 opening. Skating later moved to Provo Boat Harbor.",
    "source": "https://www.hmdb.org/m.asp?m=223675"
+  },
+  {
+   "name": "Winter Garden Ice Rink (Ream's Turtle)",
+   "place": "Provo",
+   "type": "Indoor ice rink in thin-shell concrete dome",
+   "opened": "1963",
+   "closed": "1967 (converted to Ream's store; demolished 2006)",
+   "sheets": 1,
+   "status": "Lost",
+   "notes": "A triaxial elliptical concrete dome, 240 by 160 feet and 40 feet high, earth-formed over a sculpted dirt mound on an old Provo Brick and Tile clay bed. Designed by architect Lee Knell with BYU engineers Harry Hodson and Arnold Wilson for a column-free rink; debuted at BYU's 1963 Winter Carnival. Utah County skating classes ran here into 1966. Sold to Paul Ream and converted in 1967 to the Ream's general store locals called the Turtle; razed February 11, 2006.",
+   "source": "https://monolithicdome.com/raising-and-razing-reams-turtle"
   }
  ],
  "outdoor": [
