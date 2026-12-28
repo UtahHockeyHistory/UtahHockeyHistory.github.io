@@ -1,75 +1,12 @@
 [
   {
-    "date": "Before 1863",
-    "title": "Northwestern Shoshone shinny on Bear River ice",
-    "place": "Bear River",
+    "date": "1908–1909",
+    "title": "Hockey winters continue",
+    "place": "Salt Lake City",
     "category": "Origins",
     "confidence": "Reported",
-    "summary": "Indigenous ice stick-and-ball tradition described in a modern ESPN America 250 piece; not proof of continuity into Canadian-rules hockey.",
-    "source": "https://www.espn.ph/espn/story/_/id/49107413/america-250-espn-road-trip-utah-crossroads-looking-connection-sports-aj-dybantsa-utah-mammoth"
-  },
-  {
-    "date": "c. 1900",
-    "title": "Settler skating on ponds and homemade rinks",
-    "place": "Wasatch Front",
-    "category": "Origins",
-    "confidence": "Reported",
-    "summary": "Skating attested on mill ponds, Silver Lake, frozen rivers and homemade rinks; whether pioneers played organized hockey is still an open question.",
-    "source": "https://history.utah.gov/digital-collections"
-  },
-  {
-    "date": "Dec 23, 1905",
-    "title": "Skating race at the Mellen Rink",
-    "place": "Salt Lake City",
-    "category": "Rinks",
-    "confidence": "Verified",
-    "summary": "A named Salt Lake skating rink existed two weeks before the first known organized hockey game; whether hockey was played there is unknown.",
-    "source": "https://newspapers.lib.utah.edu/details?id=18222506"
-  },
-  {
-    "date": "Jan 6, 1906",
-    "title": "University Club introduces hockey; Salt Lake High School plays",
-    "place": "Salt Lake City",
-    "category": "Teams",
-    "confidence": "Verified",
-    "summary": "Earliest credible organized and high-school hockey found in Utah. Willie Harris scored twice for Salt Lake High School.",
-    "source": "https://newspapers.lib.utah.edu/details?id=11745572"
-  },
-  {
-    "date": "Jan 7, 1906",
-    "title": "“Ice Sports Have Captured Zion”",
-    "place": "Salt Lake City",
-    "category": "Media",
-    "confidence": "Verified",
-    "summary": "Salt Lake Herald reports six weeks of skating on numerous outdoor rinks and ponds.",
-    "source": "https://newspapers.lib.utah.edu/details?id=11745572"
-  },
-  {
-    "date": "c. 1912",
-    "title": "Claimed BYU students playing hockey on a Provo Canyon pond",
-    "place": "Provo Canyon",
-    "category": "College",
-    "confidence": "Lead",
-    "summary": "Coach-held photo reported in 2021; date and provenance need verification.",
-    "source": "https://www.achahockey.org/frozen-cougars-byu-club-hockey-team-may-be-forced-to-change-name-after-losing-university-affiliation"
-  },
-  {
-    "date": "Late 1930s",
-    "title": "Cliff Parrish outdoor rink and Park City ice carnivals",
-    "place": "Park City",
-    "category": "Rinks",
-    "confidence": "Verified",
-    "summary": "Ice carnivals included races and hockey; Mel Fletcher recalled shoveling snow from the sheet after storms.",
-    "source": "https://parkcityhistory.org/basketball-on-skates/"
-  },
-  {
-    "date": "Feb 1949",
-    "title": "Hygeia Iceland opens",
-    "place": "Sugar House, Salt Lake City",
-    "category": "Rinks",
-    "confidence": "Reported",
-    "summary": "Utah's first sustained artificial-ice hockey home, reported 200 × 85 ft near 1200 East and 2100 South.",
-    "source": "https://archiveswest.orbiscascade.org/ark:80444/xv295165"
+    "summary": "Newspapers reported hockey games and masked skating carnivals in January 1908 and “Good Ice for Hockey” in January 1909 — at least four consecutive winters of Salt Lake hockey.",
+    "source": "https://newspapers.lib.utah.edu/details?id=11868960"
   },
   {
     "date": "1949–1958",
@@ -108,67 +45,22 @@
     "source": "https://newspapers.lib.utah.edu/"
   },
   {
-    "date": "Dec 6, 1963",
-    "title": "Magna Ice Rink opens beside Cyprus High School pool",
-    "place": "Magna",
-    "category": "Rinks",
-    "confidence": "Verified",
-    "summary": "Later Cyprus Ice Rink at 3060 S. 8000 West; seasonal indoor ice roughly November to April.",
-    "source": "https://newspapers.lib.utah.edu/details?id=27673722"
-  },
-  {
-    "date": "Oct 10, 1969",
-    "title": "Salt Lake Golden Eagles' first game",
-    "place": "Salt Palace, Salt Lake City",
-    "category": "Professional",
-    "confidence": "Verified",
-    "summary": "Professional hockey arrives at scale; WHL, then CHL and IHL, with Adams and Turner Cup championships.",
-    "source": "https://www.nhl.com/news/topic/utah/historian-dave-soutter-says-utah-ready-for-hockey"
-  },
-  {
-    "date": "c. 1974",
-    "title": "Bountiful Recreation Center / “Bountiful Bubble”",
-    "place": "Bountiful",
-    "category": "Rinks",
+    "date": "1961",
+    "title": "The Crowns: Salt Lake's first youth team",
+    "place": "Hygeia Iceland, Sugar House",
+    "category": "Youth hockey",
+    "summary": "The Crowns, remembered as Salt Lake's first youth hockey team, take the ice at Hygeia Iceland — the start of organized youth hockey in Utah, a decade before the Golden Eagles.",
     "confidence": "Reported",
-    "summary": "Start year inferred from later reporting; replaced by South Davis Recreation Center in 2007.",
-    "source": "https://newspapers.lib.utah.edu/"
+    "source": "https://www.facebook.com/OldTimeUtahHockey"
   },
   {
-    "date": "Dec 10, 1985",
-    "title": "Hygeia ice-plant fire",
-    "place": "Sugar House",
-    "category": "Rinks",
+    "date": "1969–70",
+    "title": "The Sambos: Utah's first high-school team",
+    "place": "Hygeia Iceland, Sugar House",
+    "category": "High school",
+    "summary": "The Sambos skate as Utah's first high-school hockey team at Hygeia in 1969–70, the seed of today's 29-team Utah High School Hockey league.",
     "confidence": "Reported",
-    "summary": "High-school tournaments continued into February 1986, then the rink closed.",
-    "source": "https://southvalleyledger.com/articles/the-lost-sugar-house-rink-behind-the-utah-mammoth-s-winter-classic-look-fdc475"
-  },
-  {
-    "date": "Nov 1993",
-    "title": "Cyprus rink inoperable and seeking repair funds",
-    "place": "Magna",
-    "category": "Rinks",
-    "confidence": "Verified",
-    "summary": "Final closure and fate remain research questions.",
-    "source": "https://newspapers.lib.utah.edu/udn_files/a1/dc/a1dc70bd208a9723d80d4fba1e09221a26dd00b1.pdf"
-  },
-  {
-    "date": "Apr 2, 1994",
-    "title": "Weber County Ice Sheet opens",
-    "place": "Ogden",
-    "category": "Rinks",
-    "confidence": "Reported",
-    "summary": "Olympic-build era begins in Ogden; second sheet added in 2012.",
-    "source": "https://library.weber.edu/scua/history"
-  },
-  {
-    "date": "July 1995",
-    "title": "Utah Grizzlies relocation confirmed; Salt Lake awarded 2002 Olympics",
-    "place": "Salt Lake City",
-    "category": "Professional",
-    "confidence": "Verified",
-    "summary": "Grizzlies arrive for 1995–96; Olympic award was June 16, 1995.",
-    "source": "https://www.nhl.com/news/topic/utah/historian-dave-soutter-says-utah-ready-for-hockey"
+    "source": "https://www.facebook.com/OldTimeUtahHockey"
   },
   {
     "date": "1997–2002",
@@ -177,15 +69,6 @@
     "category": "Rinks",
     "confidence": "Verified",
     "summary": "Acord, E Center, Peaks, Murray County, SLC Sports Complex, Olympic Oval, Eccles and Vernal indoor ice expand the sheet count rapidly.",
-    "source": "https://engenmuseum.org/eccles-2002-olympic-winter-games-museum"
-  },
-  {
-    "date": "Feb 2002",
-    "title": "Salt Lake Winter Olympics hockey",
-    "place": "West Valley City / Provo",
-    "category": "Olympics",
-    "confidence": "Verified",
-    "summary": "Men's and women's Olympic hockey at E Center and Peaks Ice Arena.",
     "source": "https://engenmuseum.org/eccles-2002-olympic-winter-games-museum"
   },
   {
@@ -207,40 +90,40 @@
     "source": "https://utahmammothpr.com/records-history/"
   },
   {
-    "date": "Sep 2025",
-    "title": "Mammoth practice facility opens in Sandy",
-    "place": "Sandy",
+    "date": "Apr 2, 1994",
+    "title": "Weber County Ice Sheet opens",
+    "place": "Ogden",
     "category": "Rinks",
     "confidence": "Reported",
-    "summary": "Two NHL sheets; later Select Health Ice Center.",
-    "source": "https://utahmammothpr.com/records-history/"
+    "summary": "Olympic-build era begins in Ogden; second sheet added in 2012.",
+    "source": "https://library.weber.edu/scua/history"
   },
   {
-    "date": "Dec 31, 2026",
-    "title": "NHL Winter Classic scheduled at Rice-Eccles Stadium",
-    "place": "Salt Lake City",
-    "category": "Professional",
-    "confidence": "Reported",
-    "summary": "Mammoth vs. Avalanche on temporary outdoor event ice, with a Sugar House-inspired look.",
-    "source": "https://www.ksl.com/article/51654190/the-lost-sugar-house-ice-rink-that-inspired-utahs-nhl-winter-classic-look"
+    "date": "Aug 27, 1993",
+    "title": "Fire takes the Golden Spike Coliseum",
+    "place": "Ogden",
+    "category": "Rinks",
+    "confidence": "Verified",
+    "summary": "Fire — later ruled arson, never solved — destroyed the vacant Golden Spike Coliseum and its attached skating rink. The complex had sat empty since the county moved to the new Golden Spike Arena in 1988, ending plans to keep the old rink for youth hockey leagues; insurance paid out far more than the coliseum's pending $105,000 sale price.",
+    "source": "https://www.deseret.com/1993/8/30/19063396/did-vandals-start-fire-in-ogden/"
   },
   {
-    "date": "Jan 21, 1906",
-    "title": "A second game, two weeks later",
-    "place": "Salt Lake City",
+    "date": "Before 1863",
+    "title": "Northwestern Shoshone shinny on Bear River ice",
+    "place": "Bear River",
     "category": "Origins",
     "confidence": "Reported",
-    "summary": "The Salt Lake Herald billed another “Ice Hockey Game Today” two weeks after the January 6 debut — Utah hockey's first season had a schedule, not just a single game.",
-    "source": "https://newspapers.lib.utah.edu/details?id=11739350"
+    "summary": "Indigenous ice stick-and-ball tradition described in a modern ESPN America 250 piece; not proof of continuity into Canadian-rules hockey.",
+    "source": "https://www.espn.ph/espn/story/_/id/49107413/america-250-espn-road-trip-utah-crossroads-looking-connection-sports-aj-dybantsa-utah-mammoth"
   },
   {
-    "date": "1908–1909",
-    "title": "Hockey winters continue",
-    "place": "Salt Lake City",
-    "category": "Origins",
+    "date": "Dec 10, 1985",
+    "title": "Hygeia ice-plant fire",
+    "place": "Sugar House",
+    "category": "Rinks",
     "confidence": "Reported",
-    "summary": "Newspapers reported hockey games and masked skating carnivals in January 1908 and “Good Ice for Hockey” in January 1909 — at least four consecutive winters of Salt Lake hockey.",
-    "source": "https://newspapers.lib.utah.edu/details?id=11868960"
+    "summary": "High-school tournaments continued into February 1986, then the rink closed.",
+    "source": "https://southvalleyledger.com/articles/the-lost-sugar-house-rink-behind-the-utah-mammoth-s-winter-classic-look-fdc475"
   },
   {
     "date": "Dec 16, 1919",
@@ -261,6 +144,15 @@
     "source": "https://www.hmdb.org/m.asp?m=223675"
   },
   {
+    "date": "Dec 23, 1905",
+    "title": "Skating race at the Mellen Rink",
+    "place": "Salt Lake City",
+    "category": "Rinks",
+    "confidence": "Verified",
+    "summary": "A named Salt Lake skating rink existed two weeks before the first known organized hockey game; whether hockey was played there is unknown.",
+    "source": "https://newspapers.lib.utah.edu/details?id=18222506"
+  },
+  {
     "date": "Dec 23, 1939",
     "title": "Hockey on the Park City rink",
     "place": "Park City",
@@ -268,15 +160,6 @@
     "confidence": "Reported",
     "summary": "“Hockey Game Slated on Park City Rink,” the Salt Lake Telegram reported — contemporary confirmation of hockey in Cliff Parrish's ice-carnival era.",
     "source": "https://newspapers.lib.utah.edu/ark:/87278/s6gr10v1/18823440"
-  },
-  {
-    "date": "Nov 28, 1942",
-    "title": "Magna awaits its ice rink",
-    "place": "Magna",
-    "category": "Rinks",
-    "confidence": "Lead",
-    "summary": "“Magna Awaits Opening of Ice Skating Rink,” the Salt Lake Telegram reported in 1942 — Magna had ice two decades before the Cyprus rink. Its location and hockey use are still being researched.",
-    "source": "https://newspapers.lib.utah.edu/details?id=17056780"
   },
   {
     "date": "Dec 24, 1976",
@@ -288,13 +171,85 @@
     "source": "https://newspapers.lib.utah.edu/udn_files/bc/91/bc91f6102fc47f3ad18a4b36a8d9fb292122cda6.pdf"
   },
   {
-    "date": "Nov 18, 1993",
-    "title": "Cyprus rink's last winter",
+    "date": "Dec 31, 2026",
+    "title": "NHL Winter Classic scheduled at Rice-Eccles Stadium",
+    "place": "Salt Lake City",
+    "category": "Professional",
+    "confidence": "Reported",
+    "summary": "Mammoth vs. Avalanche on temporary outdoor event ice, with a Sugar House-inspired look.",
+    "source": "https://www.ksl.com/article/51654190/the-lost-sugar-house-ice-rink-that-inspired-utahs-nhl-winter-classic-look"
+  },
+  {
+    "date": "Dec 6, 1963",
+    "title": "Magna Ice Rink opens beside Cyprus High School pool",
     "place": "Magna",
     "category": "Rinks",
     "confidence": "Verified",
-    "summary": "“Cyprus rink has ice but no ice scraper,” the Magna Times reported: a donated Zamboni, an inoperable rink, and about $65,000 in repairs needed.",
-    "source": "https://newspapers.lib.utah.edu/udn_files/a1/dc/a1dc70bd208a9723d80d4fba1e09221a26dd00b1.pdf"
+    "summary": "Later Cyprus Ice Rink at 3060 S. 8000 West; seasonal indoor ice roughly November to April.",
+    "source": "https://newspapers.lib.utah.edu/details?id=27673722"
+  },
+  {
+    "date": "Feb 1949",
+    "title": "Hygeia Iceland opens",
+    "place": "Sugar House, Salt Lake City",
+    "category": "Rinks",
+    "confidence": "Reported",
+    "summary": "Utah's first sustained artificial-ice hockey home, reported 200 × 85 ft near 1200 East and 2100 South.",
+    "source": "https://archiveswest.orbiscascade.org/ark:80444/xv295165"
+  },
+  {
+    "date": "Feb 2002",
+    "title": "Salt Lake Winter Olympics hockey",
+    "place": "West Valley City / Provo",
+    "category": "Olympics",
+    "confidence": "Verified",
+    "summary": "Men's and women's Olympic hockey at E Center and Peaks Ice Arena.",
+    "source": "https://engenmuseum.org/eccles-2002-olympic-winter-games-museum"
+  },
+  {
+    "date": "Jan 21, 1906",
+    "title": "A second game, two weeks later",
+    "place": "Salt Lake City",
+    "category": "Origins",
+    "confidence": "Reported",
+    "summary": "The Salt Lake Herald billed another “Ice Hockey Game Today” two weeks after the January 6 debut — Utah hockey's first season had a schedule, not just a single game.",
+    "source": "https://newspapers.lib.utah.edu/details?id=11739350"
+  },
+  {
+    "date": "Jan 6, 1906",
+    "title": "University Club introduces hockey; Salt Lake High School plays",
+    "place": "Salt Lake City",
+    "category": "Teams",
+    "confidence": "Verified",
+    "summary": "Earliest credible organized and high-school hockey found in Utah. Willie Harris scored twice for Salt Lake High School.",
+    "source": "https://newspapers.lib.utah.edu/details?id=11745572"
+  },
+  {
+    "date": "Jan 7, 1906",
+    "title": "“Ice Sports Have Captured Zion”",
+    "place": "Salt Lake City",
+    "category": "Media",
+    "confidence": "Verified",
+    "summary": "Salt Lake Herald reports six weeks of skating on numerous outdoor rinks and ponds.",
+    "source": "https://newspapers.lib.utah.edu/details?id=11745572"
+  },
+  {
+    "date": "July 1995",
+    "title": "Utah Grizzlies relocation confirmed; Salt Lake awarded 2002 Olympics",
+    "place": "Salt Lake City",
+    "category": "Professional",
+    "confidence": "Verified",
+    "summary": "Grizzlies arrive for 1995–96; Olympic award was June 16, 1995.",
+    "source": "https://www.nhl.com/news/topic/utah/historian-dave-soutter-says-utah-ready-for-hockey"
+  },
+  {
+    "date": "Late 1930s",
+    "title": "Cliff Parrish outdoor rink and Park City ice carnivals",
+    "place": "Park City",
+    "category": "Rinks",
+    "confidence": "Verified",
+    "summary": "Ice carnivals included races and hockey; Mel Fletcher recalled shoveling snow from the sheet after storms.",
+    "source": "https://parkcityhistory.org/basketball-on-skates/"
   },
   {
     "date": "March 1957",
@@ -306,12 +261,75 @@
     "source": "https://www.facebook.com/groups/625301040947509/posts/2555345691276358/"
   },
   {
-    "date": "Aug 27, 1993",
-    "title": "Fire takes the Golden Spike Coliseum",
-    "place": "Ogden",
+    "date": "Nov 18, 1993",
+    "title": "Cyprus rink's last winter",
+    "place": "Magna",
     "category": "Rinks",
     "confidence": "Verified",
-    "summary": "Fire — later ruled arson, never solved — destroyed the vacant Golden Spike Coliseum and its attached skating rink. The complex had sat empty since the county moved to the new Golden Spike Arena in 1988, ending plans to keep the old rink for youth hockey leagues; insurance paid out far more than the coliseum's pending $105,000 sale price.",
-    "source": "https://www.deseret.com/1993/8/30/19063396/did-vandals-start-fire-in-ogden/"
+    "summary": "“Cyprus rink has ice but no ice scraper,” the Magna Times reported: a donated Zamboni, an inoperable rink, and about $65,000 in repairs needed.",
+    "source": "https://newspapers.lib.utah.edu/udn_files/a1/dc/a1dc70bd208a9723d80d4fba1e09221a26dd00b1.pdf"
+  },
+  {
+    "date": "Nov 1993",
+    "title": "Cyprus rink inoperable and seeking repair funds",
+    "place": "Magna",
+    "category": "Rinks",
+    "confidence": "Verified",
+    "summary": "Final closure and fate remain research questions.",
+    "source": "https://newspapers.lib.utah.edu/udn_files/a1/dc/a1dc70bd208a9723d80d4fba1e09221a26dd00b1.pdf"
+  },
+  {
+    "date": "Nov 28, 1942",
+    "title": "Magna awaits its ice rink",
+    "place": "Magna",
+    "category": "Rinks",
+    "confidence": "Lead",
+    "summary": "“Magna Awaits Opening of Ice Skating Rink,” the Salt Lake Telegram reported in 1942 — Magna had ice two decades before the Cyprus rink. Its location and hockey use are still being researched.",
+    "source": "https://newspapers.lib.utah.edu/details?id=17056780"
+  },
+  {
+    "date": "Oct 10, 1969",
+    "title": "Salt Lake Golden Eagles' first game",
+    "place": "Salt Palace, Salt Lake City",
+    "category": "Professional",
+    "confidence": "Verified",
+    "summary": "Professional hockey arrives at scale; WHL, then CHL and IHL, with Adams and Turner Cup championships.",
+    "source": "https://www.nhl.com/news/topic/utah/historian-dave-soutter-says-utah-ready-for-hockey"
+  },
+  {
+    "date": "Sep 2025",
+    "title": "Mammoth practice facility opens in Sandy",
+    "place": "Sandy",
+    "category": "Rinks",
+    "confidence": "Reported",
+    "summary": "Two NHL sheets; later Select Health Ice Center.",
+    "source": "https://utahmammothpr.com/records-history/"
+  },
+  {
+    "date": "c. 1900",
+    "title": "Settler skating on ponds and homemade rinks",
+    "place": "Wasatch Front",
+    "category": "Origins",
+    "confidence": "Reported",
+    "summary": "Skating attested on mill ponds, Silver Lake, frozen rivers and homemade rinks; whether pioneers played organized hockey is still an open question.",
+    "source": "https://history.utah.gov/digital-collections"
+  },
+  {
+    "date": "c. 1912",
+    "title": "Claimed BYU students playing hockey on a Provo Canyon pond",
+    "place": "Provo Canyon",
+    "category": "College",
+    "confidence": "Lead",
+    "summary": "Coach-held photo reported in 2021; date and provenance need verification.",
+    "source": "https://www.achahockey.org/frozen-cougars-byu-club-hockey-team-may-be-forced-to-change-name-after-losing-university-affiliation"
+  },
+  {
+    "date": "c. 1974",
+    "title": "Bountiful Recreation Center / “Bountiful Bubble”",
+    "place": "Bountiful",
+    "category": "Rinks",
+    "confidence": "Reported",
+    "summary": "Start year inferred from later reporting; replaced by South Davis Recreation Center in 2007.",
+    "source": "https://newspapers.lib.utah.edu/"
   }
 ]
