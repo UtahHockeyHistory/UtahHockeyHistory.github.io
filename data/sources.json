@@ -58,5 +58,23 @@
     "holder": "Zamboni Company",
     "url": "https://zamboni.com/about/zamboni-archives/the-zamboni-story/2/",
     "notes": "Frank Zamboni and Model A."
+  },
+  {
+    "title": "Golden Eagles History Minute",
+    "holder": "Salt Lake City Television / Internet Archive",
+    "url": "https://archive.org/details/Salt_Lake_City_History_Minute_-_The_Salt_Lake_Golden_Eagles",
+    "notes": "Short video history of the Salt Lake Golden Eagles, free to stream."
+  },
+  {
+    "title": "HockeyDB",
+    "holder": "HockeyDB.com",
+    "url": "https://www.hockeydb.com/",
+    "notes": "Season-by-season records for the Golden Eagles, Grizzlies, and Utah players."
+  },
+  {
+    "title": "Elite Prospects",
+    "holder": "Elite Prospects",
+    "url": "https://www.eliteprospects.com/",
+    "notes": "All-time scoring leaders and player records for Utah teams."
   }
 ]
