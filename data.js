@@ -2838,6 +2838,41 @@ window.UHH_DATA = {
    "meta": "UAHA official page",
    "summary": "Announcements from Utah's USA Hockey affiliate.",
    "url": "https://www.facebook.com/UtahAmateurHockey"
+  },
+  {
+   "name": "Utah Women's Hockey (Facebook group)",
+   "category": "Community",
+   "meta": "523 members · public group",
+   "summary": "Find women's teams and info; team and rink files in the group.",
+   "url": "https://facebook.com/groups/217916481562160/"
+  },
+  {
+   "name": "The NHL in SLC (Facebook group)",
+   "category": "Community",
+   "meta": "8,000 members · public group",
+   "summary": "Utah's largest hockey fan community, Mammoth-era with deep Golden Eagles memory.",
+   "url": "https://facebook.com/groups/606903961330070/"
+  },
+  {
+   "name": "Utah Hockey fans (Facebook group)",
+   "category": "Community",
+   "meta": "Public group",
+   "summary": "Fan group for Utah's NHL team.",
+   "url": "https://facebook.com/groups/262578316917590/"
+  },
+  {
+   "name": "Salt Lake Golden Eagles (Facebook group)",
+   "category": "Community",
+   "meta": "1,000 members · private group",
+   "summary": "Old-time hockey: Golden Eagles fans, photos, and memories. Request to join.",
+   "url": "https://facebook.com/groups/66481319745/"
+  },
+  {
+   "name": "Just PUCKin' Around (Facebook group)",
+   "category": "Community",
+   "meta": "702 members · private group",
+   "summary": "Northern Utah weekend drop-in hockey organization (Acord, County, Steiner). Request to join.",
+   "url": "https://facebook.com/groups/423525694957893/"
   }
  ]
 };
