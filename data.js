@@ -485,6 +485,24 @@ window.UHH_DATA = {
    "confidence": "Verified",
    "summary": "The Winter Garden Ice Rink debuts at BYU's 1963 Winter Carnival inside a 240-foot thin-shell concrete dome — the first modern monolithic dome, built earth-formed over a dirt mound. Sold to Paul Ream in 1967, it becomes the Ream's Turtle grocery store until demolition in 2006.",
    "source": "https://monolithicdome.com/raising-and-razing-reams-turtle"
+  },
+  {
+   "date": "May 15, 1949",
+   "title": "Iceland Hockey Club beats Logan at Hygeia",
+   "place": "Salt Lake City",
+   "category": "Teams",
+   "confidence": "Reported",
+   "summary": "Utah's first indoor rink era begins with the Iceland Hockey Club defeating Logan 3–2 at Hygeia Iceland; the club went 12–0 in 1950.",
+   "source": "https://utahhockeyhistory.github.io/"
+  },
+  {
+   "date": "January 1963",
+   "title": "Utah Valley Pioneers at home in the Winter Garden",
+   "place": "Provo",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "BYU's 1963 Banyan yearbook names the Utah Valley Pioneers — mostly BYU students — as the Winter Garden's home team, with several home stands in the new dome and a hockey game in the January 1963 Winter Carnival.",
+   "source": "https://archive.org/"
   }
  ],
  "facilities": [
@@ -538,7 +556,7 @@ window.UHH_DATA = {
    "closed": "1986",
    "sheets": 1,
    "status": "Lost",
-   "notes": "Icelanders, Seagulls, youth/HS, Golden Eagles practices."
+   "notes": "Icelanders, Seagulls, youth/HS, Golden Eagles practices. The Iceland Hockey Club beat Logan 3–2 here on May 15, 1949, went 12–0 in 1950, and played for the 1957–58 Western US Intermediate Championship, twice facing Evel Knievel's Butte team."
   },
   {
    "name": "Weber County Ice Skating Rink (Golden Spike Coliseum)",
@@ -559,7 +577,7 @@ window.UHH_DATA = {
    "closed": "after 1993",
    "sheets": 1,
    "status": "Lost",
-   "notes": "Beside Cyprus HS pool; fate unknown."
+   "notes": "Beside Cyprus HS pool; fate unknown. Janice Duke Fisher managed the rink for years; it had a Zamboni by the late 1970s."
   },
   {
    "name": "Winter Garden Ice Rink (Ream's Turtle)",
@@ -569,7 +587,7 @@ window.UHH_DATA = {
    "closed": "1967 (converted to Ream's store; demolished 2006)",
    "sheets": 1,
    "status": "Lost",
-   "notes": "A triaxial elliptical concrete dome, 240 by 160 feet and 40 feet high, earth-formed over a sculpted dirt mound on an old Provo Brick and Tile clay bed. Designed by architect Lee Knell with BYU engineers Harry Hodson and Arnold Wilson for a column-free rink; debuted at BYU's 1963 Winter Carnival. Utah County skating classes ran here into 1966. Sold to Paul Ream and converted in 1967 to the Ream's general store locals called the Turtle; razed February 11, 2006. Address 1350 North 200 West. A period newspaper report has the Salt Lake Seagulls beating the Valley Pioneers 3–2 at the Winter Garden; BYU ran ice-skating classes there in 1965 under W. Grant Lee, and Orem/Provo recreation classes followed in 1966.",
+   "notes": "A triaxial elliptical concrete dome, 240 by 160 feet and 40 feet high, earth-formed over a sculpted dirt mound on an old Provo Brick and Tile clay bed. Designed by architect Lee Knell with BYU engineers Harry Hodson and Arnold Wilson for a column-free rink; debuted at BYU's 1963 Winter Carnival. Utah County skating classes ran here into 1966. Sold to Paul Ream and converted in 1967 to the Ream's general store locals called the Turtle; razed February 11, 2006. Address 1350 North 200 West. A period newspaper report has the Salt Lake Seagulls beating the Valley Pioneers 3–2 at the Winter Garden; BYU ran ice-skating classes there in 1965 under W. Grant Lee, and Orem/Provo recreation classes followed in 1966. Its home team was the Utah Valley Pioneers, mostly BYU students (1963 Banyan yearbook), with several home stands in the dome and a hockey game in BYU's January 1963 Winter Carnival.",
    "source": "https://monolithicdome.com/raising-and-razing-reams-turtle"
   },
   {
@@ -590,7 +608,7 @@ window.UHH_DATA = {
    "closed": "2006",
    "sheets": 1,
    "status": "Lost",
-   "notes": "Replaced by South Davis."
+   "notes": "Replaced by South Davis. Thirty-two years of hockey; torn down August 2006, its dasher boards reused at South Davis."
   },
   {
    "name": "Cottonwood Heights Ice Arena",
