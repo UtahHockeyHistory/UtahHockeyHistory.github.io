@@ -131,3 +131,9 @@ footer{padding:2.2rem clamp(1rem,5vw,4rem);border-top:1px solid var(--line);colo
 .tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
 .tab{border:1px solid var(--line,#cbd5e1);background:var(--card,#fff);color:inherit;border-radius:999px;padding:.45rem .95rem;cursor:pointer;font:inherit}
 .tab.active{background:#0b2a4a;color:#fff;border-color:#0b2a4a}
+
+.detail-box{background:#fff;color:#14273d;max-width:min(760px,94vw);max-height:88vh;overflow:auto;border-radius:16px;padding:1.6rem;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.detail-box h3{margin:.4rem 0}
+.detail-img{width:100%;max-height:46vh;object-fit:cover;border-radius:12px;cursor:zoom-in;margin-bottom:1rem}
+.more-link{color:#0b5cad;font-weight:600;white-space:nowrap}
+.cards article[data-detail],.timeline .event[data-detail]{cursor:pointer}
