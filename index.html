@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utah Hockey History Archive — Ice Sports Have Captured Zion</title>
+<meta name="description" content="A source-linked archive of ice hockey and ice sports in Utah, from Indigenous shinny and the 1906 Salt Lake Herald to Hygeia, Cyprus, the Golden Eagles, the Olympics, and the Mammoth.">
+<meta property="og:title" content="Utah Hockey History Archive">
+<meta property="og:description" content="Ice Sports Have Captured Zion: rinks, teams, timelines, photos, and research questions.">
+<meta property="og:image" content="assets/1906-herald-facebook.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top">Utah Hockey History Archive</a>
+  <nav>
+    <a href="#timeline">Timeline</a><a href="#people">People</a><a href="#rinks">Rinks</a><a href="#outdoor">Outdoor</a><a href="#teams">Teams</a>
+    <a href="#zamboni">Zamboni</a><a href="#photos">Photos</a><a href="#research">Research</a><a href="#support">Support</a>
+  </nav>
+</header>
+<main id="top">
+<section class="hero">
+  <div>
+    <p class="kicker">Prototype · Dec 2026 · Source-linked · Corrections welcome</p>
+    <h1>Ice Sports Have Captured Zion</h1>
+    <p class="lede">Utah hockey did not begin with the Golden Eagles, the Grizzlies, the Olympics, or the Mammoth. It began on natural ice — shinny, ponds, outdoor rinks — and by January 6, 1906, Salt Lake High School was already playing organized hockey.</p>
+    <div class="actions"><a class="button" href="#timeline">Explore the timeline</a><a class="button ghost" href="#research">Help solve the open questions</a></div>
+    <div class="stats">
+      <div><strong>1906</strong><span>first known organized game</span></div>
+      <div><strong>1949</strong><span>Hygeia Iceland opens</span></div>
+      <div><strong>23</strong><span>facilities in prototype inventory</span></div>
+      <div><strong>21</strong><span>installed indoor sheets by late 2025*</span></div>
+    </div>
+    <p class="fine">*Prototype count methodology in docs; operating count varies with dormant/repair-closed arena ice.</p>
+  </div>
+  <figure>
+    <img src="assets/1906-herald-facebook.jpg" alt="1906 Salt Lake Herald article, Ice Sports Have Captured Zion">
+    <figcaption>Salt Lake Herald, Jan. 7, 1906. Public domain / NoC-US via Utah Digital Newspapers.</figcaption>
+  </figure>
+</section>
+
+<section class="band">
+  <h2>Featured finds</h2>
+  <div class="cards">
+    <article><h3>The 1906 game</h3><p>University Club men who learned hockey in the East introduced the sport to a newly formed Salt Lake High School team. Willie Harris scored twice. The exact outdoor rink is still unknown.</p><span class="badge verified">Verified</span></article>
+    <article><h3>Hygeia Iceland</h3><p>Sugar House's lost rink opened in 1949, anchored the Icelanders and Seagulls, hosted youth and high-school hockey, and closed after a 1985 ice-plant fire.</p><span class="badge reported">Reported</span></article>
+    <article><h3>Cyprus / Magna</h3><p>Magna Ice Rink opened Dec. 6, 1963 beside the Cyprus High School pool — a seasonal indoor sheet in a mining town, inoperable by 1993.</p><span class="badge verified">Verified</span></article>
+    <article><h3>Ogden's lost county rink</h3><p>Weber State oral histories describe a county ice rink west of the Golden Spike Coliseum, used for skating and hockey, lost to fire in 1993 or 1994.</p><span class="badge lead">Lead</span></article>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="section-head"><div><p class="kicker">Timeline</p><h2>From shinny to the Mammoth</h2></div>
+  <div class="controls"><input id="eventSearch" type="search" placeholder="Search events, places, teams…">
+  <select id="eventFilter"><option value="">All categories</option></select></div></div>
+  <div id="events" class="timeline"></div>
+</section>
+
+
+<section id="people" class="band">
+  <div class="section-head"><div><p class="kicker">Founders & people</p><h2>The people who built Utah hockey</h2>
+  <p>Founders, rink builders, owners, organizers, historians, Utah-born NHL players, and stars whose careers are tied to Utah teams. Birthplace, upbringing, residence, and team ties are labelled separately — they are not the same claim.</p></div>
+  <div class="controls"><input id="peopleSearch" type="search" placeholder="Search people, roles, places…">
+  <select id="peopleFilter"><option value="">All people</option><option value="Founder">Founders & builders</option><option value="Utah-born">Utah-born NHL</option><option value="Golden Eagles">Golden Eagles</option><option value="Grizzlies">Grizzlies</option><option value="women">Women's hockey</option></select></div></div>
+  <div id="peopleGrid" class="cards"></div>
+</section>
+
+<section id="rinks">
+  <div class="section-head"><div><p class="kicker">Rinks & ice sheets</p><h2>Lost rinks, living rinks, and the sheet-count story</h2></div>
+  <div class="controls"><input id="rinkSearch" type="search" placeholder="Search rinks…">
+  <select id="rinkFilter"><option value="">All statuses</option><option>Operating</option><option>Lost</option><option>Lead</option></select></div></div>
+  <div class="chart-wrap"><h3>Permanent indoor sheets, benchmark years</h3><div id="sheetChart" class="chart" aria-label="Bar chart of indoor ice sheets by benchmark year"></div>
+  <p class="fine">Counts each permanent indoor surface separately; excludes outdoor/temporary ice and the Olympic Oval 400m track itself.</p></div>
+  <div id="facilities" class="cards"></div>
+</section>
+
+
+<section id="outdoor" class="band">
+  <p class="kicker">Outdoor facilities</p><h2>Before the roof: ponds, town rinks, ribbons, and event ice</h2>
+  <p>A complete inventory of every outdoor rink in Utah history is probably impossible — ponds froze, schoolyards flooded, mining towns cleared ice, and most left no building record. This section therefore tracks eras and named examples, while the indoor inventory stays facility-by-facility.</p>
+  <div id="outdoorGrid" class="cards"></div>
+</section>
+
+<section id="teams">
+  <p class="kicker">Teams</p><h2>Professional, senior, college, school — and the gaps</h2>
+  <div class="controls"><input id="teamSearch" type="search" placeholder="Search teams…"></div>
+  <h3>Major team histories</h3><div id="teamHistories" class="cards"></div><h3 style="margin-top:2rem">Team inventory</h3><div id="teamGrid" class="cards"></div>
+</section>
+
+<section id="zamboni" class="split band">
+  <div><p class="kicker">Utah connections</p><h2>Frank Zamboni was born in Eureka. So why the machine?</h2>
+  <p>Frank Joseph Zamboni Jr. was born in Eureka, Utah in 1901, grew up in Idaho, and moved to Southern California in 1920. He invented the resurfacer not because of Eureka hockey, but because he owned Iceland Skating Rink in Paramount and hand-resurfacing took three to five workers up to 90 minutes.</p>
+  <p>By summer 1949 his Model A could shave, collect snow, wash, squeegee, and lay fresh water in one pass — about 15 minutes with one operator. The same year, Hygeia Iceland opened in Sugar House.</p>
+  <p><a href="https://zamboni.com/about/zamboni-archives/the-zamboni-story/2/">Zamboni Company story</a> · <a href="https://www.invent.org/blog/inventors/who-invented-zamboni">National Inventors Hall of Fame</a></p></div>
+  <div class="quote">“I was just trying to solve a problem.”<span>— Frank Zamboni, as quoted in biographical sources</span></div>
+</section>
+
+<section id="photos">
+  <div class="section-head"><div><p class="kicker">Photos & documents</p><h2>Historical image research gallery</h2>
+  <p>97 images found so far across teams, people, facilities, outdoor rinks, items, events, and documents. Only the 1906 Herald images are cleared for publication. Everything else is catalogued as a research lead with source link and rights status; the image itself stays at the source until holder permission is confirmed.</p></div>
+  <div class="controls"><input id="photoSearch" type="search" placeholder="Search images…">
+  <select id="photoFilter"><option value="">All categories</option><option>Documents</option><option>Teams</option><option>People</option><option>Facilities</option><option>Outdoor</option><option>Items</option><option>Events</option></select>
+  <select id="photoRights"><option value="">All rights</option><option value="publishable">Publishable only</option><option value="research">Research / link only</option></select></div></div>
+  <div id="photoGrid" class="cards photos"></div>
+</section>
+
+<section id="research" class="band">
+  <p class="kicker">Research questions</p><h2>Help identify</h2>
+  <ol class="questions">
+    <li>Where exactly was the Jan. 6, 1906 game played — Mellen Rink, Liberty Park, or another named outdoor rink?</li>
+    <li>What happened in the Jan. 7 afternoon game and the Jan. 21, 1906 follow-up?</li>
+    <li>Hygeia: enclosure chronology, exact parcel, demolition date, founder/manager spellings.</li>
+    <li>Cyprus/Magna: builder/funder, enclosure, high-school team, closure and fate.</li>
+    <li>Ogden: Golden Spike county rink dates, fire year, and relation to the “Cow Palace.”</li>
+    <li>Pre-1990 women's, military, and company/mining-town teams.</li>
+    <li>SLAHA/UAHA founding and youth/high-school league origins.</li>
+  </ol>
+  <h3>Sources & archives</h3><div id="sources" class="sources"></div>
+</section>
+
+<section id="support" class="split">
+  <div><p class="kicker">Support</p><h2>Free archive, funded around the edges</h2>
+  <p>The core history stays free. Supporter memberships, local underwriting, grants, original/public-domain merch, events, and research services fund scanning, transcription, travel, rights clearance, and preservation.</p>
+  <p class="fine">Prototype only: no payment links are live. Gifts are not tax-deductible unless routed through a qualified nonprofit or fiscal sponsor.</p></div>
+  <div class="cards one">
+    <article><h3>Founding supporter</h3><p>$5–$25/month tiers planned for research notes, previews, printable timelines, and an annual meetup.</p></article>
+    <article><h3>Heritage underwriter</h3><p>Section and project sponsorships for rinks, oral histories, curriculum, and events. Sponsors get visibility, never editorial control.</p></article>
+  </div>
+</section>
+</main>
+<footer>
+  <p><strong>Utah Hockey History Archive</strong> · Prototype prepared Dec. 2026 · Confidence labels: Verified / Reported / Unverified / Lead.</p>
+  <p>Corrections and contributions welcome. Every claim should carry a source; every photo should carry rights and provenance.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
