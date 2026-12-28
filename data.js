@@ -493,7 +493,7 @@ window.UHH_DATA = {
    "category": "Teams",
    "confidence": "Reported",
    "summary": "Utah's first indoor rink era begins with the Iceland Hockey Club defeating Logan 3–2 at Hygeia Iceland; the club went 12–0 in 1950.",
-   "source": "https://utahhockeyhistory.github.io/"
+   "source": "https://icehockey.fandom.com/wiki/Salt_Lake_City_Icelanders"
   },
   {
    "date": "January 1963",
@@ -502,7 +502,7 @@ window.UHH_DATA = {
    "category": "Teams",
    "confidence": "Verified",
    "summary": "BYU's 1963 Banyan yearbook names the Utah Valley Pioneers — mostly BYU students — as the Winter Garden's home team, with several home stands in the new dome and a hockey game in the January 1963 Winter Carnival.",
-   "source": "https://archive.org/"
+   "source": "https://archive.org/stream/banyan1963brig/banyan1963brig_djvu.txt"
   },
   {
    "date": "1950s",
