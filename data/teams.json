@@ -110,5 +110,50 @@
     "place": "Statewide",
     "confidence": "Lead",
     "notes": "The early chapters of Utah women's hockey are still being recovered."
+  },
+  {
+    "name": "Ogden Mustangs",
+    "years": "2011–present",
+    "level": "Junior Tier II",
+    "place": "Ogden",
+    "confidence": "Reported",
+    "notes": "Arrived from Bakersfield in 2011, Ogden's second junior team after the 1993–94 Blades. WSHL to USPHL Premier to NCDC; four division titles. Announced as NAHL Mountain Division charter team for 2026–27 — verify via NAHL release.",
+    "source": "https://en.wikipedia.org/wiki/Ogden_Mustangs"
+  },
+  {
+    "name": "Park City Outliers",
+    "years": "2011–present",
+    "level": "Junior Tier II",
+    "place": "Park City / Heber",
+    "confidence": "Reported",
+    "notes": "Park City Moose to Salt Lake City Moose at Acord to Utah Outliers; back-to-back USPHL Premier regular-season titles 2022–2023, promoted to NCDC Tier II in 2023.",
+    "source": "https://en.wikipedia.org/wiki/Utah_Outliers"
+  },
+  {
+    "name": "Vernal Oilers",
+    "years": "2021–present",
+    "level": "Junior Tier III",
+    "place": "Vernal",
+    "confidence": "Reported",
+    "notes": "44–0–0 USPHL Premier national champions in 2024–25; repeated 2025–26. Division titles 2023–2026.",
+    "source": "https://en.wikipedia.org/wiki/Vernal_Oilers"
+  },
+  {
+    "name": "Utah Lady Grizzlies",
+    "years": "present",
+    "level": "Girls Tier I",
+    "place": "Salt Lake City",
+    "confidence": "Reported",
+    "notes": "Described in 2025–26 reporting as Utah's only all-girls youth hockey organization, with a 19U Tier I team.",
+    "source": "https://thehockeywriters.com/consider-utah-why-salt-lake-city-makes-sense-for-a-pwhl-team/"
+  },
+  {
+    "name": "BYU Ice Cougars",
+    "years": "1972–2022",
+    "level": "College/club",
+    "place": "Provo",
+    "confidence": "Reported",
+    "notes": "Photographed 1972–75, dropped by BYU in 1984, returned as ACHA club, MWCHL champions 2019, ended February 2022 when name/logo agreement was not renewed.",
+    "source": "https://universe.byu.edu/sports/how-hockey-lives-on-at-byu-after-the-fall-of-the-ice-cougars"
   }
 ]
