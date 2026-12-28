@@ -12,10 +12,10 @@
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Utah Hockey History</a>
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Utah Hockey History</a>
   <nav aria-label="Sections">
-    <a href="#story">Story</a><a href="#timeline">Timeline</a><a href="#people">People</a><a href="#rinks">Rinks</a>
-    <a href="#teams">Teams</a><a href="#gallery">Gallery</a><a href="today.html">Hockey Today</a><a href="#explore">Explore</a>
+    <a href="index.html#story">Story</a><a href="timeline.html">Timeline</a><a href="people.html">People</a><a href="rinks.html">Rinks</a>
+    <a href="teams.html">Teams</a><a href="index.html#gallery">Gallery</a><a href="today.html">Hockey Today</a><a href="index.html#explore">Explore</a>
   </nav>
 </header>
 <main id="top">
@@ -27,7 +27,7 @@
     <p class="lede">Long before the Mammoth, the Olympics, the Grizzlies, or even the Golden Eagles, Utahns were playing hockey on frozen ponds. On January 6, 1906, Salt Lake High School took the ice against the University Club — and a century of Utah hockey began.</p>
     <div class="actions">
       <a class="button" href="#story">Read the story</a>
-      <a class="button ghost" href="#timeline">Explore the timeline</a>
+      <a class="button ghost" href="timeline.html">Explore the timeline</a>
     </div>
     <div class="stats">
       <div><strong>1906</strong><span>first known organized game</span></div>
@@ -65,64 +65,30 @@
   <div class="section-head">
     <div><p class="kicker">Timeline</p><h2>From shinny to the Mammoth</h2>
     <p class="section-intro">Key moments in Utah hockey and ice sports. Every entry links to its source.</p></div>
-    <div class="controls">
-      <input id="eventSearch" type="search" placeholder="Search events, places, teams…" aria-label="Search timeline">
-      <select id="eventFilter" aria-label="Filter timeline by category"><option value="">All categories</option></select>
-    </div>
-  </div>
-  <div id="events" class="timeline"></div>
+    <p><a class="button" href="timeline.html">Open the full interactive timeline</a></p></div></div>
+  <div id="eventTeaser" class="timeline"></div>
 </section>
 
-<section id="people" class="band">
-  <div class="section-head">
-    <div><p class="kicker">People</p><h2>The people who built Utah hockey</h2>
-    <p class="section-intro">Founders, rink builders, owners, coaches, historians, Utah-born NHL players, and stars whose careers run through Utah teams.</p></div>
-    <div class="controls">
-      <input id="peopleSearch" type="search" placeholder="Search people…" aria-label="Search people">
-      <select id="peopleFilter" aria-label="Filter people">
-        <option value="">Everyone</option><option value="Founder">Founders &amp; builders</option>
-        <option value="Utah-born">Utah-born NHL players</option><option value="Golden Eagles">Golden Eagles</option>
-        <option value="Grizzlies">Grizzlies</option><option value="women">Women's hockey</option>
-      </select>
-    </div>
+
+
+
+<section id="explore-more" class="band">
+  <p class="kicker">Go deeper</p><h2>People, rinks, teams — and hockey today</h2>
+  <div class="story-grid">
+    <article class="story-card"><span class="era">People</span><img class="story-img" src="assets/trevor-lewis-2025.jpg" alt="" loading="lazy"><h3>The people who built it</h3>
+      <p>Founders, rink builders, owners, historians, six Utah-born NHL players, and the stars who ran through Utah teams.</p>
+      <p><a class="button" href="people.html">Meet the people</a></p></article>
+    <article class="story-card"><span class="era">Rinks</span><img class="story-img" src="assets/salt-palace-aerial-1978.jpg" alt="" loading="lazy"><h3>Lost rinks, living rinks</h3>
+      <p>From zero indoor sheets in 1906 to more than twenty today — Hygeia, Cyprus, Ogden's county rink, and every sheet since.</p>
+      <p><a class="button" href="rinks.html">Tour the rinks</a></p></article>
+    <article class="story-card"><span class="era">Teams</span><img class="story-img" src="assets/doug-doull-grizzlies-2004.jpg" alt="" loading="lazy"><h3>Utah's teams, then and now</h3>
+      <p>Icelanders and Seagulls, five Golden Eagles championship squads, two Grizzlies eras, college and junior programs, and the Mammoth.</p>
+      <p><a class="button" href="teams.html">See the teams</a></p></article>
+    <article class="story-card"><span class="era">Hockey Today</span><img class="story-img" src="assets/grizzbee-zamboni-2007.jpg" alt="" loading="lazy"><h3>Watch it. Play it. Learn it.</h3>
+      <p>Every standing Utah hockey opportunity: pro and semi-pro, college, high school, youth travel and tier, community rec, learn to play, and rinks to skate.</p>
+      <p><a class="button" href="today.html">Find your hockey</a></p></article>
   </div>
-  <div id="peopleGrid" class="cards"></div>
 </section>
-
-<section id="rinks">
-  <div class="section-head">
-    <div><p class="kicker">Rinks</p><h2>Lost rinks, living rinks</h2>
-    <p class="section-intro">Utah went from zero indoor sheets in 1906 to more than twenty. Here's where Utah has skated — and where it skates now.</p></div>
-    <div class="controls">
-      <input id="rinkSearch" type="search" placeholder="Search rinks…" aria-label="Search rinks">
-      <select id="rinkFilter" aria-label="Filter rinks by status">
-        <option value="">All rinks</option><option value="Operating">Still operating</option><option value="Lost">Lost</option>
-      </select>
-    </div>
-  </div>
-  <div class="chart-wrap">
-    <h3>Indoor ice sheets in Utah, by benchmark year</h3>
-    <div id="sheetChart" class="chart" role="img" aria-label="Bar chart of indoor ice sheets in Utah by benchmark year"></div>
-    <p class="fine">Each permanent indoor surface counts separately. Outdoor and temporary event ice are not included.</p>
-  </div>
-  <div id="facilities" class="cards"></div>
-
-  <div class="subhead"><p class="kicker">Outdoor ice</p><h3>Before the roof: ponds, town rinks, and ribbons</h3>
-  <p class="section-intro">For most of Utah's hockey history, the rink was whatever froze: ponds, mill races, flooded schoolyards, and town sheets cleared by hand. Today, ice ribbons and skate loops carry that tradition on.</p></div>
-  <div id="outdoorGrid" class="cards"></div>
-</section>
-
-<section id="teams" class="band">
-  <div class="section-head">
-    <div><p class="kicker">Teams</p><h2>Utah's teams, then and now</h2>
-    <p class="section-intro">Senior teams at Hygeia, five Golden Eagles championship squads, two eras of Grizzlies, college and junior programs, women's hockey, and the Mammoth.</p></div>
-    <div class="controls"><input id="teamSearch" type="search" placeholder="Search teams…" aria-label="Search teams"></div>
-  </div>
-  <div id="teamHistories" class="cards"></div>
-  <h3 class="subhead-title">More Utah teams</h3>
-  <div id="teamGrid" class="cards"></div>
-</section>
-
 <section id="zamboni" class="split">
   <div>
     <p class="kicker">Utah connections</p>
@@ -182,6 +148,10 @@
 <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Full-size image">
   <button class="lightbox-close" aria-label="Close">×</button>
   <figure><img id="lightboxImg" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+</div>
+<div id="detailModal" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Details">
+  <button class="lightbox-close" aria-label="Close">×</button>
+  <div class="detail-box" id="detailBox"></div>
 </div>
 <script src="data.js"></script>
 <script src="app.js"></script>
