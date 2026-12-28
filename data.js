@@ -503,6 +503,15 @@ window.UHH_DATA = {
    "confidence": "Verified",
    "summary": "BYU's 1963 Banyan yearbook names the Utah Valley Pioneers — mostly BYU students — as the Winter Garden's home team, with several home stands in the new dome and a hockey game in the January 1963 Winter Carnival.",
    "source": "https://archive.org/"
+  },
+  {
+   "date": "1950s",
+   "title": "Salt Lake and Utah Aggie ice clubs clash at Sugar House",
+   "place": "Hygeia Iceland, Sugar House",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "The Utah Aggie and Salt Lake hockey clubs meet at 4:30 p.m. on the Iceland Rink in Sugar House as a feature of the University of Utah Snow Carnival. Several Salt Lake players are Ute students, among them Spike Conley, pictured; the Aggies are built around Walt Wilde and Dick Riley.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s63c14jf/26712280"
   }
  ],
  "facilities": [
@@ -1199,6 +1208,15 @@ window.UHH_DATA = {
    "source_url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
    "credit": "Brigham Young University, Harold B. Lee Library, L. Tom Perry Special Collections; UA 1029",
    "rights": "Public domain",
+   "publishable": true
+  },
+  {
+   "title": "Spike Conley, Salt Lake hockey club",
+   "description": "Newspaper photograph of Spike Conley, University of Utah student and Salt Lake ice club star, ahead of the club's clash with the Utah Aggies at the Sugar House Iceland rink.",
+   "image_url": "assets/spike-conley-aggies-clash.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s63c14jf/26712280",
+   "credit": "Utah Digital Newspapers, J. Willard Marriott Library",
+   "rights": "See source record",
    "publishable": true
   },
   {
