@@ -95,3 +95,24 @@ function renderSources() {
 $('teamSearch').addEventListener('input', renderTeams);
 renderEvents(); renderPeople(); renderFacilities(); renderOutdoor(); renderTeams();
 renderChart(); renderGallery(); renderSources();
+
+// Full-resolution pop-up for gallery and story images
+const lightbox = $('lightbox');
+function openLightbox(src, captionHtml, alt) {
+  $('lightboxImg').src = src; $('lightboxImg').alt = alt || '';
+  $('lightboxCaption').innerHTML = captionHtml || '';
+  lightbox.hidden = false; document.body.style.overflow = 'hidden';
+}
+function closeLightbox() { lightbox.hidden = true; $('lightboxImg').src = ''; document.body.style.overflow = ''; }
+lightbox.addEventListener('click', e => { if (e.target === lightbox || e.target.closest('.lightbox-close')) closeLightbox(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
+document.addEventListener('click', e => {
+  const img = e.target.closest('.photos img, .story-img, .hero-figure img');
+  if (!img) return;
+  e.preventDefault();
+  const card = img.closest('article, figure');
+  const title = card?.querySelector('h3')?.textContent || img.alt;
+  const credit = card?.querySelector('.meta, figcaption')?.textContent || '';
+  const source = card?.querySelector('a[href^="http"]')?.href;
+  openLightbox(img.src, `<strong>${esc(title)}</strong>${credit ? ' — ' + esc(credit) : ''}${source ? ` · <a href="${esc(source)}">View original</a>` : ''}`, img.alt);
+});
