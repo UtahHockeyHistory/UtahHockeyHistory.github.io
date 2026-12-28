@@ -17,28 +17,46 @@
     "category": "Pro & semi-pro",
     "meta": "NAHL junior · Ogden",
     "summary": "Tier II junior hockey at the Weber County Ice Sheet; charter team in the NAHL Mountain Division.",
-    "url": "https://www.ogdenmustangs.com/"
+    "url": "https://www.ogdenmustangs.com/",
+    "social": {
+      "facebook": "https://www.facebook.com/OgdenMustangs",
+      "instagram": "https://www.instagram.com/ogdenmustangs/",
+      "x": "https://x.com/OgdenMustangs"
+    }
   },
   {
     "name": "Park City Outliers",
     "category": "Pro & semi-pro",
     "meta": "NCDC junior · Heber City",
     "summary": "Formerly the Utah Outliers, now at Black Rock Event Center.",
-    "url": "https://www.pcoutliers.com/"
+    "url": "https://www.pcoutliers.com/",
+    "social": {
+      "facebook": "https://facebook.com/people/Park-City-Outliers/61596968745616/",
+      "instagram": "https://www.instagram.com/parkcityoutliers"
+    }
   },
   {
     "name": "Vernal Oilers",
     "category": "Pro & semi-pro",
     "meta": "NCDC junior · Vernal",
     "summary": "Back-to-back USPHL Premier national champions, moved up to the NCDC.",
-    "url": "https://www.vernaloilers.com/"
+    "url": "https://www.vernaloilers.com/",
+    "social": {
+      "facebook": "https://facebook.com/vernaloilers",
+      "instagram": "https://www.instagram.com/vernaloilers",
+      "x": "https://x.com/VernalOilers"
+    }
   },
   {
     "name": "Iron County Yeti",
     "category": "Pro & semi-pro",
     "meta": "USPHL Premier junior · Enoch",
     "summary": "Southern Utah's junior team at KJ's Ice Barn.",
-    "url": "https://ironcountyyeti.com/"
+    "url": "https://ironcountyyeti.com/",
+    "social": {
+      "facebook": "https://facebook.com/people/Iron-County-Yeti/61560479049651/",
+      "instagram": "https://www.instagram.com/ironcountyyeti"
+    }
   },
   {
     "name": "Salt Lake Ghost Riders",
@@ -93,28 +111,44 @@
     "category": "College",
     "meta": "ACHA M2 · Provo",
     "summary": "UVU club hockey at Peaks Ice Arena; follow @uvuhockey.",
-    "url": "https://www.facebook.com/uvuhockey/posts/pfbid0XzfyPpyko89g69Lj3Vt9T8buuiMzzCgCemaMAXdkYsKM9KDAs48T8H3HowWPz1EAl"
+    "url": "https://www.facebook.com/uvuhockey/posts/pfbid0XzfyPpyko89g69Lj3Vt9T8buuiMzzCgCemaMAXdkYsKM9KDAs48T8H3HowWPz1EAl",
+    "social": {
+      "facebook": "https://www.facebook.com/uvuhockey",
+      "instagram": "https://www.instagram.com/uvumenshockey"
+    }
   },
   {
     "name": "Utah High School Hockey (UHSH)",
     "category": "High school",
     "meta": "Varsity, JV & girls · statewide",
     "summary": "Schedules, standings, boundaries, registration, and playoffs for Utah's high-school league.",
-    "url": "https://www.utahhighschoolhockey.com/"
+    "url": "https://www.utahhighschoolhockey.com/",
+    "social": {
+      "x": "https://x.com/UHSHHockey1"
+    }
   },
   {
     "name": "Utah Amateur Hockey Association (UAHA)",
     "category": "High school",
     "meta": "USA Hockey affiliate · statewide",
     "summary": "The governing body and directory for Utah youth, adult, women's, sled, and veteran hockey organizations.",
-    "url": "https://www.utah-hockey.com/organizations"
+    "url": "https://www.utah-hockey.com/organizations",
+    "social": {
+      "facebook": "https://www.facebook.com/UtahAmateurHockey",
+      "instagram": "https://www.instagram.com/utahamateurhockey",
+      "x": "https://x.com/UTAmateurHockey"
+    }
   },
   {
     "name": "Utah Junior Grizzlies",
     "category": "Youth travel & tier (USA/AAU)",
     "meta": "Travel · Salt Lake Valley",
     "summary": "Wasatch Mountain Amateur Hockey Association travel program.",
-    "url": "https://www.utahjuniorgrizzlies.com/"
+    "url": "https://www.utahjuniorgrizzlies.com/",
+    "social": {
+      "facebook": "https://www.facebook.com/JuniorGrizzliesWMAHA",
+      "instagram": "https://www.instagram.com/utahjuniorgrizzlies"
+    }
   },
   {
     "name": "Wasatch Renegades",
@@ -133,7 +167,10 @@
     "category": "Youth travel & tier (USA/AAU)",
     "meta": "Girls to 19U Tier I",
     "summary": "Girls travel hockey, including Tier I at 19U.",
-    "url": "https://www.utahladygrizzlies.org/"
+    "url": "https://www.utahladygrizzlies.org/",
+    "social": {
+      "instagram": "https://www.instagram.com/utahladygrizzlieshockey"
+    }
   },
   {
     "name": "Utah Mammoth Amateur Hockey",
@@ -153,14 +190,23 @@
     "category": "Youth travel & tier (USA/AAU)",
     "meta": "Rec & travel · Bountiful",
     "summary": "DC Wind rec hockey and Utah Golden Eagles travel, at South Davis Recreation Center.",
-    "url": "https://www.davisyouthhockey.org/"
+    "url": "https://www.davisyouthhockey.org/",
+    "social": {
+      "facebook": "https://www.facebook.com/davisyouthhockey",
+      "instagram": "https://www.instagram.com/dcyhahockey",
+      "x": "https://x.com/dcwind"
+    }
   },
   {
     "name": "Ogden Jr. Mustangs",
     "category": "Youth travel & tier (USA/AAU)",
     "meta": "House & travel · Ogden",
     "summary": "Youth pathway at the Weber County Ice Sheet.",
-    "url": "https://jrmustangshockey.com/"
+    "url": "https://jrmustangshockey.com/",
+    "social": {
+      "facebook": "https://www.facebook.com/profile.php?id=61593550294463",
+      "instagram": "https://www.instagram.com/jrmustangshockey"
+    }
   },
   {
     "name": "Park City Ice Miners",
