@@ -296,6 +296,24 @@ window.UHH_DATA = {
    "confidence": "Verified",
    "summary": "“Cyprus rink has ice but no ice scraper,” the Magna Times reported: a donated Zamboni, an inoperable rink, and about $65,000 in repairs needed.",
    "source": "https://newspapers.lib.utah.edu/udn_files/a1/dc/a1dc70bd208a9723d80d4fba1e09221a26dd00b1.pdf"
+  },
+  {
+   "date": "March 1957",
+   "title": "Ogden gets its county rink",
+   "place": "Ogden",
+   "category": "Rinks",
+   "confidence": "Reported",
+   "summary": "Weber County approved $51,000 to build an ice rink in the Golden Spike Coliseum annex, and local history reports the rink opened that March — Ogden's original indoor sheet, eight years after Hygeia and six years before Cyprus. Before it, Ogden skaters used frozen ponds, canals, and lots flooded by the fire department.",
+   "source": "https://www.facebook.com/groups/625301040947509/posts/2555345691276358/"
+  },
+  {
+   "date": "Aug 27, 1993",
+   "title": "Fire takes the Golden Spike Coliseum",
+   "place": "Ogden",
+   "category": "Rinks",
+   "confidence": "Verified",
+   "summary": "Fire — later ruled arson, never solved — destroyed the vacant Golden Spike Coliseum and its attached skating rink. The complex had sat empty since the county moved to the new Golden Spike Arena in 1988, ending plans to keep the old rink for youth hockey leagues; insurance paid out far more than the coliseum's pending $105,000 sale price.",
+   "source": "https://www.deseret.com/1993/8/30/19063396/did-vandals-start-fire-in-ogden/"
   }
  ],
  "facilities": [
@@ -380,14 +398,15 @@ window.UHH_DATA = {
    "notes": "Second sheet 2012."
   },
   {
-   "name": "Golden Spike Coliseum county rink",
+   "name": "Weber County Ice Skating Rink (Golden Spike Coliseum)",
    "place": "Ogden",
-   "type": "Indoor/outdoor?",
-   "opened": "unknown",
-   "closed": "1993/94 fire",
+   "type": "County rink at the Golden Spike Coliseum",
+   "opened": "1957 (reported March)",
+   "closed": "By 1988; destroyed by fire Aug 27, 1993",
    "sheets": 1,
-   "status": "Lead",
-   "notes": "Oral histories; possible Cow Palace relation."
+   "status": "Lost",
+   "notes": "The coliseum annex was donated to Weber County in 1956, and in February 1957 the county approved $51,000 to build an ice-skating rink in it; local history reports the Weber County rink opened that March, with a 106-year-old Salt Lake skater featured at the opening. Generations of Ogden skaters took lessons and played youth hockey there until the Coliseum burned in 1993. The county still owned the rink in 1993 and planned to keep it for youth hockey leagues after the Weber State sheet opened, until arson destroyed coliseum and rink together. Skaters remember lessons and homemade-costume ice shows, church and Scout group nights, and a rink with no Zamboni — kids helped prep the ice with a pushed resurfacing system. Youth hockey was still being played there in the early 1990s.",
+   "source": "https://www.facebook.com/groups/625301040947509/posts/2555345691276358/"
   },
   {
    "name": "Acord Ice Center",
@@ -601,6 +620,13 @@ window.UHH_DATA = {
    "place": "Rice-Eccles Stadium",
    "summary": "Winter Classic sheet is a spectacle that symbolically returns elite hockey outdoors.",
    "confidence": "Reported"
+  },
+  {
+   "era": "Ogden's ponds and flooded lots",
+   "years": "1900s–1990s",
+   "confidence": "Reported",
+   "summary": "Ogden skaters remember a whole geography of outdoor ice: Beus Pond (bonfires, shoveled snow, car headlights for night skating), the pond by Rainbow Gardens, the 21st Street pond, a foothills reservoir above 22nd–25th streets reached by climbing under a fence, flooded lots by the old 12th Street fire station and at John Affleck ballpark on Wall Avenue, and the Shupe family's rink by the Ogden River Bridge. Memories collected in an Ogden history group thread linked from the Golden Spike rink entry.",
+   "source": "https://www.facebook.com/groups/625301040947509/posts/2555345691276358/"
   }
  ],
  "people": [
