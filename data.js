@@ -2318,64 +2318,72 @@ window.UHH_DATA = {
    "sheets": 1
   },
   {
-   "year": 1963,
+   "year": 1957,
    "sheets": 2
   },
   {
-   "year": 1969,
+   "year": 1963,
+   "sheets": 4
+  },
+  {
+   "year": 1967,
    "sheets": 3
+  },
+  {
+   "year": 1969,
+   "sheets": 4
   },
   {
    "year": 1974,
-   "sheets": 4
+   "sheets": 5
   },
   {
    "year": 1986,
-   "sheets": 3
+   "sheets": 4
   },
   {
    "year": 1989,
-   "sheets": 4
+   "sheets": 5
   },
   {
    "year": 1994,
-   "sheets": 4
+   "sheets": 5
   },
   {
    "year": 1997,
-   "sheets": 6
+   "sheets": 7
   },
   {
    "year": 1998,
-   "sheets": 8
-  },
-  {
-   "year": 1999,
    "sheets": 9
   },
   {
+   "year": 1999,
+   "sheets": 10
+  },
+  {
    "year": 2001,
-   "sheets": 13
+   "sheets": 14
   },
   {
    "year": 2002,
-   "sheets": 15
-  },
-  {
-   "year": 2007,
-   "sheets": 15
-  },
-  {
-   "year": 2012,
    "sheets": 16
   },
   {
+   "year": 2007,
+   "sheets": 16
+  },
+  {
+   "year": 2012,
+   "sheets": 17
+  },
+  {
    "year": 2024,
-   "sheets": 18
+   "sheets": 19
   },
   {
    "year": 2025,
-   "sheets": 21
+   "sheets": 22
   }
  ],
  "sources": [
