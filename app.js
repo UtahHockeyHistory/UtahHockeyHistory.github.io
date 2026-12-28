@@ -1,56 +1,97 @@
+const D = window.UHH_DATA;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-const D=window.UHH_DATA;
-const $=id=>document.getElementById(id);
-const badge=c=>`<span class="badge ${String(c).toLowerCase()}">${c}</span>`;
-function renderEvents(){
- const q=$('eventSearch').value.toLowerCase(), f=$('eventFilter').value;
- $('events').innerHTML=D.events.filter(e=>(!f||e.category===f)&&JSON.stringify(e).toLowerCase().includes(q))
- .map(e=>`<div class="event"><time>${e.date}</time> ${badge(e.confidence)}<h3>${e.title}</h3><p class="meta">${e.place} · ${e.category}</p><p>${e.summary}</p><a href="${e.source}">Source</a></div>`).join('')||'<p>No events match.</p>';
-}
-function renderFacilities(){
- const q=$('rinkSearch').value.toLowerCase(), f=$('rinkFilter').value;
- $('facilities').innerHTML=D.facilities.filter(x=>(!f||x.status===f)&&JSON.stringify(x).toLowerCase().includes(q))
- .map(x=>`<article><h3>${x.name}</h3><p class="meta">${x.place} · ${x.type}</p><p><strong>${x.opened} – ${x.closed}</strong> · ${x.sheets} sheet(s)</p><p>${x.notes}</p>${badge(x.status)}</article>`).join('')||'<p>No rinks match.</p>';
-}
-function renderTeams(){
- const q=$('teamSearch').value.toLowerCase();
- $('teamGrid').innerHTML=D.teams.filter(x=>JSON.stringify(x).toLowerCase().includes(q))
- .map(x=>`<article><h3>${x.name}</h3><p class="meta">${x.years} · ${x.level} · ${x.place}</p><p>${x.notes}</p>${badge(x.confidence)}</article>`).join('')||'<p>No teams match.</p>';
-}
-function renderChart(){
- const max=Math.max(...D.sheet_counts.map(x=>x.sheets));
- $('sheetChart').innerHTML=D.sheet_counts.map(x=>`<div class="bar" title="${x.year}: ${x.sheets} sheets"><b>${x.sheets}</b><i style="height:${Math.max(4,x.sheets/max*125)}px"></i><span>${x.year}</span></div>`).join('');
-}
-function renderSources(){
- $('sources').innerHTML=D.sources.map(s=>`<a href="${s.url}"><strong>${s.title}</strong><span>${s.holder} — ${s.notes}</span></a>`).join('');
-}
-[...new Set(D.events.map(e=>e.category))].sort().forEach(c=>{const o=document.createElement('option');o.value=o.textContent=c;$('eventFilter').appendChild(o)});
-['eventSearch','eventFilter'].forEach(id=>$(id).addEventListener('input',renderEvents));
-['rinkSearch','rinkFilter'].forEach(id=>$(id).addEventListener('input',renderFacilities));
-$('teamSearch').addEventListener('input',renderTeams);
-renderEvents();renderFacilities();renderTeams();renderChart();renderSources();
+// Public-facing confidence labels
+const LABELS = { Verified: ['Confirmed', 'confirmed'], Reported: ['Reported', 'reported'],
+  Unverified: ['Still researching', 'researching'], Lead: ['Still researching', 'researching'] };
+const badge = c => { const [text, cls] = LABELS[c] || [c, '']; return `<span class="badge ${cls}">${esc(text)}</span>`; };
+const statusBadge = s => s === 'Operating' ? '<span class="badge operating">Still operating</span>'
+  : s === 'Lost' ? '<span class="badge lost">Lost</span>' : badge(s);
+const sourceLink = (url, text = 'Source') => url ? `<a class="source-link" href="${esc(url)}">${text} ↗</a>` : '';
+const match = (item, q) => JSON.stringify(item).toLowerCase().includes(q);
 
-function renderPeople(){
- const q=$('peopleSearch').value.toLowerCase(), f=$('peopleFilter').value.toLowerCase();
- $('peopleGrid').innerHTML=D.people.filter(x=>(!f||JSON.stringify(x).toLowerCase().includes(f))&&JSON.stringify(x).toLowerCase().includes(q))
- .map(x=>`<article><h3>${x.name}</h3><p class="meta">${x.role} · ${x.years} · ${x.place}</p><p>${x.summary}</p>${badge(x.confidence)} <a href="${x.source}">Source</a></article>`).join('')||'<p>No people match.</p>';
+function renderEvents() {
+  const q = $('eventSearch').value.toLowerCase(), f = $('eventFilter').value;
+  $('events').innerHTML = D.events
+    .filter(e => (!f || e.category === f) && match(e, q))
+    .map(e => `<div class="event"><time>${esc(e.date)}</time>${badge(e.confidence)}
+      <h3>${esc(e.title)}</h3><p class="meta">${esc(e.place)} · ${esc(e.category)}</p>
+      <p>${esc(e.summary)}</p>${sourceLink(e.source)}</div>`).join('')
+    || '<p>No moments match your search yet.</p>';
 }
-function renderOutdoor(){
- $('outdoorGrid').innerHTML=D.outdoor.map(x=>`<article><h3>${x.title}</h3><p class="meta">${x.years} · ${x.place}</p><p>${x.summary}</p>${badge(x.confidence)}</article>`).join('');
-}
-function renderTeamHistories(){
- $('teamHistories').innerHTML=D.team_histories.map(x=>`<article><h3>${x.name}</h3><p class="meta">${x.years} · ${x.level} · ${x.home}</p><p>${x.summary}</p>${badge(x.confidence)}</article>`).join('');
-}
-['peopleSearch','peopleFilter'].forEach(id=>$(id).addEventListener('input',renderPeople));
-renderPeople();renderOutdoor();renderTeamHistories();
 
-function renderPhotos(){
- const q=$('photoSearch').value.toLowerCase(), f=$('photoFilter').value, r=$('photoRights').value;
- $('photoGrid').innerHTML=D.photos.filter(x=>(!f||x.category===f)&&(!r||(r==='publishable')===x.publishable)&&JSON.stringify(x).toLowerCase().includes(q))
- .map(x=>{
-   const img=x.publishable?`<a href="${x.source_url||x.image_url}"><img loading="lazy" src="${x.image_url}" alt="${x.title.replaceAll('"','&quot;')}"></a>`:`<p class="meta">Image held at source until rights are cleared.</p>`;
-   return `<article>${img}<h3>${x.title}</h3><p class="meta">${x.category} · ${x.query}</p><p>${x.description||''}</p><span class="badge ${x.publishable?'verified':'lead'}">${x.rights}</span> ${x.source_url?`<a href="${x.source_url}">View at source</a>`:''}</article>`;
- }).join('')||'<p>No images match.</p>';
+function renderPeople() {
+  const q = $('peopleSearch').value.toLowerCase(), f = $('peopleFilter').value.toLowerCase();
+  $('peopleGrid').innerHTML = D.people
+    .filter(x => (!f || match(x, f)) && match(x, q))
+    .map(x => `<article><h3>${esc(x.name)}</h3>
+      <p class="meta">${esc(x.role)} · ${esc(x.years)} · ${esc(x.place)}</p>
+      <p>${esc(x.summary)}</p>${badge(x.confidence)} ${sourceLink(x.source)}</article>`).join('')
+    || '<p>No one matches your search yet.</p>';
 }
-['photoSearch','photoFilter','photoRights'].forEach(id=>$(id).addEventListener('input',renderPhotos));
-renderPhotos();
+
+function renderFacilities() {
+  const q = $('rinkSearch').value.toLowerCase(), f = $('rinkFilter').value;
+  $('facilities').innerHTML = D.facilities
+    .filter(x => (!f || x.status === f) && match(x, q))
+    .map(x => `<article><h3>${esc(x.name)}</h3>
+      <p class="meta">${esc(x.place)} · ${esc(x.type)}</p>
+      <p><strong>${esc(x.opened)} – ${esc(x.closed)}</strong>${x.sheets ? ` · ${esc(x.sheets)} sheet${x.sheets > 1 ? 's' : ''}` : ''}</p>
+      <p>${esc(x.notes)}</p>${statusBadge(x.status)} ${sourceLink(x.source)}</article>`).join('')
+    || '<p>No rinks match your search yet.</p>';
+}
+
+function renderOutdoor() {
+  $('outdoorGrid').innerHTML = D.outdoor.map(x => `<article><h3>${esc(x.title)}</h3>
+    <p class="meta">${esc(x.years)} · ${esc(x.place)}</p><p>${esc(x.summary)}</p>
+    ${badge(x.confidence)} ${sourceLink(x.source)}</article>`).join('');
+}
+
+function renderTeams() {
+  const q = $('teamSearch').value.toLowerCase();
+  $('teamHistories').innerHTML = D.team_histories
+    .filter(x => match(x, q))
+    .map(x => `<article><h3>${esc(x.name)}</h3>
+      <p class="meta">${esc(x.years)} · ${esc(x.level)} · ${esc(x.home)}</p>
+      <p>${esc(x.summary)}</p>${badge(x.confidence)} ${sourceLink(x.source)}</article>`).join('')
+    || '<p>No teams match your search yet.</p>';
+  $('teamGrid').innerHTML = D.teams
+    .filter(x => match(x, q))
+    .map(x => `<article><h3>${esc(x.name)}</h3>
+      <p class="meta">${esc(x.years)} · ${esc(x.level)} · ${esc(x.place)}</p>
+      <p>${esc(x.notes)}</p>${badge(x.confidence)} ${sourceLink(x.source)}</article>`).join('');
+}
+
+function renderChart() {
+  const max = Math.max(...D.sheet_counts.map(x => x.sheets));
+  $('sheetChart').innerHTML = D.sheet_counts.map(x =>
+    `<div class="bar" title="${esc(x.year)}: ${esc(x.sheets)} sheets"><b>${esc(x.sheets)}</b>
+     <i style="height:${Math.max(4, x.sheets / max * 130)}px"></i><span>${esc(x.year)}</span></div>`).join('');
+}
+
+function renderGallery() {
+  const shown = D.photos.filter(x => x.publishable);
+  $('photoGrid').innerHTML = shown.map(x => `<article>
+    <a href="${esc(x.source_url || x.image_url)}"><img loading="lazy" src="${esc(x.image_url)}" alt="${esc(x.title)}"></a>
+    <div class="photo-body"><h3>${esc(x.title)}</h3>
+    <p>${esc(x.description || '')}</p>
+    <p class="meta">${esc(x.credit || x.rights)}</p>${sourceLink(x.source_url, 'View original')}</div></article>`).join('');
+}
+
+function renderSources() {
+  const card = s => `<a href="${esc(s.url)}"><strong>${esc(s.title)}</strong><span>${esc(s.holder)} — ${esc(s.notes)}</span></a>`;
+  $('sources').innerHTML = D.sources.map(card).join('');
+  const collections = D.sources.filter(s => /photo|museum|library|archive|collection/i.test(s.title + s.notes));
+  $('collections').innerHTML = (collections.length ? collections : D.sources).map(card).join('');
+}
+
+[...new Set(D.events.map(e => e.category))].sort().forEach(c => {
+  const o = document.createElement('option'); o.value = o.textContent = c; $('eventFilter').appendChild(o);
+});
+['eventSearch', 'eventFilter'].forEach(id => $(id).addEventListener('input', renderEvents));
+['peopleSearch', 'peopleFilter'].forEach(id => $(id).addEventListener('input', renderPeople));
+['rinkSearch', 'rinkFilter'].forEach(id => $(id).addEventListener('input', renderFacilities));
+$('teamSearch').addEventListener('input', renderTeams);
+renderEvents(); renderPeople(); renderFacilities(); renderOutdoor(); renderTeams();
+renderChart(); renderGallery(); renderSources();
