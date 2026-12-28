@@ -1,0 +1,232 @@
+[
+  {
+    "name": "Mellen Rink",
+    "place": "Salt Lake City",
+    "type": "Outdoor natural ice",
+    "opened": "by 1905",
+    "closed": "unknown",
+    "sheets": 0,
+    "status": "Lead",
+    "notes": "Named skating rink; hockey use unproven."
+  },
+  {
+    "name": "Park City Parrish Rink",
+    "place": "Park City",
+    "type": "Outdoor natural ice",
+    "opened": "late 1930s",
+    "closed": "unknown",
+    "sheets": 0,
+    "status": "Verified",
+    "notes": "Ice carnivals with hockey."
+  },
+  {
+    "name": "Hygeia Iceland",
+    "place": "Sugar House, Salt Lake City",
+    "type": "Indoor artificial",
+    "opened": "1949",
+    "closed": "1986",
+    "sheets": 1,
+    "status": "Lost",
+    "notes": "Icelanders, Seagulls, youth/HS, Golden Eagles practices."
+  },
+  {
+    "name": "Magna / Cyprus Ice Rink",
+    "place": "Magna",
+    "type": "Seasonal indoor",
+    "opened": "1963",
+    "closed": "after 1993",
+    "sheets": 1,
+    "status": "Lost",
+    "notes": "Beside Cyprus HS pool; fate unknown."
+  },
+  {
+    "name": "Salt Palace",
+    "place": "Salt Lake City",
+    "type": "Arena",
+    "opened": "1969",
+    "closed": "1991 hockey",
+    "sheets": 1,
+    "status": "Lost",
+    "notes": "Golden Eagles home."
+  },
+  {
+    "name": "Bountiful Bubble",
+    "place": "Bountiful",
+    "type": "Indoor",
+    "opened": "c. 1974",
+    "closed": "2006",
+    "sheets": 1,
+    "status": "Lost",
+    "notes": "Replaced by South Davis."
+  },
+  {
+    "name": "Cottonwood Heights Ice Arena",
+    "place": "Cottonwood Heights",
+    "type": "Indoor",
+    "opened": "1989?",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Opening year needs verification."
+  },
+  {
+    "name": "Weber County Ice Sheet",
+    "place": "Ogden",
+    "type": "Indoor",
+    "opened": "1994",
+    "closed": "present",
+    "sheets": 2,
+    "status": "Operating",
+    "notes": "Second sheet 2012."
+  },
+  {
+    "name": "Golden Spike Coliseum county rink",
+    "place": "Ogden",
+    "type": "Indoor/outdoor?",
+    "opened": "unknown",
+    "closed": "1993/94 fire",
+    "sheets": 1,
+    "status": "Lead",
+    "notes": "Oral histories; possible Cow Palace relation."
+  },
+  {
+    "name": "Acord Ice Center",
+    "place": "West Valley City",
+    "type": "Indoor",
+    "opened": "1997",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Closed for major repairs Aug 2026."
+  },
+  {
+    "name": "Maverik Center (E Center)",
+    "place": "West Valley City",
+    "type": "Arena",
+    "opened": "1997",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Olympic hockey; Grizzlies until 2026."
+  },
+  {
+    "name": "Peaks Ice Arena",
+    "place": "Provo",
+    "type": "Indoor",
+    "opened": "1998",
+    "closed": "present",
+    "sheets": 2,
+    "status": "Operating",
+    "notes": "Olympic hockey venue."
+  },
+  {
+    "name": "County Ice Center",
+    "place": "Murray",
+    "type": "Indoor",
+    "opened": "1999",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Salt Lake County rink."
+  },
+  {
+    "name": "SLC Sports Complex",
+    "place": "Salt Lake City",
+    "type": "Indoor",
+    "opened": "2001",
+    "closed": "present",
+    "sheets": 2,
+    "status": "Operating",
+    "notes": "Two sheets."
+  },
+  {
+    "name": "Utah Olympic Oval interior rinks",
+    "place": "Kearns",
+    "type": "Indoor",
+    "opened": "2001",
+    "closed": "present",
+    "sheets": 2,
+    "status": "Operating",
+    "notes": "Interior hockey sheets; 400m track excluded from count."
+  },
+  {
+    "name": "George S. Eccles Ice Center",
+    "place": "North Logan",
+    "type": "Indoor",
+    "opened": "2002",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Cache Valley anchor."
+  },
+  {
+    "name": "Western Park / Vernal indoor ice",
+    "place": "Vernal",
+    "type": "Seasonal indoor",
+    "opened": "early 2000s",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Exact indoor year uncertain."
+  },
+  {
+    "name": "Park City Ice Arena",
+    "place": "Park City",
+    "type": "Indoor",
+    "opened": "2006",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Summit County rink."
+  },
+  {
+    "name": "South Davis Recreation Center",
+    "place": "Bountiful",
+    "type": "Indoor",
+    "opened": "2007",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Replaced Bountiful Bubble."
+  },
+  {
+    "name": "Delta Center",
+    "place": "Salt Lake City",
+    "type": "Arena",
+    "opened": "1991; NHL return 2024",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Golden Eagles 1991–94; Mammoth from 2024."
+  },
+  {
+    "name": "KJ's Ice Barn",
+    "place": "Enoch",
+    "type": "Indoor",
+    "opened": "2024",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Southern Utah sheet."
+  },
+  {
+    "name": "Select Health Ice Center",
+    "place": "Sandy",
+    "type": "Practice facility",
+    "opened": "2025",
+    "closed": "present",
+    "sheets": 2,
+    "status": "Operating",
+    "notes": "Mammoth practice sheets."
+  },
+  {
+    "name": "Black Rock Mountain Event Center",
+    "place": "Heber/Kamas area",
+    "type": "Indoor",
+    "opened": "2025",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Outliers home in 2025–26."
+  }
+]
