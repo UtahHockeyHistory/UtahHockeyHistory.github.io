@@ -554,7 +554,7 @@
     "category": "Community rec & learn to play",
     "meta": "Adult · Kearns",
     "summary": "UAHA-approved adult league at the Utah Olympic Oval.",
-    "url": "https://www.utah-hockey.com/organizations"
+    "url": "https://utaholympiclegacy.org/location/utah-olympic-oval/"
   },
   {
     "name": "Southern Utah Yeti Adult",
@@ -646,5 +646,26 @@
     "meta": "702 members · private group",
     "summary": "Northern Utah weekend drop-in hockey organization (Acord, County, Steiner). Request to join.",
     "url": "https://facebook.com/groups/423525694957893/"
+  },
+  {
+    "name": "Salt Lake County Learn to Play & Youth Hockey League",
+    "category": "Community rec & learn to play",
+    "meta": "Ages 5–14 · County Ice, SLC Sports Complex, Acord",
+    "summary": "County Learn to Play (ages 5–14, skates and helmet included in fee) feeds the Salt Lake County Youth Hockey League; each county rink runs its own program. Basic skating first — Learn to Skate recommended before Learn to Play.",
+    "url": "https://www.saltlakecounty.gov/parks-recreation/activities/ice-programs/"
+  },
+  {
+    "name": "Peaks Adult Hockey League",
+    "category": "Community rec & learn to play",
+    "meta": "Adults · Peaks Ice Arena, Provo",
+    "summary": "Provo's standing adult league at Peaks Ice Arena — the adult counterpart to Peaks Youth Hockey.",
+    "url": "https://www.peaksadulthockeyleague.com/"
+  },
+  {
+    "name": "Davis County Rec Hockey (DCYHA)",
+    "category": "Community rec & learn to play",
+    "meta": "6U–14U + 19U girls · South Davis Rec, Bountiful",
+    "summary": "Open-to-all rec hockey, equal-play policy, seven divisions 6U through 14U plus 19U girls; season September–February, registration from June, financial assistance available.",
+    "url": "https://www.davisyouthhockey.org/rechockey"
   }
 ]
