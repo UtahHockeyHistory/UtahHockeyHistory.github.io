@@ -20,6 +20,28 @@
     "notes": "Ice carnivals with hockey."
   },
   {
+    "name": "Provo North Park rink",
+    "place": "Provo",
+    "type": "Outdoor community rink (WPA)",
+    "opened": "1938",
+    "closed": "c. 1941",
+    "sheets": 0,
+    "status": "Lost",
+    "notes": "City/WPA rink in the old baseball park; 300 children at the December 1938 opening. Skating later moved to Provo Boat Harbor.",
+    "source": "https://www.hmdb.org/m.asp?m=223675"
+  },
+  {
+    "name": "Magna ice rink (1942)",
+    "place": "Magna",
+    "type": "Unknown — being researched",
+    "opened": "1942",
+    "closed": "unknown",
+    "sheets": 0,
+    "status": "Lead",
+    "notes": "Magna awaited a new ice skating rink in November 1942, two decades before Cyprus. Location, builder, and hockey use still being researched.",
+    "source": "https://newspapers.lib.utah.edu/details?id=17056780"
+  },
+  {
     "name": "Hygeia Iceland",
     "place": "Sugar House, Salt Lake City",
     "type": "Indoor artificial",
@@ -30,6 +52,17 @@
     "notes": "Icelanders, Seagulls, youth/HS, Golden Eagles practices."
   },
   {
+    "name": "Weber County Ice Skating Rink (Golden Spike Coliseum)",
+    "place": "Ogden",
+    "type": "County rink at the Golden Spike Coliseum",
+    "opened": "1957 (reported March)",
+    "closed": "By 1988; destroyed by fire Aug 27, 1993",
+    "sheets": 1,
+    "status": "Lost",
+    "notes": "The coliseum annex was donated to Weber County in 1956, and in February 1957 the county approved $51,000 to build an ice-skating rink in it; local history reports the Weber County rink opened that March, with a 106-year-old Salt Lake skater featured at the opening. Generations of Ogden skaters took lessons and played youth hockey there until the Coliseum burned in 1993. The county still owned the rink in 1993 and planned to keep it for youth hockey leagues after the Weber State sheet opened, until arson destroyed coliseum and rink together. Skaters remember lessons and homemade-costume ice shows, church and Scout group nights, and a rink with no Zamboni — kids helped prep the ice with a pushed resurfacing system. Youth hockey was still being played there in the early 1990s.",
+    "source": "https://www.facebook.com/groups/625301040947509/posts/2555345691276358/"
+  },
+  {
     "name": "Magna / Cyprus Ice Rink",
     "place": "Magna",
     "type": "Seasonal indoor",
@@ -38,6 +71,17 @@
     "sheets": 1,
     "status": "Lost",
     "notes": "Beside Cyprus HS pool; fate unknown."
+  },
+  {
+    "name": "Winter Garden Ice Rink (Ream's Turtle)",
+    "place": "Provo",
+    "type": "Indoor ice rink in thin-shell concrete dome",
+    "opened": "1963",
+    "closed": "1967 (converted to Ream's store; demolished 2006)",
+    "sheets": 1,
+    "status": "Lost",
+    "notes": "A triaxial elliptical concrete dome, 240 by 160 feet and 40 feet high, earth-formed over a sculpted dirt mound on an old Provo Brick and Tile clay bed. Designed by architect Lee Knell with BYU engineers Harry Hodson and Arnold Wilson for a column-free rink; debuted at BYU's 1963 Winter Carnival. Utah County skating classes ran here into 1966. Sold to Paul Ream and converted in 1967 to the Ream's general store locals called the Turtle; razed February 11, 2006. Address 1350 North 200 West. A period newspaper report has the Salt Lake Seagulls beating the Valley Pioneers 3–2 at the Winter Garden; BYU ran ice-skating classes there in 1965 under W. Grant Lee, and Orem/Provo recreation classes followed in 1966.",
+    "source": "https://monolithicdome.com/raising-and-razing-reams-turtle"
   },
   {
     "name": "Salt Palace",
@@ -70,6 +114,16 @@
     "notes": "Opening year needs verification."
   },
   {
+    "name": "Delta Center",
+    "place": "Salt Lake City",
+    "type": "Arena",
+    "opened": "1991; NHL return 2024",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Golden Eagles 1991–94; Mammoth from 2024."
+  },
+  {
     "name": "Weber County Ice Sheet",
     "place": "Ogden",
     "type": "Indoor",
@@ -78,17 +132,6 @@
     "sheets": 2,
     "status": "Operating",
     "notes": "Second sheet 2012."
-  },
-  {
-    "name": "Weber County Ice Skating Rink (Golden Spike Coliseum)",
-    "place": "Ogden",
-    "type": "County rink at the Golden Spike Coliseum",
-    "opened": "1957 (reported March)",
-    "closed": "By 1988; destroyed by fire Aug 27, 1993",
-    "sheets": 1,
-    "status": "Lost",
-    "notes": "The coliseum annex was donated to Weber County in 1956, and in February 1957 the county approved $51,000 to build an ice-skating rink in it; local history reports the Weber County rink opened that March, with a 106-year-old Salt Lake skater featured at the opening. Generations of Ogden skaters took lessons and played youth hockey there until the Coliseum burned in 1993. The county still owned the rink in 1993 and planned to keep it for youth hockey leagues after the Weber State sheet opened, until arson destroyed coliseum and rink together. Skaters remember lessons and homemade-costume ice shows, church and Scout group nights, and a rink with no Zamboni — kids helped prep the ice with a pushed resurfacing system. Youth hockey was still being played there in the early 1990s.",
-    "source": "https://www.facebook.com/groups/625301040947509/posts/2555345691276358/"
   },
   {
     "name": "Acord Ice Center",
@@ -131,6 +174,16 @@
     "notes": "Salt Lake County rink."
   },
   {
+    "name": "Western Park / Vernal indoor ice",
+    "place": "Vernal",
+    "type": "Seasonal indoor",
+    "opened": "early 2000s",
+    "closed": "present",
+    "sheets": 1,
+    "status": "Operating",
+    "notes": "Exact indoor year uncertain."
+  },
+  {
     "name": "SLC Sports Complex",
     "place": "Salt Lake City",
     "type": "Indoor",
@@ -161,16 +214,6 @@
     "notes": "Cache Valley anchor."
   },
   {
-    "name": "Western Park / Vernal indoor ice",
-    "place": "Vernal",
-    "type": "Seasonal indoor",
-    "opened": "early 2000s",
-    "closed": "present",
-    "sheets": 1,
-    "status": "Operating",
-    "notes": "Exact indoor year uncertain."
-  },
-  {
     "name": "Park City Ice Arena",
     "place": "Park City",
     "type": "Indoor",
@@ -189,16 +232,6 @@
     "sheets": 1,
     "status": "Operating",
     "notes": "Replaced Bountiful Bubble."
-  },
-  {
-    "name": "Delta Center",
-    "place": "Salt Lake City",
-    "type": "Arena",
-    "opened": "1991; NHL return 2024",
-    "closed": "present",
-    "sheets": 1,
-    "status": "Operating",
-    "notes": "Golden Eagles 1991–94; Mammoth from 2024."
   },
   {
     "name": "KJ's Ice Barn",
@@ -229,38 +262,5 @@
     "sheets": 1,
     "status": "Operating",
     "notes": "Outliers home in 2025–26."
-  },
-  {
-    "name": "Magna ice rink (1942)",
-    "place": "Magna",
-    "type": "Unknown — being researched",
-    "opened": "1942",
-    "closed": "unknown",
-    "sheets": 0,
-    "status": "Lead",
-    "notes": "Magna awaited a new ice skating rink in November 1942, two decades before Cyprus. Location, builder, and hockey use still being researched.",
-    "source": "https://newspapers.lib.utah.edu/details?id=17056780"
-  },
-  {
-    "name": "Provo North Park rink",
-    "place": "Provo",
-    "type": "Outdoor community rink (WPA)",
-    "opened": "1938",
-    "closed": "c. 1941",
-    "sheets": 0,
-    "status": "Lost",
-    "notes": "City/WPA rink in the old baseball park; 300 children at the December 1938 opening. Skating later moved to Provo Boat Harbor.",
-    "source": "https://www.hmdb.org/m.asp?m=223675"
-  },
-  {
-    "name": "Winter Garden Ice Rink (Ream's Turtle)",
-    "place": "Provo",
-    "type": "Indoor ice rink in thin-shell concrete dome",
-    "opened": "1963",
-    "closed": "1967 (converted to Ream's store; demolished 2006)",
-    "sheets": 1,
-    "status": "Lost",
-    "notes": "A triaxial elliptical concrete dome, 240 by 160 feet and 40 feet high, earth-formed over a sculpted dirt mound on an old Provo Brick and Tile clay bed. Designed by architect Lee Knell with BYU engineers Harry Hodson and Arnold Wilson for a column-free rink; debuted at BYU's 1963 Winter Carnival. Utah County skating classes ran here into 1966. Sold to Paul Ream and converted in 1967 to the Ream's general store locals called the Turtle; razed February 11, 2006. Address 1350 North 200 West. A period newspaper report has the Salt Lake Seagulls beating the Valley Pioneers 3–2 at the Winter Garden; BYU ran ice-skating classes there in 1965 under W. Grant Lee, and Orem/Provo recreation classes followed in 1966.",
-    "source": "https://monolithicdome.com/raising-and-razing-reams-turtle"
   }
 ]
