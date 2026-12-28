@@ -137,3 +137,8 @@ footer{padding:2.2rem clamp(1rem,5vw,4rem);border-top:1px solid var(--line);colo
 .detail-img{width:100%;max-height:46vh;object-fit:cover;border-radius:12px;cursor:zoom-in;margin-bottom:1rem}
 .more-link{color:#0b5cad;font-weight:600;white-space:nowrap}
 .cards article[data-detail],.timeline .event[data-detail]{cursor:pointer}
+
+.card-links{display:flex;align-items:center;gap:.8rem}
+.socials{display:inline-flex;gap:.55rem}
+.socials a{color:#47617d;display:inline-flex}
+.socials a:hover{color:#0b5cad}
