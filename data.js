@@ -512,6 +512,15 @@ window.UHH_DATA = {
    "confidence": "Verified",
    "summary": "The Utah Aggie and Salt Lake hockey clubs meet at 4:30 p.m. on the Iceland Rink in Sugar House as a feature of the University of Utah Snow Carnival. Several Salt Lake players are Ute students, among them Spike Conley, pictured; the Aggies are built around Walt Wilde and Dick Riley.",
    "source": "https://newspapers.lib.utah.edu/ark:/87278/s63c14jf/26712280"
+  },
+  {
+   "date": "Dec 11, 1931",
+   "title": "Salt Lake Hockey Club organizes",
+   "place": "Salt Lake City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "At an organization meeting in the Tribune-Telegram library, prominent local skaters elect Gifford Smith president of the Salt Lake Hockey Club, with Ray Taylor manager, Myron Bates secretary-treasurer, and Ray Herzog captain. Games are sought with teams from Logan, American Fork, and Provo.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6tb2fvr/15801201"
   }
  ],
  "facilities": [
@@ -596,7 +605,7 @@ window.UHH_DATA = {
    "closed": "1967 (converted to Ream's store; demolished 2006)",
    "sheets": 1,
    "status": "Lost",
-   "notes": "A triaxial elliptical concrete dome, 240 by 160 feet and 40 feet high, earth-formed over a sculpted dirt mound on an old Provo Brick and Tile clay bed. Designed by architect Lee Knell with BYU engineers Harry Hodson and Arnold Wilson for a column-free rink; debuted at BYU's 1963 Winter Carnival. Utah County skating classes ran here into 1966. Sold to Paul Ream and converted in 1967 to the Ream's general store locals called the Turtle; razed February 11, 2006. Address 1350 North 200 West. A period newspaper report has the Salt Lake Seagulls beating the Valley Pioneers 3–2 at the Winter Garden; BYU ran ice-skating classes there in 1965 under W. Grant Lee, and Orem/Provo recreation classes followed in 1966. Its home team was the Utah Valley Pioneers, mostly BYU students (1963 Banyan yearbook), with several home stands in the dome and a hockey game in BYU's January 1963 Winter Carnival.",
+   "notes": "A triaxial elliptical concrete dome, 240 by 160 feet and 40 feet high, earth-formed over a sculpted dirt mound on an old Provo Brick and Tile clay bed. Designed by architect Lee Knell with BYU engineers Harry Hodson and Arnold Wilson for a column-free rink; debuted at BYU's 1963 Winter Carnival. Utah County skating classes ran here into 1966. Sold to Paul Ream and converted in 1967 to the Ream's general store locals called the Turtle; razed February 11, 2006. Address 1350 North 200 West. A period newspaper report has the Salt Lake Seagulls beating the Valley Pioneers 3–2 at the Winter Garden; BYU ran ice-skating classes there in 1965 under W. Grant Lee, and Orem/Provo recreation classes followed in 1966. Its home team was the Utah Valley Pioneers, mostly BYU students (1963 Banyan yearbook), with several home stands in the dome and a hockey game in BYU's January 1963 Winter Carnival. Period coverage also references a Provo Hockey Club associated with the rink.",
    "source": "https://monolithicdome.com/raising-and-razing-reams-turtle"
   },
   {
@@ -2602,6 +2611,12 @@ window.UHH_DATA = {
    "holder": "Utah Digital Newspapers, J. Willard Marriott Library",
    "url": "https://newspapers.lib.utah.edu/ark:/87278/s6q86hwx/28708220",
    "notes": "Period newspaper coverage of Provo's Winter Garden Ice Rink; direct permanent reference link."
+  },
+  {
+   "title": "Winter Garden / Provo Hockey Club newspaper article",
+   "holder": "Utah Digital Newspapers, J. Willard Marriott Library",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s69s6511/23707021",
+   "notes": "Period coverage found by searching Utah Digital Newspapers for hockey and Winter Garden; references the Provo Hockey Club. Direct permanent reference link."
   }
  ],
  "team_histories": [
