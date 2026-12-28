@@ -77,7 +77,7 @@ function renderFacilities(){
   if(!$('facilities')) return;
   const q=$('rinkSearch').value.toLowerCase(), f=$('rinkFilter').value;
   $('facilities').innerHTML=D.facilities.filter(x=>(!f||x.status===f)&&match(x,q))
-    .map(x=>cardHtml(x.name,`${x.place} · ${x.type} · ${x.opened} – ${x.closed}${x.sheets?` · ${x.sheets} sheet${x.sheets>1?'s':''}`:''}`,x.notes,statusBadge(x.status),x.source)).join('')
+    .map(x=>cardHtml(x.name,`${x.place} · ${x.type} · ${x.opened} – ${x.closed}${x.sheets?` · ${x.sheets} sheet${x.sheets>1?'s':''}`:''}`,x.notes,statusBadge(x.status)+` <a href="rink-${x.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}.html">Venue history →</a>`,x.source)).join('')
     || '<p>No rinks match your search yet.</p>';
 }
 function renderOutdoor(){
