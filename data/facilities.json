@@ -228,5 +228,27 @@
     "sheets": 1,
     "status": "Operating",
     "notes": "Outliers home in 2025–26."
+  },
+  {
+    "name": "Magna ice rink (1942)",
+    "place": "Magna",
+    "type": "Unknown — being researched",
+    "opened": "1942",
+    "closed": "unknown",
+    "sheets": 0,
+    "status": "Lead",
+    "notes": "Magna awaited a new ice skating rink in November 1942, two decades before Cyprus. Location, builder, and hockey use still being researched.",
+    "source": "https://newspapers.lib.utah.edu/details?id=17056780"
+  },
+  {
+    "name": "Provo North Park rink",
+    "place": "Provo",
+    "type": "Outdoor community rink (WPA)",
+    "opened": "1938",
+    "closed": "c. 1941",
+    "sheets": 0,
+    "status": "Lost",
+    "notes": "City/WPA rink in the old baseball park; 300 children at the December 1938 opening. Skating later moved to Provo Boat Harbor.",
+    "source": "https://www.hmdb.org/m.asp?m=223675"
   }
 ]
