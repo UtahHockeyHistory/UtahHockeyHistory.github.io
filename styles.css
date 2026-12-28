@@ -127,3 +127,7 @@ footer{padding:2.2rem clamp(1rem,5vw,4rem);border-top:1px solid var(--line);colo
 .lightbox figcaption{color:#dbe7f3;margin-top:.8rem}
 .lightbox figcaption a{color:#9fc7ea}
 .lightbox-close{position:absolute;top:1rem;right:1.2rem;background:none;border:none;color:#fff;font-size:2.4rem;cursor:pointer;line-height:1}
+
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.tab{border:1px solid var(--line,#cbd5e1);background:var(--card,#fff);color:inherit;border-radius:999px;padding:.45rem .95rem;cursor:pointer;font:inherit}
+.tab.active{background:#0b2a4a;color:#fff;border-color:#0b2a4a}
