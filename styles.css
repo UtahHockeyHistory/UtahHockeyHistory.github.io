@@ -177,3 +177,16 @@ input:focus,select:focus{outline:2px solid var(--mammoth);outline-offset:1px}
 
 .brand img{width:2.3rem;height:2.3rem;border-radius:50%}
 .disclaimer{font-size:.85rem}
+
+/* Light team-color tints (Hockey Today major teams) */
+.tint-mammoth{background:linear-gradient(160deg,#e8f3fb,#fff 65%);border-top:5px solid #6CACE4}
+.tint-mustangs{background:linear-gradient(160deg,#fdecec,#fff 65%);border-top:5px solid #C8102E}
+.tint-outliers{background:linear-gradient(160deg,#e9f2e4,#fff 65%);border-top:5px solid #4C7A34}
+.tint-oilers{background:linear-gradient(160deg,#e6eef7,#fff 65%);border-top:5px solid #003087}
+.tint-yeti{background:linear-gradient(160deg,#e2f2f2,#fff 65%);border-top:5px solid #0E7C7B}
+.tint-ghost{background:linear-gradient(160deg,#efe9f7,#fff 65%);border-top:5px solid #5B3A8E}
+.tint-eagles{background:linear-gradient(160deg,#e6f2ea,#fff 65%);border-top:5px solid #046A38}
+.tint-utes{background:linear-gradient(160deg,#fdecec,#fff 65%);border-top:5px solid #CC0000}
+.tint-aggies{background:linear-gradient(160deg,#e8edf5,#fff 65%);border-top:5px solid #00263A}
+.tint-wildcats{background:linear-gradient(160deg,#efe9f7,#fff 65%);border-top:5px solid #492365}
+.tint-wolverines{background:linear-gradient(160deg,#e6f2ea,#fff 65%);border-top:5px solid #275D38}
