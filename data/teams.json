@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Salt Lake High School",
+    "years": "1906",
+    "level": "High school",
+    "place": "Salt Lake City",
+    "confidence": "Verified",
+    "notes": "Played University Club Jan 6, 1906; Willie Harris scored twice."
+  },
+  {
+    "name": "University Club",
+    "years": "1906",
+    "level": "Senior/amateur",
+    "place": "Salt Lake City",
+    "confidence": "Verified",
+    "notes": "Eastern transplants introduced organized hockey."
+  },
+  {
+    "name": "Logan Hockey Club",
+    "years": "by 1949",
+    "level": "Senior/amateur",
+    "place": "Logan",
+    "confidence": "Reported",
+    "notes": "Played Iceland in 1949."
+  },
+  {
+    "name": "Salt Lake Icelanders / Iceland Hockey Club",
+    "years": "1949–1958",
+    "level": "Senior/amateur",
+    "place": "Hygeia Iceland",
+    "confidence": "Reported",
+    "notes": "Mid-century anchor team."
+  },
+  {
+    "name": "Provo Canadian Club",
+    "years": "by 1950",
+    "level": "Senior/amateur",
+    "place": "Provo",
+    "confidence": "Reported",
+    "notes": "Canadian/transplant presence in Utah Valley."
+  },
+  {
+    "name": "Utah Aggies",
+    "years": "by 1953",
+    "level": "College",
+    "place": "Logan",
+    "confidence": "Reported",
+    "notes": "Series vs. Iceland in 1953."
+  },
+  {
+    "name": "Salt Lake City Seagulls",
+    "years": "1958–1961",
+    "level": "Senior/amateur",
+    "place": "Hygeia Iceland",
+    "confidence": "Reported",
+    "notes": "Post-Icelanders senior team."
+  },
+  {
+    "name": "Salt Lake Golden Eagles",
+    "years": "1969–1994",
+    "level": "Professional",
+    "place": "Salt Palace / Delta Center",
+    "confidence": "Verified",
+    "notes": "WHL/CHL/IHL; five league championships."
+  },
+  {
+    "name": "Utah Grizzlies",
+    "years": "1995–2026",
+    "level": "Professional",
+    "place": "E Center / Maverik Center",
+    "confidence": "Verified",
+    "notes": "IHL/AHL/ECHL era; moved to Trenton in 2026 per reports."
+  },
+  {
+    "name": "Weber State Wildcats",
+    "years": "1994–present",
+    "level": "College",
+    "place": "Ogden",
+    "confidence": "Verified",
+    "notes": "Founded after Ogden Ice Sheet opened."
+  },
+  {
+    "name": "Utah, Utah State, BYU, UVU club teams",
+    "years": "various",
+    "level": "College",
+    "place": "Statewide",
+    "confidence": "Reported",
+    "notes": "ACHA/club histories need team-by-team pages."
+  },
+  {
+    "name": "Utah Mustangs / Outliers / Oilers / Yeti / Blades",
+    "years": "various",
+    "level": "Junior",
+    "place": "Statewide",
+    "confidence": "Reported",
+    "notes": "Junior inventory to expand with seasons and rinks."
+  },
+  {
+    "name": "Utah Mammoth",
+    "years": "2024–present",
+    "level": "Professional NHL",
+    "place": "Delta Center",
+    "confidence": "Verified",
+    "notes": "Utah Hockey Club in 2024–25; Mammoth from 2025."
+  },
+  {
+    "name": "Women's, military, company/mining teams",
+    "years": "pre-1990",
+    "level": "Research gap",
+    "place": "Statewide",
+    "confidence": "Lead",
+    "notes": "No verified pre-1990 inventory yet; priority research."
+  }
+]
