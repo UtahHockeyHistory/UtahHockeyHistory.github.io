@@ -749,7 +749,7 @@ window.UHH_DATA = {
    "closed": "1967 (converted to Ream's store; demolished 2006)",
    "sheets": 1,
    "status": "Lost",
-   "notes": "A triaxial elliptical concrete dome, 240 by 160 feet and 40 feet high, earth-formed over a sculpted dirt mound on an old Provo Brick and Tile clay bed. Designed by architect Lee Knell with BYU engineers Harry Hodson and Arnold Wilson for a column-free rink; debuted at BYU's 1963 Winter Carnival. Utah County skating classes ran here into 1966. Sold to Paul Ream and converted in 1967 to the Ream's general store locals called the Turtle; razed February 11, 2006.",
+   "notes": "A triaxial elliptical concrete dome, 240 by 160 feet and 40 feet high, earth-formed over a sculpted dirt mound on an old Provo Brick and Tile clay bed. Designed by architect Lee Knell with BYU engineers Harry Hodson and Arnold Wilson for a column-free rink; debuted at BYU's 1963 Winter Carnival. Utah County skating classes ran here into 1966. Sold to Paul Ream and converted in 1967 to the Ream's general store locals called the Turtle; razed February 11, 2006. Address 1350 North 200 West. A period newspaper report has the Salt Lake Seagulls beating the Valley Pioneers 3–2 at the Winter Garden; BYU ran ice-skating classes there in 1965 under W. Grant Lee, and Orem/Provo recreation classes followed in 1966.",
    "source": "https://monolithicdome.com/raising-and-razing-reams-turtle"
   }
  ],
@@ -2530,6 +2530,30 @@ window.UHH_DATA = {
    "holder": "Internet Archive",
    "url": "https://archive.org/details/utah-hockey-club-2024-25-media-guide-c",
    "notes": "Inaugural-season media guide, free to download; link only."
+  },
+  {
+   "title": "Raising and Razing Ream's Turtle",
+   "holder": "Monolithic Dome Institute",
+   "url": "https://monolithicdome.com/raising-and-razing-reams-turtle",
+   "notes": "History of Provo's Winter Garden Ice Rink (1963–67), the thin-shell dome that became Ream's Turtle; engineers, dimensions, demolition."
+  },
+  {
+   "title": "Ream's Turtle bites the dust (2006)",
+   "holder": "Deseret News",
+   "url": "https://www.deseret.com/2006/2/12/19937831/ream-s-turtle-bites-the-dust/",
+   "notes": "Demolition of the former Winter Garden rink / Ream's store, February 2006."
+  },
+  {
+   "title": "Winter Garden hockey photograph, BYU UA 1029",
+   "holder": "BYU L. Tom Perry Special Collections",
+   "url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
+   "notes": "Public-domain photograph of a game inside the Winter Garden, sign visible behind the goal."
+  },
+  {
+   "title": "Orem-Geneva Times, Feb 10, 1966 — Winter Garden classes",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/udn_files/8b/e1/8be1b8c4c8b3025e36288ea1cf62a38d8285915a.pdf",
+   "notes": "Orem Chamber / Provo City Recreation skating classes at the Winter Garden Ice Arena."
   }
  ],
  "team_histories": [
