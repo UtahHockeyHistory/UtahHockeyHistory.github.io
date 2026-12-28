@@ -224,6 +224,78 @@ window.UHH_DATA = {
    "confidence": "Reported",
    "summary": "Mammoth vs. Avalanche on temporary outdoor event ice, with a Sugar House-inspired look.",
    "source": "https://www.ksl.com/article/51654190/the-lost-sugar-house-ice-rink-that-inspired-utahs-nhl-winter-classic-look"
+  },
+  {
+   "date": "Jan 21, 1906",
+   "title": "A second game, two weeks later",
+   "place": "Salt Lake City",
+   "category": "Origins",
+   "confidence": "Reported",
+   "summary": "The Salt Lake Herald billed another “Ice Hockey Game Today” two weeks after the January 6 debut — Utah hockey's first season had a schedule, not just a single game.",
+   "source": "https://newspapers.lib.utah.edu/details?id=11739350"
+  },
+  {
+   "date": "1908–1909",
+   "title": "Hockey winters continue",
+   "place": "Salt Lake City",
+   "category": "Origins",
+   "confidence": "Reported",
+   "summary": "Newspapers reported hockey games and masked skating carnivals in January 1908 and “Good Ice for Hockey” in January 1909 — at least four consecutive winters of Salt Lake hockey.",
+   "source": "https://newspapers.lib.utah.edu/details?id=11868960"
+  },
+  {
+   "date": "Dec 16, 1919",
+   "title": "High schools take up hockey",
+   "place": "Salt Lake City",
+   "category": "School hockey",
+   "confidence": "Reported",
+   "summary": "“Ice Hockey Now Certain,” the Salt Lake Herald announced, as Utah high schools adopted hockey and skating — with girls signing up for skating, too.",
+   "source": "https://newspapers.lib.utah.edu/udn_files/1e/fa/1efa4a1ddb9216dcf7869c4bdd270a2539b6835f.pdf"
+  },
+  {
+   "date": "Dec 1938",
+   "title": "Provo's WPA rink opens",
+   "place": "Provo",
+   "category": "Outdoor ice",
+   "confidence": "Reported",
+   "summary": "Provo City and the WPA opened a community rink at North Park; 300 children skated at the December 14, 1938 opening, with a grand opening on January 3, 1939.",
+   "source": "https://www.hmdb.org/m.asp?m=223675"
+  },
+  {
+   "date": "Dec 23, 1939",
+   "title": "Hockey on the Park City rink",
+   "place": "Park City",
+   "category": "Outdoor ice",
+   "confidence": "Reported",
+   "summary": "“Hockey Game Slated on Park City Rink,” the Salt Lake Telegram reported — contemporary confirmation of hockey in Cliff Parrish's ice-carnival era.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6gr10v1/18823440"
+  },
+  {
+   "date": "Nov 28, 1942",
+   "title": "Magna awaits its ice rink",
+   "place": "Magna",
+   "category": "Rinks",
+   "confidence": "Lead",
+   "summary": "“Magna Awaits Opening of Ice Skating Rink,” the Salt Lake Telegram reported in 1942 — Magna had ice two decades before the Cyprus rink. Its location and hockey use are still being researched.",
+   "source": "https://newspapers.lib.utah.edu/details?id=17056780"
+  },
+  {
+   "date": "Dec 24, 1976",
+   "title": "Three-rink school hockey",
+   "place": "Davis County",
+   "category": "School hockey",
+   "confidence": "Reported",
+   "summary": "High-school games rotated among Bountiful Recreation Center, Hygeia Iceland, and the Salt Palace — the geography of 1970s Utah school hockey.",
+   "source": "https://newspapers.lib.utah.edu/udn_files/bc/91/bc91f6102fc47f3ad18a4b36a8d9fb292122cda6.pdf"
+  },
+  {
+   "date": "Nov 18, 1993",
+   "title": "Cyprus rink's last winter",
+   "place": "Magna",
+   "category": "Rinks",
+   "confidence": "Verified",
+   "summary": "“Cyprus rink has ice but no ice scraper,” the Magna Times reported: a donated Zamboni, an inoperable rink, and about $65,000 in repairs needed.",
+   "source": "https://newspapers.lib.utah.edu/udn_files/a1/dc/a1dc70bd208a9723d80d4fba1e09221a26dd00b1.pdf"
   }
  ],
  "facilities": [
@@ -456,6 +528,28 @@ window.UHH_DATA = {
    "sheets": 1,
    "status": "Operating",
    "notes": "Outliers home in 2025–26."
+  },
+  {
+   "name": "Magna ice rink (1942)",
+   "place": "Magna",
+   "type": "Unknown — being researched",
+   "opened": "1942",
+   "closed": "unknown",
+   "sheets": 0,
+   "status": "Lead",
+   "notes": "Magna awaited a new ice skating rink in November 1942, two decades before Cyprus. Location, builder, and hockey use still being researched.",
+   "source": "https://newspapers.lib.utah.edu/details?id=17056780"
+  },
+  {
+   "name": "Provo North Park rink",
+   "place": "Provo",
+   "type": "Outdoor community rink (WPA)",
+   "opened": "1938",
+   "closed": "c. 1941",
+   "sheets": 0,
+   "status": "Lost",
+   "notes": "City/WPA rink in the old baseball park; 300 children at the December 1938 opening. Skating later moved to Provo Boat Harbor.",
+   "source": "https://www.hmdb.org/m.asp?m=223675"
   }
  ],
  "outdoor": [
@@ -2055,6 +2149,24 @@ window.UHH_DATA = {
    "holder": "Zamboni Company",
    "url": "https://zamboni.com/about/zamboni-archives/the-zamboni-story/2/",
    "notes": "Frank Zamboni and Model A."
+  },
+  {
+   "title": "Golden Eagles History Minute",
+   "holder": "Salt Lake City Television / Internet Archive",
+   "url": "https://archive.org/details/Salt_Lake_City_History_Minute_-_The_Salt_Lake_Golden_Eagles",
+   "notes": "Short video history of the Salt Lake Golden Eagles, free to stream."
+  },
+  {
+   "title": "HockeyDB",
+   "holder": "HockeyDB.com",
+   "url": "https://www.hockeydb.com/",
+   "notes": "Season-by-season records for the Golden Eagles, Grizzlies, and Utah players."
+  },
+  {
+   "title": "Elite Prospects",
+   "holder": "Elite Prospects",
+   "url": "https://www.eliteprospects.com/",
+   "notes": "All-time scoring leaders and player records for Utah teams."
   }
  ],
  "team_histories": [
