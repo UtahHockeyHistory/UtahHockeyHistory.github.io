@@ -484,5 +484,23 @@
     "confidence": "Verified",
     "summary": "The Winter Garden Ice Rink debuts at BYU's 1963 Winter Carnival inside a 240-foot thin-shell concrete dome — the first modern monolithic dome, built earth-formed over a dirt mound. Sold to Paul Ream in 1967, it becomes the Ream's Turtle grocery store until demolition in 2006.",
     "source": "https://monolithicdome.com/raising-and-razing-reams-turtle"
+  },
+  {
+    "date": "May 15, 1949",
+    "title": "Iceland Hockey Club beats Logan at Hygeia",
+    "place": "Salt Lake City",
+    "category": "Teams",
+    "confidence": "Reported",
+    "summary": "Utah's first indoor rink era begins with the Iceland Hockey Club defeating Logan 3–2 at Hygeia Iceland; the club went 12–0 in 1950.",
+    "source": "https://utahhockeyhistory.github.io/"
+  },
+  {
+    "date": "January 1963",
+    "title": "Utah Valley Pioneers at home in the Winter Garden",
+    "place": "Provo",
+    "category": "Teams",
+    "confidence": "Verified",
+    "summary": "BYU's 1963 Banyan yearbook names the Utah Valley Pioneers — mostly BYU students — as the Winter Garden's home team, with several home stands in the new dome and a hockey game in the January 1963 Winter Carnival.",
+    "source": "https://archive.org/"
   }
 ]
