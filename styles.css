@@ -190,3 +190,4 @@ input:focus,select:focus{outline:2px solid var(--mammoth);outline-offset:1px}
 .tint-aggies{background:linear-gradient(160deg,#e8edf5,#fff 65%);border-top:5px solid #00263A}
 .tint-wildcats{background:linear-gradient(160deg,#efe9f7,#fff 65%);border-top:5px solid #492365}
 .tint-wolverines{background:linear-gradient(160deg,#e6f2ea,#fff 65%);border-top:5px solid #275D38}
+.xref{line-height:1.9} figure{margin:1rem 0} figure img{max-width:100%;border-radius:12px} figcaption{font-size:.85rem;opacity:.75}
