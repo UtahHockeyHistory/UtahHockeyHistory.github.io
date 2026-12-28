@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline — Utah Hockey History</title><meta name="description" content="Interactive timeline of Utah hockey: 1906 first game, Hygeia, Cyprus, Golden Eagles, Olympics, Mammoth.">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Utah Hockey History</a>
+  <nav aria-label="Sections">
+    <a href="index.html#story">Story</a><a href="timeline.html">Timeline</a><a href="people.html">People</a><a href="rinks.html">Rinks</a>
+    <a href="teams.html">Teams</a><a href="index.html#gallery">Gallery</a><a href="today.html">Hockey Today</a><a href="index.html#explore">Explore</a>
+  </nav>
+</header>
+<main><section id="timeline">
+  <div class="section-head"><div><p class="kicker">Timeline</p><h2>From shinny to the Mammoth</h2>
+  <p class="section-intro">Every key moment we can source, from Bear River shinny to the Winter Classic. Click any moment for the full story and image.</p></div>
+  <div class="controls">
+    <input id="eventSearch" type="search" placeholder="Search events, places, teams…" aria-label="Search timeline">
+    <select id="eventFilter" aria-label="Filter timeline by category"><option value="">All categories</option></select>
+    <select id="eraFilter" aria-label="Filter timeline by era"><option value="">All eras</option>
+      <option value="0-1948">Before indoor ice</option><option value="1949-1968">Hygeia era</option>
+      <option value="1969-1994">Golden Eagles era</option><option value="1995-2023">Grizzlies & Olympics</option>
+      <option value="2024-2100">NHL era</option></select>
+  </div></div>
+  <div id="events" class="timeline"></div>
+</section></main>
+<footer><p><strong>Utah Hockey History</strong> — <a href="index.html">back to the story</a> · <a href="today.html">Hockey Today</a></p></footer>
+<div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Full-size image">
+  <button class="lightbox-close" aria-label="Close">×</button>
+  <figure><img id="lightboxImg" src="" alt=""><figcaption id="lightboxCaption"></figcaption></figure>
+</div>
+<div id="detailModal" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Details">
+  <button class="lightbox-close" aria-label="Close">×</button>
+  <div class="detail-box" id="detailBox"></div>
+</div>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
