@@ -94,7 +94,7 @@ function renderSources() {
 ['rinkSearch', 'rinkFilter'].forEach(id => $(id).addEventListener('input', renderFacilities));
 $('teamSearch').addEventListener('input', renderTeams);
 renderEvents(); renderPeople(); renderFacilities(); renderOutdoor(); renderTeams();
-renderChart(); renderGallery(); renderSources();
+renderChart(); renderGallery(); renderSources(); renderToday();
 
 // Full-resolution pop-up for gallery and story images
 const lightbox = $('lightbox');
@@ -116,3 +116,19 @@ document.addEventListener('click', e => {
   const source = card?.querySelector('a[href^="http"]')?.href;
   openLightbox(img.src, `<strong>${esc(title)}</strong>${credit ? ' — ' + esc(credit) : ''}${source ? ` · <a href="${esc(source)}">View original</a>` : ''}`, img.alt);
 });
+
+function renderToday() {
+  const grid = $('todayGrid'); if (!grid || !D.today) return;
+  const cats = [...new Set(D.today.map(x => x.category))];
+  const sel = $('todayFilter');
+  if (sel && sel.options.length === 1) cats.forEach(c => { const o = document.createElement('option'); o.value = c; o.textContent = c; sel.appendChild(o); });
+  const q = ($('todaySearch')?.value || '').toLowerCase();
+  const f = sel?.value || '';
+  grid.innerHTML = D.today
+    .filter(x => (!f || x.category === f) && (!q || JSON.stringify(x).toLowerCase().includes(q)))
+    .map(x => `<article class="card"><p class="meta">${esc(x.category)} · ${esc(x.meta)}</p><h3>${esc(x.name)}</h3><p>${esc(x.summary)}</p><p><a href="${esc(x.url)}">Official site</a></p></article>`)
+    .join('') || '<p>No matches — try another search.</p>';
+}
+$('todaySearch')?.addEventListener('input', renderToday);
+$('todayFilter')?.addEventListener('change', renderToday);
+renderToday();
