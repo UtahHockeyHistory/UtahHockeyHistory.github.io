@@ -2590,6 +2590,18 @@ window.UHH_DATA = {
    "holder": "Utah Digital Newspapers",
    "url": "https://newspapers.lib.utah.edu/udn_files/8b/e1/8be1b8c4c8b3025e36288ea1cf62a38d8285915a.pdf",
    "notes": "Orem Chamber / Provo City Recreation skating classes at the Winter Garden Ice Arena."
+  },
+  {
+   "title": "Winter Garden newspaper article (Utah Digital Newspapers)",
+   "holder": "Utah Digital Newspapers, J. Willard Marriott Library",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6mh1r16/13317543",
+   "notes": "Period newspaper coverage of Provo's Winter Garden Ice Rink; direct permanent reference link."
+  },
+  {
+   "title": "Winter Garden newspaper article (Utah Digital Newspapers)",
+   "holder": "Utah Digital Newspapers, J. Willard Marriott Library",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6q86hwx/28708220",
+   "notes": "Period newspaper coverage of Provo's Winter Garden Ice Rink; direct permanent reference link."
   }
  ],
  "team_histories": [
