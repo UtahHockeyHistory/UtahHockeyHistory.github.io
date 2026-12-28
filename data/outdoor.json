@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Indigenous shinny and natural ice",
+    "years": "Before 1863",
+    "place": "Bear River and frozen waterways",
+    "summary": "Stick-and-ball play on ice in Northwestern Shoshone tradition; skating and winter travel preceded organized hockey.",
+    "confidence": "Reported"
+  },
+  {
+    "title": "Pioneer ponds, mill ponds, rivers",
+    "years": "1847–1900s",
+    "place": "Wasatch Front, Cache Valley",
+    "summary": "Homemade rinks, mill ponds, Silver Lake, frozen Bear River. Skating well attested; pioneer hockey not verified.",
+    "confidence": "Reported"
+  },
+  {
+    "title": "Named outdoor rinks and pond hockey",
+    "years": "1905–1948",
+    "place": "Salt Lake City, Park City, mining towns",
+    "summary": "Mellen Rink by Dec. 1905; numerous rinks/ponds in Jan. 1906; claimed 1930 pond league; Parrish rink ice carnivals in late 1930s. Weather governed schedules.",
+    "confidence": "Verified"
+  },
+  {
+    "title": "Outdoor ice beside indoor growth",
+    "years": "1949–2002",
+    "place": "Statewide",
+    "summary": "Hygeia and arenas made hockey schedulable, but ponds, schoolyards, reservoirs and town rinks remained entry points. Vernal began outdoors before indoor Western Park.",
+    "confidence": "Reported"
+  },
+  {
+    "title": "Olympic-legacy outdoor recreation",
+    "years": "2002–2019",
+    "place": "Downtown SLC, resorts, mountain towns",
+    "summary": "Gallivan Center downtown rink, resort rinks in Park City, Midway and Brian Head, community ponds and temporary sheets. Mostly public skating, some hockey.",
+    "confidence": "Reported"
+  },
+  {
+    "title": "Ice ribbons and skate loops",
+    "years": "2020–present",
+    "place": "Bountiful, Herriman, Millcreek, South Jordan",
+    "summary": "Bountiful Ice Ribbon opened Dec. 2020; Herriman and Millcreek loops followed. Refrigerated outdoor recreation returns skating to town squares.",
+    "confidence": "Verified"
+  },
+  {
+    "title": "Temporary event ice",
+    "years": "2026",
+    "place": "Rice-Eccles Stadium",
+    "summary": "Winter Classic sheet is spectacle, not community inventory, but symbolically returns elite hockey outdoors.",
+    "confidence": "Reported"
+  }
+]
