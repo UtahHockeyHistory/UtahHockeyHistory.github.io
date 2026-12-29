@@ -998,7 +998,9 @@ window.UHH_DATA = {
    "years": "1949–2002",
    "place": "Statewide",
    "summary": "Hygeia and arenas made hockey schedulable, but ponds, schoolyards, reservoirs and town rinks remained entry points. Vernal began outdoors before indoor Western Park.",
-   "confidence": "Reported"
+   "confidence": "Reported",
+   "link_url": "https://youtu.be/EhupAqvnXMc?si=C0a0gBJ0aZD6BS-4",
+   "link_text": "A look back at outdoor ice (ABC4 News)"
   },
   {
    "title": "Olympic-legacy outdoor recreation",
