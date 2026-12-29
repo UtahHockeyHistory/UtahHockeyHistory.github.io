@@ -253,6 +253,15 @@ window.UHH_DATA = {
    "source": "https://newspapers.lib.utah.edu/ark:/87278/s6xq23x7/25640873"
   },
   {
+   "date": "Oct 26, 1950",
+   "title": "Youth hockey instruction begins at Hygeia",
+   "place": "Hygeia Iceland, Sugar House",
+   "category": "Youth",
+   "confidence": "Verified",
+   "summary": "The Salt Lake Hockey Club runs Wednesday novice instruction sessions at Hygeia Iceland, with Wilf Niederhauser, Ray Herzog, Cliff Jolley, Mel Morrolo, and Clyde Jensen teaching youngsters including David and Jarold Free.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6159g50/25676792"
+  },
+  {
    "date": "Mar 7, 1951",
    "title": "Local hockey team girds for Friday tilt",
    "place": "Salt Lake City",
@@ -1414,6 +1423,15 @@ window.UHH_DATA = {
    "source_url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
    "credit": "Brigham Young University, Harold B. Lee Library, L. Tom Perry Special Collections; UA 1029",
    "rights": "Public domain",
+   "publishable": true
+  },
+  {
+   "title": "The kids have their fling at Hygeia, 1950",
+   "description": "Young hockey enthusiasts at the second instruction session of the Salt Lake Hockey Club at Hygeia Iceland, October 1950. Front: David Free, Timothy Beuhner, Boyd Larsen, Jarold Free, James Nation, Allan Giacoma, David Richards. Teaching: Ray Herzog, Cliff Jolley, Wilf Niederhauser, Mel Morrolo, Clyde Jensen; Joe Rogers team manager. Novice sessions every Wednesday at the Sugar House rink.",
+   "image_url": "assets/kids-hygeia-1950.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6159g50/25676792",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
    "publishable": true
   },
   {
