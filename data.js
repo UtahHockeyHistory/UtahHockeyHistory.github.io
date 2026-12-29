@@ -307,6 +307,15 @@ window.UHH_DATA = {
    "source": "https://newspapers.lib.utah.edu/ark:/87278/s641fn57/30636850"
   },
   {
+   "date": "Feb 26, 1954",
+   "title": "Icelanders await go with Montanans for title",
+   "place": "Hygeia Iceland, Sugar House",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "Salt Lake's Icelanders, second behind Montana School of Mines in the Intermountain Hockey League, can take the lead with a twin win Saturday and Sunday at Hygeia Iceland. The Dilworth Park Lions sponsor the benefit series; Wilf Niederhauser is the Icelander ace. Adults $2, students $1, near-capacity crowds expected. Result: Icelanders won Saturday 7–5, Miners won Sunday 9–5 — a split, no twin win.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6t48rrb/25569746"
+  },
+  {
    "date": "March 1957",
    "title": "Ogden gets its county rink",
    "place": "Ogden",
@@ -1405,6 +1414,33 @@ window.UHH_DATA = {
    "source_url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
    "credit": "Brigham Young University, Harold B. Lee Library, L. Tom Perry Special Collections; UA 1029",
    "rights": "Public domain",
+   "publishable": true
+  },
+  {
+   "title": "S.L. Icelanders await go with Montanans, 1954",
+   "description": "Icelanders, second behind the Miners in the Intermountain Hockey League, could take the lead with a twin win at Hygeia, February 1954.",
+   "image_url": "assets/icelanders-await-montanans-1954.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6t48rrb/25569746",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true
+  },
+  {
+   "title": "Hygeia Iceland hockey ad, Feb 27–28, 1954",
+   "description": "Salt Lake City vs School of Mines Montana at Hygeia Iceland, Sugar House. Adults $2, students $1, sponsored by Dilworth Park Lions Club.",
+   "image_url": "assets/hygeia-icelanders-mines-ad-1954.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6t48rrb/25569746",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true
+  },
+  {
+   "title": "Icelander ace Wilf Niederhauser, 1954",
+   "description": "Speedy Wilf Niederhauser, star performer for the Salt Lake Icelanders against Montana School of Mines, February 1954.",
+   "image_url": "assets/wilf-icelander-ace-1954.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6t48rrb/25569746",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
    "publishable": true
   },
   {
