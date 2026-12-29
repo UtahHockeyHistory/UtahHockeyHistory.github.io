@@ -82,7 +82,7 @@ function renderFacilities(){
 }
 function renderOutdoor(){
   if(!$('outdoorGrid')) return;
-  $('outdoorGrid').innerHTML=D.outdoor.map(x=>cardHtml(x.title||x.era,`${x.years} · ${x.place||''}`,x.summary,badge(x.confidence),x.source)).join('');
+  $('outdoorGrid').innerHTML=D.outdoor.map(x=>cardHtml(x.title||x.era,`${x.years} · ${x.place||''}`,x.summary,badge(x.confidence)+(x.link_url?` <a class="source-link" href="${esc(x.link_url)}">${esc(x.link_text||'Watch')}</a>`:''),x.source)).join('');
 }
 function renderTeams(){
   if(!$('teamHistories')) return;
