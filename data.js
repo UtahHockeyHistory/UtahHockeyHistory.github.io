@@ -1243,6 +1243,24 @@ window.UHH_DATA = {
    "summary": "Skatin' Utes coach who helped organize the planned ACHA Division I 'Hockey West' league in December 2002 with Weber State, Utah State and BYU.",
    "confidence": "Verified",
    "source": "https://archive.unews.utah.edu/news_releases/skatin039-utes-help-organize-new-division-i-hockey-league/"
+  },
+  {
+   "name": "Wilf Niederhauser",
+   "role": "Founder, Salt Lake Seagulls",
+   "years": "1949–1960s",
+   "place": "Salt Lake City",
+   "confidence": "Verified",
+   "summary": "Began organizing Salt Lake's first hockey team in winter 1949–50 and remained, with Joe Rogers, the nucleus of the Seagulls. An iron-and-steel businessman, he directed the Utah Amateur Hockey League in 1963. Pictured at Hygeia in 1957.",
+   "source": "https://www.deseret.com/1999/6/12/19450300/obituary-wilford-niederhauser/"
+  },
+  {
+   "name": "Joe Rogers",
+   "role": "Co-founder and coach, Salt Lake Seagulls",
+   "years": "1949–1960s",
+   "place": "Salt Lake City",
+   "confidence": "Verified",
+   "summary": "Joined Wilf Niederhauser almost immediately in organizing Salt Lake's first hockey team in 1949–50, coached the Seagulls, chaired the Utah Amateur Hockey League in 1963, and planned a peewee hockey program with summer clinics. Pictured at Hygeia in 1957.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6q86hwx/28708219"
   }
  ],
  "photos": [
@@ -1253,6 +1271,15 @@ window.UHH_DATA = {
    "source_url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
    "credit": "Brigham Young University, Harold B. Lee Library, L. Tom Perry Special Collections; UA 1029",
    "rights": "Public domain",
+   "publishable": true
+  },
+  {
+   "title": "Joe Rogers and Wilf Niederhauser at Hygeia, 1957",
+   "description": "Seagulls founders Joe Rogers (left) and Wilf Niederhauser (right) examine a stick at the Hygeia Iceland rink, 1957.",
+   "image_url": "assets/niederhauser-rogers-hygeia-1957.png",
+   "source_url": "https://www.facebook.com/OldTimeUtahHockey/posts/pfbid02nozc92ucUnuDnQWm6YWaDLUir5UTDuf7mQnGjv2c292ek4usdkr2GJKtjkwQKrAZl",
+   "credit": "Old-Time Utah Hockey",
+   "rights": "See source",
    "publishable": true
   },
   {
@@ -2653,6 +2680,18 @@ window.UHH_DATA = {
    "holder": "Utah Digital Newspapers, J. Willard Marriott Library",
    "url": "https://newspapers.lib.utah.edu/ark:/87278/s69s6511/23707021",
    "notes": "Period coverage found by searching Utah Digital Newspapers for hockey and Winter Garden; references the Provo Hockey Club. Direct permanent reference link."
+  },
+  {
+   "title": "Obituary: Wilford Niederhauser (1999)",
+   "holder": "Deseret News",
+   "url": "https://www.deseret.com/1999/6/12/19450300/obituary-wilford-niederhauser/",
+   "notes": "Life of Seagulls founder Wilf Niederhauser."
+  },
+  {
+   "title": "Remembering Art Teece (2011)",
+   "holder": "Deseret News",
+   "url": "https://www.deseret.com/sports/2011/4/27/20794769/remembering-art-teece/",
+   "notes": "Golden Eagles owner Art Teece remembered."
   }
  ],
  "team_histories": [
