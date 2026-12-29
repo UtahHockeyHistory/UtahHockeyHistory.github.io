@@ -812,11 +812,12 @@ window.UHH_DATA = {
    "name": "Cottonwood Heights Ice Arena",
    "place": "Cottonwood Heights",
    "type": "Indoor",
-   "opened": "1989?",
+   "opened": "early 1980s",
    "closed": "present",
    "sheets": 1,
    "status": "Operating",
-   "notes": "Opening year needs verification."
+   "notes": "Opening year needs verification. Ice added in the early 1980s per Cottonwood Heights Recreation Master Plan; renovated and reopened 2008.",
+   "source": "https://www.deseret.com/2008/10/6/20278722/ice-rink-s-renovation-reopening-thrills-cottonwood-heights-area/"
   },
   {
    "name": "Delta Center",
@@ -836,7 +837,8 @@ window.UHH_DATA = {
    "closed": "present",
    "sheets": 2,
    "status": "Operating",
-   "notes": "Second sheet 2012."
+   "notes": "Second sheet 2012. $6 million Olympic ice rink opened April 1994 (Deseret, Apr 3, 1994).",
+   "source": "https://www.deseret.com/1994/4/3/19100793/6-million-olympic-ice-rink-opens-in-weber-county/"
   },
   {
    "name": "Acord Ice Center",
@@ -3223,6 +3225,24 @@ window.UHH_DATA = {
    "holder": "Web",
    "url": "https://youtu.be/SPky5Ckogz8",
    "notes": "Hygeia Iceland history."
+  },
+  {
+   "title": "$6 million Olympic ice rink opens in Weber County (Deseret 1994)",
+   "holder": "Web",
+   "url": "https://www.deseret.com/1994/4/3/19100793/6-million-olympic-ice-rink-opens-in-weber-county/",
+   "notes": "Rink history."
+  },
+  {
+   "title": "Cottonwood Heights Recreation Master Plan",
+   "holder": "Web",
+   "url": "https://www.chparksandrecut.gov/files/07b32c8b9/Cottonwood+Heights+Recreation+Master+Plan.pdf",
+   "notes": "Rink history."
+  },
+  {
+   "title": "Ice rink renovation reopening, Cottonwood Heights (Deseret 2008)",
+   "holder": "Web",
+   "url": "https://www.deseret.com/2008/10/6/20278722/ice-rink-s-renovation-reopening-thrills-cottonwood-heights-area/",
+   "notes": "Rink history."
   }
  ],
  "team_histories": [
