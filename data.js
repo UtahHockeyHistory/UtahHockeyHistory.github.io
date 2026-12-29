@@ -976,7 +976,7 @@ window.UHH_DATA = {
    "title": "Indigenous shinny and natural ice",
    "years": "Before 1863",
    "place": "Bear River and frozen waterways",
-   "summary": "Stick-and-ball play on ice in Northwestern Shoshone tradition; skating and winter travel preceded organized hockey. Video: https://share.google/Zl06oTzRiPUTR3cl9",
+   "summary": "Stick-and-ball play on ice in Northwestern Shoshone tradition; skating and winter travel preceded organized hockey.",
    "confidence": "Reported"
   },
   {
@@ -3245,10 +3245,10 @@ window.UHH_DATA = {
    "notes": "Rink history."
   },
   {
-   "title": "Outdoor ponds and fields hockey (video)",
-   "holder": "YouTube",
-   "url": "https://share.google/Zl06oTzRiPUTR3cl9",
-   "notes": "Outdoor rink history."
+   "title": "A look back at outdoor ice (ABC4 News)",
+   "holder": "ABC4 News / YouTube",
+   "url": "https://youtu.be/EhupAqvnXMc",
+   "notes": "Outdoor ice history."
   }
  ],
  "team_histories": [
