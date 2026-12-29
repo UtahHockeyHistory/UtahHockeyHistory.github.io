@@ -1511,6 +1511,17 @@ window.UHH_DATA = {
    "year": 1952
   },
   {
+   "title": "Salt Lake Hockey Club, 1952",
+   "year": 1952,
+   "description": "Two-page newspaper feature (pages 88–89) on the Salt Lake Hockey Club (Icelanders). Click to enlarge and flip between pages.",
+   "image_url": "assets/sl-hockey-club-p88-1.jpg",
+   "image_url_2": "assets/sl-hockey-club-p89-1.jpg",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6vm9b92/25642782",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true
+  },
+  {
    "title": "S.L. Icelanders await go with Montanans, 1954",
    "description": "Icelanders, second behind the Miners in the Intermountain Hockey League, could take the lead with a twin win at Hygeia, February 1954.",
    "image_url": "assets/icelanders-await-montanans-1954.png",
@@ -1718,24 +1729,6 @@ window.UHH_DATA = {
    "description": "Ninth graders from Irving Junior High tour the Hygeia Ice Company plant and the famous Hygeia Iceland skating rink, reported by student Patsy Hale.",
    "image_url": "assets/irving-students-hygeia.png",
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s65t8jhq/25651792",
-   "credit": "Utah Digital Newspapers",
-   "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
-  },
-  {
-   "title": "Salt Lake Hockey Club feature, page 89",
-   "description": "Newspaper feature pages on the Salt Lake Hockey Club (Icelanders).",
-   "image_url": "assets/sl-hockey-club-p89-1.jpg",
-   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6vm9b92/25642783",
-   "credit": "Utah Digital Newspapers",
-   "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
-  },
-  {
-   "title": "Salt Lake Hockey Club feature, page 88",
-   "description": "Newspaper feature pages on the Salt Lake Hockey Club (Icelanders).",
-   "image_url": "assets/sl-hockey-club-p88-1.jpg",
-   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6vm9b92/25642782",
    "credit": "Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
    "publishable": true
