@@ -1471,6 +1471,26 @@ window.UHH_DATA = {
    "year": 1948
   },
   {
+   "title": "Outdoor ice at Hygeia Iceland, figure skater",
+   "year": 1949,
+   "description": "Woman figure skater and man in suit and hat on Hygeia's outdoor rink, spectators and plant behind.",
+   "image_url": "assets/hygeia-outdoor-ice-skaters.jpg",
+   "source_url": "https://www.instagram.com/p/B7EipGcB8qA/?img_index=5",
+   "credit": "Utah Division of State History / Salt Lake County Archives via Preservation Utah",
+   "rights": "See source",
+   "publishable": true
+  },
+  {
+   "title": "Crowded outdoor rink at Hygeia Iceland",
+   "year": 1949,
+   "description": "Crowded outdoor rink under string lights at Hygeia Iceland.",
+   "image_url": "assets/hygeia-outdoor-ice-crowd.jpg",
+   "source_url": "https://www.instagram.com/p/B7EipGcB8qA/?img_index=6",
+   "credit": "Utah Division of State History / Salt Lake County Archives via Preservation Utah",
+   "rights": "See source",
+   "publishable": true
+  },
+  {
    "title": "The kids have their fling at Hygeia, 1950",
    "description": "Young hockey enthusiasts at the second instruction session of the Salt Lake Hockey Club at Hygeia Iceland, October 1950. Front: David Free, Timothy Beuhner, Boyd Larsen, Jarold Free, James Nation, Allan Giacoma, David Richards. Teaching: Ray Herzog, Cliff Jolley, Wilf Niederhauser, Mel Morrolo, Clyde Jensen; Joe Rogers team manager. Novice sessions every Wednesday at the Sugar House rink.",
    "image_url": "assets/kids-hygeia-1950.png",
