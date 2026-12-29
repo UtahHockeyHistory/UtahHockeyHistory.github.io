@@ -2833,6 +2833,30 @@ window.UHH_DATA = {
    "holder": "Utah Digital Newspapers",
    "url": "https://newspapers.lib.utah.edu/ark:/87278/s6v4250g/13454942",
    "notes": "Period reference to Mellen's Pond (Joseph William Mellen, 1873–1947) and hockey there."
+  },
+  {
+   "title": "1901–02 American ice hockey season — Utah",
+   "holder": "International Hockey Wiki",
+   "url": "https://internationalhockey.fandom.com/wiki/1901–02_American_ice_hockey_season#Utah",
+   "notes": "Season-by-season Utah entries; same URL pattern works for successive years."
+  },
+  {
+   "title": "1902–03 American ice hockey season — Utah",
+   "holder": "International Hockey Wiki",
+   "url": "https://internationalhockey.fandom.com/wiki/1902–03_American_ice_hockey_season#Utah",
+   "notes": "Season-by-season Utah entries; same URL pattern works for successive years."
+  },
+  {
+   "title": "1904–05 American ice hockey season — Utah",
+   "holder": "International Hockey Wiki",
+   "url": "https://internationalhockey.fandom.com/wiki/1904–05_American_ice_hockey_season#Utah",
+   "notes": "Season-by-season Utah entries; same URL pattern works for successive years."
+  },
+  {
+   "title": "1905–06 American ice hockey season — Utah",
+   "holder": "International Hockey Wiki",
+   "url": "https://internationalhockey.fandom.com/wiki/1905–06_American_ice_hockey_season#Utah",
+   "notes": "Season-by-season Utah entries; same URL pattern works for successive years."
   }
  ],
  "team_histories": [
