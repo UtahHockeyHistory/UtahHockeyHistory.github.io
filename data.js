@@ -530,6 +530,33 @@ window.UHH_DATA = {
    "confidence": "Verified",
    "summary": "In his 'Sports with Schwartz' column (page 11), Ray Schwartz argues Brigham Young University may be missing the boat if it does not take ice hockey into its intercollegiate athletic program, calling for BYU to adopt the Provo club team into full NCAA play — a status Utah college hockey has never reached.",
    "source": "https://newspapers.lib.utah.edu/ark:/87278/s6xm2vkt/23707193"
+  },
+  {
+   "date": "Jan 27, 1922",
+   "title": "University of Utah hockey club beats Heath's rink team",
+   "place": "Salt Lake City",
+   "category": "College",
+   "confidence": "Verified",
+   "summary": "The Utah Chronicle reports the University of Utah Crimson hockey team, captained by Van Wyck with Bob Officer leading the attack, has beaten the team from Heath's hockey rink three times (4–2, 7–1, 2–1), the latest before a large Sunday crowd. Games with BYU or Utah Agricultural College are being negotiated; Utah Lake is giving Provo fans fine skating.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s69k5q0r/491037"
+  },
+  {
+   "date": "Winter 1949–50",
+   "title": "Wilf Niederhauser organizes Salt Lake's first hockey team",
+   "place": "Salt Lake City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "Wilf Niederhauser begins organizing the first Salt Lake hockey team in winter 1949–50; Joe Rogers joins almost immediately. They remain the nucleus of the Seagulls for more than a decade.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6q86hwx/28708219"
+  },
+  {
+   "date": "Jan 20, 1963",
+   "title": "Utah Amateur Hockey League plays at Winter Garden",
+   "place": "Provo",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "Tom Durkin's Salt Lake Tribune feature 'These Seagulls Fly On The Ice' reports the newly formed Utah Amateur Hockey League — three teams signed, a fourth forming, Joe Rogers chairman — playing all games at the Winter Garden Ice Rink in Provo. The Seagulls travel 8,000 miles a year because no Salt Lake rink approaches regulation 85 by 200 feet.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6q86hwx/28708220"
   }
  ],
  "facilities": [
