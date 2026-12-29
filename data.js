@@ -946,12 +946,12 @@ window.UHH_DATA = {
    "source": "https://www.facebook.com/groups/625301040947509/posts/2555345691276358/"
   },
   {
-   "name": "Lehi outdoor rink",
    "place": "Lehi",
    "years": "Reported",
    "confidence": "Reported",
    "summary": "Community memory of an outdoor rink in Lehi, shared in a local history group.",
-   "source": "https://www.facebook.com/groups/418704064984765/?multi_permalinks=3021214531400359"
+   "source": "https://www.facebook.com/groups/418704064984765/?multi_permalinks=3021214531400359",
+   "title": "Lehi outdoor rink"
   }
  ],
  "people": [
@@ -2865,6 +2865,12 @@ window.UHH_DATA = {
    "holder": "International Hockey Wiki",
    "url": "https://internationalhockey.fandom.com/wiki/1905–06_American_ice_hockey_season#Utah",
    "notes": "Season-by-season Utah entries; same URL pattern works for successive years."
+  },
+  {
+   "title": "1906–07 American ice hockey season — Utah",
+   "holder": "International Hockey Wiki",
+   "url": "https://internationalhockey.fandom.com/wiki/1906–07_American_ice_hockey_season#Utah",
+   "notes": "Season-by-season Utah entries continue year by year."
   }
  ],
  "team_histories": [
