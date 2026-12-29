@@ -235,6 +235,15 @@ window.UHH_DATA = {
    "source": "https://newspapers.lib.utah.edu/ark:/87278/s63c14jf/26712280"
   },
   {
+   "date": "Mar 7, 1951",
+   "title": "Local hockey team girds for Friday tilt",
+   "place": "Salt Lake City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "Wilf Niederhauser's Salt Lake team prepares for a Friday game, in the Icelanders' early Hygeia seasons.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6tr10hn/25626242"
+  },
+  {
    "date": "1953",
    "title": "Iceland vs. Utah Aggies series",
    "place": "Logan / Salt Lake City",
