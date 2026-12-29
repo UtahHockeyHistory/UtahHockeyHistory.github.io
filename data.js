@@ -1426,6 +1426,15 @@ window.UHH_DATA = {
    "publishable": true
   },
   {
+   "title": "Hockey looms on Intermountain scene",
+   "description": "Efforts to revive hockey in Salt Lake and the Intermountain area: Joe Rogers, Iceland Hockey Club manager-coach, discusses junior and senior amateur loop plans. Iceland team headquartered at Hygeia Iceland, string of victories over Provo Canadians, Logan, and Idaho Falls. Roster: Russ Shields, Bob Wilson, Dave and Melvin Morrow, Wilf Niederhauser, Melvin Bauman, Wilf Lieber, Rune Wallen, Jim Bosson, Ken Roberts, Ray Herzog, Clyde Jensen, Nephi Evenson, Cliff Jolley, Norm Erickson. Foreign-exchange students at Utah State and Provo a talent source; Hygeia Ice Co. backs development.",
+   "image_url": "assets/hockey-looms-intermountain.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6sz1c8t/25665963",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true
+  },
+  {
    "title": "Irving students visit Hygeia Ice Company",
    "description": "Ninth graders from Irving Junior High tour the Hygeia Ice Company plant and the famous Hygeia Iceland skating rink, reported by student Patsy Hale.",
    "image_url": "assets/irving-students-hygeia.png",
