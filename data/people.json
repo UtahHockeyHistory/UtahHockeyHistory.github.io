@@ -1,5 +1,14 @@
 [
   {
+    "name": "Frank Zamboni",
+    "role": "Inventor / Utah-born",
+    "years": "1901–1988",
+    "place": "Eureka → California",
+    "summary": "Born in Eureka, Utah; invented modern ice resurfacer in Paramount, California in 1949.",
+    "confidence": "Verified",
+    "source": "https://www.invent.org/blog/inventors/who-invented-zamboni"
+  },
+  {
     "name": "University Club players",
     "role": "Founders / introducers",
     "years": "1906",
@@ -27,24 +36,6 @@
     "source": "https://archiveswest.orbiscascade.org/ark:80444/xv295165"
   },
   {
-    "name": "Louise Hoggan / Louis Hogan",
-    "role": "Rink manager",
-    "years": "1949–1986",
-    "place": "Hygeia Iceland",
-    "summary": "Long-time Hygeia manager in oral/local accounts; Tateoka finding aid names Louis Hogan and predecessor L. Larsen. Spelling unresolved.",
-    "confidence": "Reported",
-    "source": "https://archiveswest.orbiscascade.org/ark:80444/xv295165"
-  },
-  {
-    "name": "Ida Shimizu Tateoka",
-    "role": "Skater / historian by archive",
-    "years": "1949–2002",
-    "place": "Salt Lake City",
-    "summary": "Hygeia skater, Utah Figure Skating Club member, first Utah World Figure Skating Judge; 434-item photo collection preserves Hygeia era.",
-    "confidence": "Verified",
-    "source": "https://archiveswest.orbiscascade.org/ark:80444/xv295165"
-  },
-  {
     "name": "Cliff Parrish",
     "role": "Outdoor rink operator",
     "years": "Late 1930s",
@@ -63,6 +54,51 @@
     "source": "https://parkcityhistory.org/basketball-on-skates/"
   },
   {
+    "name": "Louise Hoggan / Louis Hogan",
+    "role": "Rink manager",
+    "years": "1949–1986",
+    "place": "Hygeia Iceland",
+    "summary": "Long-time Hygeia manager in oral/local accounts; Tateoka finding aid names Louis Hogan and predecessor L. Larsen. Spelling unresolved.",
+    "confidence": "Reported",
+    "source": "https://archiveswest.orbiscascade.org/ark:80444/xv295165"
+  },
+  {
+    "name": "Ida Shimizu Tateoka",
+    "role": "Skater / historian by archive",
+    "years": "1949–2002",
+    "place": "Salt Lake City",
+    "summary": "Hygeia skater, Utah Figure Skating Club member, first Utah World Figure Skating Judge; 434-item photo collection preserves Hygeia era.",
+    "confidence": "Verified",
+    "source": "https://archiveswest.orbiscascade.org/ark:80444/xv295165"
+  },
+  {
+    "name": "Wilf Niederhauser",
+    "role": "Founder, Salt Lake Seagulls",
+    "years": "1949–1960s",
+    "place": "Salt Lake City",
+    "confidence": "Verified",
+    "summary": "Began organizing Salt Lake's first hockey team in winter 1949–50 and remained, with Joe Rogers, the nucleus of the Seagulls. An iron-and-steel businessman, he directed the Utah Amateur Hockey League in 1963. Pictured at Hygeia in 1957.",
+    "source": "https://www.deseret.com/1999/6/12/19450300/obituary-wilford-niederhauser/"
+  },
+  {
+    "name": "Joe Rogers",
+    "role": "Co-founder and coach, Salt Lake Seagulls",
+    "years": "1949–1960s",
+    "place": "Salt Lake City",
+    "confidence": "Verified",
+    "summary": "Joined Wilf Niederhauser almost immediately in organizing Salt Lake's first hockey team in 1949–50, coached the Seagulls, chaired the Utah Amateur Hockey League in 1963, and planned a peewee hockey program with summer clinics. Pictured at Hygeia in 1957.",
+    "source": "https://newspapers.lib.utah.edu/ark:/87278/s6q86hwx/28708219"
+  },
+  {
+    "name": "Weldon Shegrud and Bob Shegrud",
+    "role": "Amateur organizers",
+    "years": "1960s–1970",
+    "place": "Salt Lake City",
+    "summary": "Weldon served on Salt Lake Amateur Hockey Association board; Bob cited c.200 registered players in 1970.",
+    "confidence": "Reported",
+    "source": "https://www.nhl.com/news/historian-dave-soutter-says-utah-ready-for-hockey"
+  },
+  {
     "name": "Henry Mori",
     "role": "Community organizer",
     "years": "1963",
@@ -70,15 +106,6 @@
     "summary": "Chaired Magna Ice Rink opening committee; builder/funder still to verify.",
     "confidence": "Reported",
     "source": "https://newspapers.lib.utah.edu/details?id=27673722"
-  },
-  {
-    "name": "Frank Zamboni",
-    "role": "Inventor / Utah-born",
-    "years": "1901–1988",
-    "place": "Eureka → California",
-    "summary": "Born in Eureka, Utah; invented modern ice resurfacer in Paramount, California in 1949.",
-    "confidence": "Verified",
-    "source": "https://www.invent.org/blog/inventors/who-invented-zamboni"
   },
   {
     "name": "Dan Meyer",
@@ -99,6 +126,33 @@
     "source": "https://thehockeynews.com/hockey-history/history/golden-eagles-brought-pro-hockey-to-utah"
   },
   {
+    "name": "Lyle Bradley",
+    "role": "Golden Eagles cornerstone",
+    "years": "1969–1978",
+    "place": "Salt Lake City",
+    "summary": "463 games, 498 points across WHL/CHL eras.",
+    "confidence": "Reported",
+    "source": "https://www.eliteprospects.com/team/640/salt-lake-golden-eagles/stats/all-time"
+  },
+  {
+    "name": "Ted Hodgson",
+    "role": "Golden Eagles debut hero",
+    "years": "1969",
+    "place": "Salt Lake City",
+    "summary": "Scored a hat trick in the Golden Eagles' first game, a 4–2 win over San Diego on October 10, 1969.",
+    "confidence": "Verified",
+    "source": "https://thehockeynews.com/hockey-history/history/golden-eagles-brought-pro-hockey-to-utah"
+  },
+  {
+    "name": "Dave Soutter",
+    "role": "Historian / scorekeeper / coach",
+    "years": "1970s–present",
+    "place": "Salt Lake City",
+    "summary": "De facto Utah hockey historian; Golden Eagles/Grizzlies worker, 2002 Olympic scorekeeper, reported Golden Eagles book author.",
+    "confidence": "Verified",
+    "source": "https://www.nhl.com/news/historian-dave-soutter-says-utah-ready-for-hockey"
+  },
+  {
     "name": "Art Teece",
     "role": "Owner / rescuer",
     "years": "1974–1989",
@@ -117,96 +171,6 @@
     "source": "https://funwhileitlasted.net/2018/05/15/1969-1994-salt-lake-golden-eagles-hockey/"
   },
   {
-    "name": "Larry H. Miller",
-    "role": "Owner",
-    "years": "1989–1994",
-    "place": "Salt Lake City",
-    "summary": "Bought Golden Eagles in 1989; Delta Center era owner.",
-    "confidence": "Reported",
-    "source": "https://funwhileitlasted.net/2018/05/15/1969-1994-salt-lake-golden-eagles-hockey/"
-  },
-  {
-    "name": "Weldon Shegrud and Bob Shegrud",
-    "role": "Amateur organizers",
-    "years": "1960s–1970",
-    "place": "Salt Lake City",
-    "summary": "Weldon served on Salt Lake Amateur Hockey Association board; Bob cited c.200 registered players in 1970.",
-    "confidence": "Reported",
-    "source": "https://www.nhl.com/news/historian-dave-soutter-says-utah-ready-for-hockey"
-  },
-  {
-    "name": "Dave Soutter",
-    "role": "Historian / scorekeeper / coach",
-    "years": "1970s–present",
-    "place": "Salt Lake City",
-    "summary": "De facto Utah hockey historian; Golden Eagles/Grizzlies worker, 2002 Olympic scorekeeper, reported Golden Eagles book author.",
-    "confidence": "Verified",
-    "source": "https://www.nhl.com/news/historian-dave-soutter-says-utah-ready-for-hockey"
-  },
-  {
-    "name": "Ryan and Ashley Smith",
-    "role": "NHL founders in Utah",
-    "years": "2024–present",
-    "place": "Salt Lake City",
-    "summary": "Brought NHL franchise to Utah; Mammoth owners.",
-    "confidence": "Verified",
-    "source": "https://utahmammothpr.com/records-history/"
-  },
-  {
-    "name": "Steve Konowalchuk",
-    "role": "Utah-born NHL player",
-    "years": "1992–2006",
-    "place": "Salt Lake City",
-    "summary": "First Utah-born NHL player; 790 games, 396 points, mostly Washington.",
-    "confidence": "Verified",
-    "source": "https://www.hockey-reference.com/friv/birthplaces.cgi?country=US&province=&state=UT"
-  },
-  {
-    "name": "Trevor Lewis",
-    "role": "Utah-born/raised NHL player",
-    "years": "2008–2025",
-    "place": "Salt Lake City / Cottonwood Heights",
-    "summary": "First Utah-born first-round pick and Stanley Cup winner; 1,034 NHL games, Cups 2012 and 2014; joined Mammoth organization in 2026.",
-    "confidence": "Verified",
-    "source": "https://www.nhl.com/utah/news/utah-native-trevor-lewis-joins-mammoth-organization-release-9-15-26"
-  },
-  {
-    "name": "Richard Bachman",
-    "role": "Utah-born NHL goaltender",
-    "years": "2011–2019",
-    "place": "Salt Lake City",
-    "summary": "Only Utah-born NHL goaltender among six Utah-born NHL players.",
-    "confidence": "Verified",
-    "source": "https://www.hockey-reference.com/friv/birthplaces.cgi?country=US&province=&state=UT"
-  },
-  {
-    "name": "Dylan Olsen",
-    "role": "Utah-born NHL player",
-    "years": "2012–2016",
-    "place": "Salt Lake City",
-    "summary": "Defenseman, 124 NHL games; born in Utah, developed largely outside Utah.",
-    "confidence": "Verified",
-    "source": "https://www.hockey-reference.com/friv/birthplaces.cgi?country=US&province=&state=UT"
-  },
-  {
-    "name": "Daniel Brickley",
-    "role": "Utah-born NHL player",
-    "years": "2018–2019",
-    "place": "Sandy",
-    "summary": "Defenseman from Sandy; five NHL games with Los Angeles.",
-    "confidence": "Verified",
-    "source": "https://www.hockey-reference.com/friv/birthplaces.cgi?country=US&province=&state=UT"
-  },
-  {
-    "name": "Ian Moore",
-    "role": "Utah-born NHL player",
-    "years": "2025–present",
-    "place": "Salt Lake City",
-    "summary": "Defenseman; among Utah-born NHL players and one of first to play NHL game in home state.",
-    "confidence": "Verified",
-    "source": "https://www.hockey-reference.com/friv/birthplaces.cgi?country=US&province=&state=UT"
-  },
-  {
     "name": "Doug Palazzari",
     "role": "Golden Eagles star",
     "years": "1977–1982",
@@ -216,11 +180,38 @@
     "source": "https://www.utahsportshalloffame.org/honorees-hall-of-fame-induction/hall-of-fame-2000s/"
   },
   {
+    "name": "Steve Harrison",
+    "role": "Golden Eagles defenseman",
+    "years": "1978–1987",
+    "place": "Salt Lake City",
+    "summary": "391 games and 315 points — the highest-scoring defenseman in Golden Eagles history, fifth on the all-time list.",
+    "confidence": "Verified",
+    "source": "https://www.eliteprospects.com/team/640/salt-lake-golden-eagles/stats/all-time"
+  },
+  {
     "name": "Joe Mullen",
     "role": "Golden Eagles alumnus",
     "years": "1979–1982",
     "place": "Salt Lake City",
     "summary": "Developed with Golden Eagles before 1,062-game NHL career and Hockey Hall of Fame.",
+    "confidence": "Reported",
+    "source": "https://www.eliteprospects.com/team/640/salt-lake-golden-eagles/stats/all-time"
+  },
+  {
+    "name": "Golden Eagles NHL alumni",
+    "role": "Future stars developed in Utah",
+    "years": "1979–1986",
+    "place": "Salt Lake City",
+    "summary": "Joe Mullen, Paul MacLean, Jim Nill, Claude Julien, Alain Vigneault, 1980 Olympic goalie Jim Craig, Selke winner Dirk Graham and Hall of Fame goalie Mike Vernon all passed through the Golden Eagles.",
+    "confidence": "Verified",
+    "source": "https://www.nhl.com/news/former-golden-eagles-say-utah-great-hockey-market"
+  },
+  {
+    "name": "Scott MacLeod",
+    "role": "Golden Eagles star",
+    "years": "1983–1986",
+    "place": "Salt Lake City",
+    "summary": "391 points in 227 games; IHL scoring titles.",
     "confidence": "Reported",
     "source": "https://www.eliteprospects.com/team/640/salt-lake-golden-eagles/stats/all-time"
   },
@@ -234,22 +225,22 @@
     "source": "https://www.eliteprospects.com/team/640/salt-lake-golden-eagles/stats/all-time"
   },
   {
-    "name": "Lyle Bradley",
-    "role": "Golden Eagles cornerstone",
-    "years": "1969–1978",
+    "name": "Larry H. Miller",
+    "role": "Owner",
+    "years": "1989–1994",
     "place": "Salt Lake City",
-    "summary": "463 games, 498 points across WHL/CHL eras.",
+    "summary": "Bought Golden Eagles in 1989; Delta Center era owner.",
     "confidence": "Reported",
-    "source": "https://www.eliteprospects.com/team/640/salt-lake-golden-eagles/stats/all-time"
+    "source": "https://funwhileitlasted.net/2018/05/15/1969-1994-salt-lake-golden-eagles-hockey/"
   },
   {
-    "name": "Scott MacLeod",
-    "role": "Golden Eagles star",
-    "years": "1983–1986",
+    "name": "Steve Konowalchuk",
+    "role": "Utah-born NHL player",
+    "years": "1992–2006",
     "place": "Salt Lake City",
-    "summary": "391 points in 227 games; IHL scoring titles.",
-    "confidence": "Reported",
-    "source": "https://www.eliteprospects.com/team/640/salt-lake-golden-eagles/stats/all-time"
+    "summary": "First Utah-born NHL player; 790 games, 396 points, mostly Washington.",
+    "confidence": "Verified",
+    "source": "https://www.hockey-reference.com/friv/birthplaces.cgi?country=US&province=&state=UT"
   },
   {
     "name": "Tommy Salo",
@@ -270,6 +261,78 @@
     "source": "https://www.oursportscentral.com/services/releases/grizzlies-gameday-opening-night-of-the-utah-grizzlies-30th-season/n-6157487"
   },
   {
+    "name": "Stan Weiss",
+    "role": "College hockey organizer",
+    "years": "2002",
+    "place": "Salt Lake City",
+    "summary": "Skatin' Utes coach who helped organize the planned ACHA Division I 'Hockey West' league in December 2002 with Weber State, Utah State and BYU.",
+    "confidence": "Verified",
+    "source": "https://archive.unews.utah.edu/news_releases/skatin039-utes-help-organize-new-division-i-hockey-league/"
+  },
+  {
+    "name": "Trevor Lewis",
+    "role": "Utah-born/raised NHL player",
+    "years": "2008–2025",
+    "place": "Salt Lake City / Cottonwood Heights",
+    "summary": "First Utah-born first-round pick and Stanley Cup winner; 1,034 NHL games, Cups 2012 and 2014; joined Mammoth organization in 2026.",
+    "confidence": "Verified",
+    "source": "https://www.nhl.com/utah/news/utah-native-trevor-lewis-joins-mammoth-organization-release-9-15-26"
+  },
+  {
+    "name": "Ryan Kinasewich",
+    "role": "Grizzlies scoring record holder",
+    "years": "2009–10",
+    "place": "West Valley City",
+    "summary": "Set the Grizzlies' single-season record with 103 points in 2009–10; great-nephew of Golden Eagles first coach Ray Kinasewich.",
+    "confidence": "Verified",
+    "source": "https://echl.com/news/2021/07/utah-grizzlies"
+  },
+  {
+    "name": "Richard Bachman",
+    "role": "Utah-born NHL goaltender",
+    "years": "2011–2019",
+    "place": "Salt Lake City",
+    "summary": "Only Utah-born NHL goaltender among six Utah-born NHL players.",
+    "confidence": "Verified",
+    "source": "https://www.hockey-reference.com/friv/birthplaces.cgi?country=US&province=&state=UT"
+  },
+  {
+    "name": "Dylan Olsen",
+    "role": "Utah-born NHL player",
+    "years": "2012–2016",
+    "place": "Salt Lake City",
+    "summary": "Defenseman, 124 NHL games; born in Utah, developed largely outside Utah.",
+    "confidence": "Verified",
+    "source": "https://www.hockey-reference.com/friv/birthplaces.cgi?country=US&province=&state=UT"
+  },
+  {
+    "name": "Tim Branham",
+    "role": "Grizzlies head coach",
+    "years": "2013–2026",
+    "place": "West Valley City",
+    "summary": "Broke Butch Goring's franchise coaching-wins record (178) on October 12, 2018, during ten straight Grizzlies postseasons.",
+    "confidence": "Verified",
+    "source": "https://echl.com/news/2021/07/utah-grizzlies"
+  },
+  {
+    "name": "Daniel Brickley",
+    "role": "Utah-born NHL player",
+    "years": "2018–2019",
+    "place": "Sandy",
+    "summary": "Defenseman from Sandy; five NHL games with Los Angeles.",
+    "confidence": "Verified",
+    "source": "https://www.hockey-reference.com/friv/birthplaces.cgi?country=US&province=&state=UT"
+  },
+  {
+    "name": "Ryan and Ashley Smith",
+    "role": "NHL founders in Utah",
+    "years": "2024–present",
+    "place": "Salt Lake City",
+    "summary": "Brought NHL franchise to Utah; Mammoth owners.",
+    "confidence": "Verified",
+    "source": "https://utahmammothpr.com/records-history/"
+  },
+  {
     "name": "Hilary Knight",
     "role": "Utah resident / women's hockey ambassador",
     "years": "2024–present",
@@ -286,51 +349,6 @@
     "summary": "PWHL player living in Utah offseason; girls' clinic leader.",
     "confidence": "Reported",
     "source": "https://thehockeywriters.com/consider-utah-why-salt-lake-city-makes-sense-for-a-pwhl-team/"
-  },
-  {
-    "name": "Ted Hodgson",
-    "role": "Golden Eagles debut hero",
-    "years": "1969",
-    "place": "Salt Lake City",
-    "summary": "Scored a hat trick in the Golden Eagles' first game, a 4–2 win over San Diego on October 10, 1969.",
-    "confidence": "Verified",
-    "source": "https://thehockeynews.com/hockey-history/history/golden-eagles-brought-pro-hockey-to-utah"
-  },
-  {
-    "name": "Steve Harrison",
-    "role": "Golden Eagles defenseman",
-    "years": "1978–1987",
-    "place": "Salt Lake City",
-    "summary": "391 games and 315 points — the highest-scoring defenseman in Golden Eagles history, fifth on the all-time list.",
-    "confidence": "Verified",
-    "source": "https://www.eliteprospects.com/team/640/salt-lake-golden-eagles/stats/all-time"
-  },
-  {
-    "name": "Golden Eagles NHL alumni",
-    "role": "Future stars developed in Utah",
-    "years": "1979–1986",
-    "place": "Salt Lake City",
-    "summary": "Joe Mullen, Paul MacLean, Jim Nill, Claude Julien, Alain Vigneault, 1980 Olympic goalie Jim Craig, Selke winner Dirk Graham and Hall of Fame goalie Mike Vernon all passed through the Golden Eagles.",
-    "confidence": "Verified",
-    "source": "https://www.nhl.com/news/former-golden-eagles-say-utah-great-hockey-market"
-  },
-  {
-    "name": "Ryan Kinasewich",
-    "role": "Grizzlies scoring record holder",
-    "years": "2009–10",
-    "place": "West Valley City",
-    "summary": "Set the Grizzlies' single-season record with 103 points in 2009–10; great-nephew of Golden Eagles first coach Ray Kinasewich.",
-    "confidence": "Verified",
-    "source": "https://echl.com/news/2021/07/utah-grizzlies"
-  },
-  {
-    "name": "Tim Branham",
-    "role": "Grizzlies head coach",
-    "years": "2013–2026",
-    "place": "West Valley City",
-    "summary": "Broke Butch Goring's franchise coaching-wins record (178) on October 12, 2018, during ten straight Grizzlies postseasons.",
-    "confidence": "Verified",
-    "source": "https://echl.com/news/2021/07/utah-grizzlies"
   },
   {
     "name": "Dylan Guenther",
@@ -351,30 +369,12 @@
     "source": "https://utahmammothpr.com/records-history/"
   },
   {
-    "name": "Stan Weiss",
-    "role": "College hockey organizer",
-    "years": "2002",
+    "name": "Ian Moore",
+    "role": "Utah-born NHL player",
+    "years": "2025–present",
     "place": "Salt Lake City",
-    "summary": "Skatin' Utes coach who helped organize the planned ACHA Division I 'Hockey West' league in December 2002 with Weber State, Utah State and BYU.",
+    "summary": "Defenseman; among Utah-born NHL players and one of first to play NHL game in home state.",
     "confidence": "Verified",
-    "source": "https://archive.unews.utah.edu/news_releases/skatin039-utes-help-organize-new-division-i-hockey-league/"
-  },
-  {
-    "name": "Wilf Niederhauser",
-    "role": "Founder, Salt Lake Seagulls",
-    "years": "1949–1960s",
-    "place": "Salt Lake City",
-    "confidence": "Verified",
-    "summary": "Began organizing Salt Lake's first hockey team in winter 1949–50 and remained, with Joe Rogers, the nucleus of the Seagulls. An iron-and-steel businessman, he directed the Utah Amateur Hockey League in 1963. Pictured at Hygeia in 1957.",
-    "source": "https://www.deseret.com/1999/6/12/19450300/obituary-wilford-niederhauser/"
-  },
-  {
-    "name": "Joe Rogers",
-    "role": "Co-founder and coach, Salt Lake Seagulls",
-    "years": "1949–1960s",
-    "place": "Salt Lake City",
-    "confidence": "Verified",
-    "summary": "Joined Wilf Niederhauser almost immediately in organizing Salt Lake's first hockey team in 1949–50, coached the Seagulls, chaired the Utah Amateur Hockey League in 1963, and planned a peewee hockey program with summer clinics. Pictured at Hygeia in 1957.",
-    "source": "https://newspapers.lib.utah.edu/ark:/87278/s6q86hwx/28708219"
+    "source": "https://www.hockey-reference.com/friv/birthplaces.cgi?country=US&province=&state=UT"
   }
 ]
