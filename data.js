@@ -235,6 +235,15 @@ window.UHH_DATA = {
    "source": "https://newspapers.lib.utah.edu/ark:/87278/s63c14jf/26712280"
   },
   {
+   "date": "c. 1950",
+   "title": "Hockey stars play in S.L.: UBC meets unbeaten Salt Lake",
+   "place": "Salt Lake City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "The University of British Columbia comes to play the Salt Lake Hockey Club in an exhibition, featuring Utah player Dan Crowley, formerly of the University of Wyoming, who played in the 1948 Olympics. Salt Lake enters unbeaten on the season.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6xq23x7/25640873"
+  },
+  {
    "date": "Mar 7, 1951",
    "title": "Local hockey team girds for Friday tilt",
    "place": "Salt Lake City",
