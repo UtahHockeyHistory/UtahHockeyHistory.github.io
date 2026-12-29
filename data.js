@@ -109,6 +109,15 @@ window.UHH_DATA = {
    "source": "https://www.achahockey.org/frozen-cougars-byu-club-hockey-team-may-be-forced-to-change-name-after-losing-university-affiliation"
   },
   {
+   "date": "Jan 23, 1916",
+   "title": "Salt Lake Tribune hockey coverage",
+   "place": "Salt Lake City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "The Salt Lake Tribune covers Utah hockey in January 1916, part of the game's early Salt Lake scene between the 1906 and 1922 college eras.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6514rj6/14788234"
+  },
+  {
    "date": "Dec 16, 1919",
    "title": "High schools take up hockey",
    "place": "Salt Lake City",
@@ -1378,6 +1387,15 @@ window.UHH_DATA = {
    "source_url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
    "credit": "Brigham Young University, Harold B. Lee Library, L. Tom Perry Special Collections; UA 1029",
    "rights": "Public domain",
+   "publishable": true
+  },
+  {
+   "title": "Scenes at local rink during game of ice hockey, 1906",
+   "description": "Salt Lake Herald photo page, January 7, 1906: scenes at the local rink during the University Club–Salt Lake High School hockey game.",
+   "image_url": "assets/1906-herald-scenes-1.jpg",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6349qs7/11745571",
+   "credit": "Salt Lake Herald, via Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
    "publishable": true
   },
   {
@@ -2922,6 +2940,30 @@ window.UHH_DATA = {
    "holder": "International Hockey Wiki",
    "url": "https://internationalhockey.fandom.com/wiki/Provo_Pioneers",
    "notes": "Utah Valley Pioneers team history, Winter Garden era."
+  },
+  {
+   "title": "Utah hockey game report",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6k94ggg/15828910",
+   "notes": "Period game/news reference."
+  },
+  {
+   "title": "Utah hockey game report",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6gm9kz2/474935",
+   "notes": "Period game/news reference."
+  },
+  {
+   "title": "Utah hockey game report",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6tx4ntd/19365156",
+   "notes": "Period game/news reference."
+  },
+  {
+   "title": "Utah hockey game report",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s68957wj/18628180",
+   "notes": "Period game/news reference."
   }
  ],
  "team_histories": [
