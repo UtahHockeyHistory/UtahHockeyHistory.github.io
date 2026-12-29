@@ -1372,6 +1372,15 @@ window.UHH_DATA = {
    "publishable": true
   },
   {
+   "title": "Skaters at Mellon's, 1905",
+   "description": "Skaters, including children with hockey sticks, on Mellen's Pond in Salt Lake City, 1905, train and Wasatch behind.",
+   "image_url": "assets/skaters-mellons-1905.jpg",
+   "source_url": "",
+   "credit": "Historical photograph",
+   "rights": "Public domain era",
+   "publishable": true
+  },
+  {
    "title": "Joe Rogers and Wilf Niederhauser at Hygeia, 1957",
    "description": "Seagulls founders Joe Rogers (left) and Wilf Niederhauser (right) examine a stick at the Hygeia Iceland rink, 1957.",
    "image_url": "assets/niederhauser-rogers-hygeia-1957.png",
