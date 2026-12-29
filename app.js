@@ -32,7 +32,7 @@ const EVENT_IMAGES = [
   [/mammoth|nhl|winter classic/i,'assets/delta-center-2023.jpg'],
   [/zamboni/i,'assets/zamboni-patent-1953.jpg'],
   [/oval|speed skating/i,'assets/olympic-oval-2012.jpg'],
-  [/peaks|provo/i,'assets/peaks-arena-2017.jpg'],
+  [/peaks ice arena/i,'assets/peaks-arena-2017.jpg'],
   [/maverik|e center|west valley/i,'assets/maverik-center-2017.jpg'],
 ];
 const eventImage = e => (EVENT_IMAGES.find(([re])=>re.test(e.title+' '+e.summary+' '+e.place))||[])[1];
