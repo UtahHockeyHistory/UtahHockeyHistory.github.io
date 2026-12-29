@@ -243,15 +243,6 @@
     "source": "https://newspapers.lib.utah.edu/ark:/87278/s63c14jf/26712280"
   },
   {
-    "date": "c. 1950",
-    "title": "Hockey stars play in S.L.: UBC meets unbeaten Salt Lake",
-    "place": "Salt Lake City",
-    "category": "Teams",
-    "confidence": "Verified",
-    "summary": "The University of British Columbia comes to play the Salt Lake Hockey Club in an exhibition, featuring Utah player Dan Crowley, formerly of the University of Wyoming, who played in the 1948 Olympics. Salt Lake enters unbeaten on the season.",
-    "source": "https://newspapers.lib.utah.edu/ark:/87278/s6xq23x7/25640873"
-  },
-  {
     "date": "Oct 26, 1950",
     "title": "Youth hockey instruction begins at Hygeia",
     "place": "Hygeia Iceland, Sugar House",
@@ -268,6 +259,15 @@
     "confidence": "Verified",
     "summary": "Wilf Niederhauser's Salt Lake team prepares for a Friday game, in the Icelanders' early Hygeia seasons.",
     "source": "https://newspapers.lib.utah.edu/ark:/87278/s6tr10hn/25626242"
+  },
+  {
+    "date": "Mar 4, 1952",
+    "title": "Hockey stars play in S.L.: UBC meets unbeaten Salt Lake",
+    "place": "Salt Lake City",
+    "category": "Teams",
+    "confidence": "Verified",
+    "summary": "The University of British Columbia Thunderbirds play the Salt Lake Hockey Club at Hygeia Iceland. Salt Lake, six straight wins (14–1 last year), features Dan Crowley, 1948 Olympian, Karl Robinson, Wilf Niederhauser and Wilf Lieber of Basel, Walt Wilde, and Dick Riley; coach Ray Herzog.",
+    "source": "https://newspapers.lib.utah.edu/ark:/87278/s6b043w1/25640734"
   },
   {
     "date": "1953",
