@@ -280,6 +280,24 @@ window.UHH_DATA = {
    "source": "https://newspapers.lib.utah.edu/"
   },
   {
+   "date": "1954",
+   "title": "Wyoming Club meets Salt Lake Icelanders",
+   "place": "Salt Lake City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "The Wyoming Club plays the Salt Lake Icelanders in 1954, part of the Intermountain loop with Montana Mines, Idaho Falls, Jackson Hole, and Logan.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6867f3f/25570168"
+  },
+  {
+   "date": "Feb 24, 1954",
+   "title": "S.L. Ice Crew maps battle with Montana School of Mines",
+   "place": "Salt Lake City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "The Salt Lake Iceland team maps its battle against the Montana School of Mines, previewed February 24, 1954, the day before the Hygeia ice duel.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s62p00x4/25569665"
+  },
+  {
    "date": "Feb 25, 1954",
    "title": "Miners meet S.L. team in ice duel at Hygeia",
    "place": "Hygeia Iceland, Salt Lake City",
