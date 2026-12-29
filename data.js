@@ -10,6 +10,15 @@ window.UHH_DATA = {
    "source": "https://www.espn.ph/espn/story/_/id/49107413/america-250-espn-road-trip-utah-crossroads-looking-connection-sports-aj-dybantsa-utah-mammoth"
   },
   {
+   "date": "Dec 28, 1895",
+   "title": "Park City hockey club forms for New Year's shinty game",
+   "place": "Park City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "A hockey club forms in Park City, with a game like shinty to be played on New Year's Day — the earliest Utah hockey club yet documented.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6669gfg/8320841"
+  },
+  {
    "date": "c. 1900",
    "title": "Settler skating on ponds and homemade rinks",
    "place": "Wasatch Front",
@@ -26,6 +35,15 @@ window.UHH_DATA = {
    "confidence": "Verified",
    "summary": "The Salt Lake Hockey Club organizes with Bill Crowton as captain, joined by Jones, Morgan, Dunlop, Papworth, and Lange, ready to match any team in the state at the ice game.",
    "source": "https://newspapers.lib.utah.edu/ark:/87278/s6bs0334/13599080"
+  },
+  {
+   "date": "1902",
+   "title": "Hockey games on Mellen's Pond",
+   "place": "Salt Lake City",
+   "category": "Rinks",
+   "confidence": "Verified",
+   "summary": "Newspaper references document hockey games on Mellen's Pond, home ice of the Mellen team in Salt Lake's early multi-team scene.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6960p7s/10381231"
   },
   {
    "date": "Jan 19, 1902",
@@ -2773,6 +2791,18 @@ window.UHH_DATA = {
    "holder": "Salt Lake Tribune",
    "url": "https://archive.sltrib.com/article.php?id=2678606&itype=CMSID",
    "notes": "Tribune archive article on the Salt Palace."
+  },
+  {
+   "title": "Mellen's Pond hockey reference",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6bz7gwc/13592480",
+   "notes": "Period reference to hockey games on Mellen's Pond."
+  },
+  {
+   "title": "Mellen's Pond hockey reference",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6v4250g/13454786",
+   "notes": "Period reference to hockey games on Mellen's Pond."
   }
  ],
  "team_histories": [
