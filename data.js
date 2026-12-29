@@ -244,15 +244,6 @@ window.UHH_DATA = {
    "source": "https://newspapers.lib.utah.edu/ark:/87278/s63c14jf/26712280"
   },
   {
-   "date": "c. 1950",
-   "title": "Hockey stars play in S.L.: UBC meets unbeaten Salt Lake",
-   "place": "Salt Lake City",
-   "category": "Teams",
-   "confidence": "Verified",
-   "summary": "The University of British Columbia comes to play the Salt Lake Hockey Club in an exhibition, featuring Utah player Dan Crowley, formerly of the University of Wyoming, who played in the 1948 Olympics. Salt Lake enters unbeaten on the season.",
-   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6xq23x7/25640873"
-  },
-  {
    "date": "Oct 26, 1950",
    "title": "Youth hockey instruction begins at Hygeia",
    "place": "Hygeia Iceland, Sugar House",
@@ -269,6 +260,15 @@ window.UHH_DATA = {
    "confidence": "Verified",
    "summary": "Wilf Niederhauser's Salt Lake team prepares for a Friday game, in the Icelanders' early Hygeia seasons.",
    "source": "https://newspapers.lib.utah.edu/ark:/87278/s6tr10hn/25626242"
+  },
+  {
+   "date": "Mar 4, 1952",
+   "title": "Hockey stars play in S.L.: UBC meets unbeaten Salt Lake",
+   "place": "Salt Lake City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "The University of British Columbia Thunderbirds play the Salt Lake Hockey Club at Hygeia Iceland. Salt Lake, six straight wins (14–1 last year), features Dan Crowley, 1948 Olympian, Karl Robinson, Wilf Niederhauser and Wilf Lieber of Basel, Walt Wilde, and Dick Riley; coach Ray Herzog.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6b043w1/25640734"
   },
   {
    "date": "1953",
@@ -1423,6 +1423,24 @@ window.UHH_DATA = {
    "source_url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
    "credit": "Brigham Young University, Harold B. Lee Library, L. Tom Perry Special Collections; UA 1029",
    "rights": "Public domain",
+   "publishable": true
+  },
+  {
+   "title": "S.L. Hockey Club faces rugged Canadian stars, 1952",
+   "description": "Dale Bain preview: Salt Lake, six straight wins, hosts UBC Thunderbirds at Hygeia. Roster includes Wilf Niederhauser and Wilf Lieber of Basel, Dan Crowley, Karl Robinson, Walt Wilde, Dick Riley, Dave Morrow; coach Ray Herzog, manager Nephi Evenson.",
+   "image_url": "assets/sl-hockey-club-canadian-stars-1952.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6b043w1/25640734",
+   "credit": "Deseret News, via Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true
+  },
+  {
+   "title": "Karl Robinson, Salt Lake's top scoring ace, 1952",
+   "description": "Karl Robinson, University of Utah football player in fall and Salt Lake hockey ace, facing University of British Columbia at Hygeia, March 1952.",
+   "image_url": "assets/karl-robinson-1952.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6b043w1/25640734",
+   "credit": "Deseret News, via Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
    "publishable": true
   },
   {
