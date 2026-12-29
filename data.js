@@ -557,6 +557,24 @@ window.UHH_DATA = {
    "confidence": "Verified",
    "summary": "Tom Durkin's Salt Lake Tribune feature 'These Seagulls Fly On The Ice' reports the newly formed Utah Amateur Hockey League — three teams signed, a fourth forming, Joe Rogers chairman — playing all games at the Winter Garden Ice Rink in Provo. The Seagulls travel 8,000 miles a year because no Salt Lake rink approaches regulation 85 by 200 feet.",
    "source": "https://newspapers.lib.utah.edu/ark:/87278/s6q86hwx/28708220"
+  },
+  {
+   "date": "Mar 24, 1949",
+   "title": "Hygeia Iceland opens — artificial open-air rink",
+   "place": "Sugar House, Salt Lake City",
+   "category": "Rinks",
+   "confidence": "Reported",
+   "summary": "Hygeia Iceland opens March 24, 1949 with skating and a hockey game. It is an artificial open-air rink; the Golden Eagles later practice there before its 1985 ice-plant fire closure.",
+   "source": "https://icehockey.fandom.com/wiki/Hygeia_Iceland"
+  },
+  {
+   "date": "Nov 11, 1964",
+   "title": "BYU Cougars rout Seagulls 28–1",
+   "place": "Provo",
+   "category": "College",
+   "confidence": "Reported",
+   "summary": "The BYU Cougars beat the Salt Lake Seagulls 28–1, a measure of the college club's strength in the Winter Garden era.",
+   "source": "https://icehockey.fandom.com/wiki/Salt_Lake_City_Seagulls"
   }
  ],
  "facilities": [
@@ -2704,6 +2722,30 @@ window.UHH_DATA = {
    "holder": "Ice Hockey Wiki",
    "url": "https://icehockey.fandom.com/wiki/Salt_Lake_City_Seagulls",
    "notes": "Team history of Niederhauser and Rogers' Seagulls; verify against newspaper sources."
+  },
+  {
+   "title": "Hygeia Iceland",
+   "holder": "Ice Hockey Wiki",
+   "url": "https://icehockey.fandom.com/wiki/Hygeia_Iceland",
+   "notes": "Rink history; verify against newspaper sources."
+  },
+  {
+   "title": "Salt Lake Golden Eagles",
+   "holder": "Ice Hockey Wiki",
+   "url": "https://icehockey.fandom.com/wiki/Salt_Lake_Golden_Eagles",
+   "notes": "Team history; verify against newspaper sources."
+  },
+  {
+   "title": "Salt Lake Tribune archive article",
+   "holder": "Salt Lake Tribune",
+   "url": "https://archive.sltrib.com/article.php?id=3234450&itype=CMSID",
+   "notes": "Tribune archive piece on Utah hockey history."
+  },
+  {
+   "title": "Salt Palace history (Tribune archive)",
+   "holder": "Salt Lake Tribune",
+   "url": "https://archive.sltrib.com/article.php?id=2678606&itype=CMSID",
+   "notes": "Tribune archive article on the Salt Palace."
   }
  ],
  "team_histories": [
