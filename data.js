@@ -754,7 +754,7 @@ window.UHH_DATA = {
    "closed": "1986",
    "sheets": 1,
    "status": "Lost",
-   "notes": "Icelanders, Seagulls, youth/HS, Golden Eagles practices. The Iceland Hockey Club beat Logan 3–2 here on May 15, 1949, went 12–0 in 1950, and played for the 1957–58 Western US Intermediate Championship, twice facing Evel Knievel's Butte team. Tribune (2015): opened at 1208 E. 2100 South in the record-cold winter of 1948; Free family ice plant (incorporated 1912) compressors idle in winter made the ice; Louise Hoggan managed rink and Swimland pool 35+ years and organized junior hockey; pre-Zamboni resurfacing by WWII Jeep with blade, snow box, and hot-water tank; Golden Eagles practiced here, false-teeth glasses lined up by the dressing room; sold to Clark Financial November 1983; fire Dec. 11, 1985 destroyed the ice plant."
+   "notes": "Icelanders, Seagulls, youth/HS, Golden Eagles practices. The Iceland Hockey Club beat Logan 3–2 here on May 15, 1949, went 12–0 in 1950, and played for the 1957–58 Western US Intermediate Championship, twice facing Evel Knievel's Butte team. Tribune (2015): opened at 1208 E. 2100 South in the record-cold winter of 1948; Free family ice plant (incorporated 1912) compressors idle in winter made the ice; Louise Hoggan managed rink and Swimland pool 35+ years and organized junior hockey; pre-Zamboni resurfacing by WWII Jeep with blade, snow box, and hot-water tank; Golden Eagles practiced here, false-teeth glasses lined up by the dressing room; sold to Clark Financial November 1983; fire Dec. 11, 1985 destroyed the ice plant. Announced October 8, 1948: $50,000 open-air rink named 'Iceland' immediately east of the Hygeia Ice Company plant at 1208 East Twenty-first South, 85 by 300 feet, large enough for regulation hockey, fronted by a cement-block entrance building with lounge, sport shop, snack bar, rest rooms, skate room, and offices. Ray D. Free managed the firm; opening slated by January, operating about eight months a year; an enclosed 5,000-seat auditorium was contemplated if skating proved popular."
   },
   {
    "name": "Weber County Ice Skating Rink (Golden Spike Coliseum)",
@@ -1423,6 +1423,24 @@ window.UHH_DATA = {
    "source_url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
    "credit": "Brigham Young University, Harold B. Lee Library, L. Tom Perry Special Collections; UA 1029",
    "rights": "Public domain",
+   "publishable": true
+  },
+  {
+   "title": "Irving students visit Hygeia Ice Company",
+   "description": "Ninth graders from Irving Junior High tour the Hygeia Ice Company plant and the famous Hygeia Iceland skating rink, reported by student Patsy Hale.",
+   "image_url": "assets/irving-students-hygeia.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s65t8jhq/25651792",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true
+  },
+  {
+   "title": "Artificial ice skating rink to be rushed, 1948",
+   "description": "October 8, 1948 announcement: $50,000 open-air 'Iceland' rink east of Hygeia Ice Company plant, 1208 East Twenty-first South, 85 by 300 feet, regulation hockey, cement-block entrance with lounge, sport shop, snack bar. Ray D. Free, manager; slated to open by January, operating eight months a year.",
+   "image_url": "assets/hygeia-artificial-ice-1948.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6nk8d5h/25713258",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
    "publishable": true
   },
   {
