@@ -262,6 +262,15 @@ window.UHH_DATA = {
    "source": "https://newspapers.lib.utah.edu/"
   },
   {
+   "date": "Feb 25, 1954",
+   "title": "Miners meet S.L. team in ice duel at Hygeia",
+   "place": "Hygeia Iceland, Salt Lake City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "Salt Lake, 5–2 on the season, meets the Montana School of Mines at Hygeia Iceland.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s641fn57/30636850"
+  },
+  {
    "date": "March 1957",
    "title": "Ogden gets its county rink",
    "place": "Ogden",
