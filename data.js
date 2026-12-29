@@ -415,6 +415,15 @@ window.UHH_DATA = {
    "source": "http://www.hockeydb.com/stte/salt-lake-golden-eagles-7839.html"
   },
   {
+   "date": "1992–1993",
+   "title": "Save the Ice Rink campaign for Cyprus",
+   "place": "Magna",
+   "category": "Rinks",
+   "confidence": "Reported",
+   "summary": "A 'Save the Ice Rink' campaign runs in 1992–93 as the Cyprus rink fails; the Magna Ice Rink Foundation later gains tax-exempt status in September 1996 in a revival attempt, revoked in 2010 with no evidence skating resumed. The rink is inoperable by November 18, 1993.",
+   "source": "https://archiveswest.orbiscascade.org/ark:80444/xv97955"
+  },
+  {
    "date": "Jan 30, 1992",
    "title": "Utah Winter Games senior hockey all-stars",
    "place": "Park City / Provo",
@@ -725,7 +734,7 @@ window.UHH_DATA = {
    "closed": "2006",
    "sheets": 1,
    "status": "Lost",
-   "notes": "Replaced by South Davis. Thirty-two years of hockey; torn down August 2006, its dasher boards reused at South Davis."
+   "notes": "Replaced by South Davis. Thirty-two years of hockey; torn down August 2006, its dasher boards reused at South Davis. Opened February 7, 1975."
   },
   {
    "name": "Cottonwood Heights Ice Arena",
@@ -805,7 +814,7 @@ window.UHH_DATA = {
    "closed": "present",
    "sheets": 1,
    "status": "Operating",
-   "notes": "Exact indoor year uncertain."
+   "notes": "Exact indoor year uncertain. Indoor sheet built 2004."
   },
   {
    "name": "SLC Sports Complex",
