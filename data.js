@@ -1614,6 +1614,26 @@ window.UHH_DATA = {
    "year": 1978
   },
   {
+   "title": "Hygeia Iceland interior",
+   "year": 1980,
+   "description": "Inside Hygeia Iceland, Sugar House.",
+   "image_url": "assets/hygeia-interior.png",
+   "source_url": "https://www.abc4.com/news/wirth/do-you-remember-hygeia-iceland",
+   "credit": "ABC4 Utah",
+   "rights": "See source",
+   "publishable": true
+  },
+  {
+   "title": "Hygeia Iceland exterior",
+   "year": 1980,
+   "description": "Hygeia Iceland entrance in winter, Sugar House.",
+   "image_url": "assets/hygeia-exterior.png",
+   "source_url": "https://www.abc4.com/news/wirth/do-you-remember-hygeia-iceland",
+   "credit": "ABC4 Utah",
+   "rights": "See source",
+   "publishable": true
+  },
+  {
    "category": "Facilities",
    "query": "The Salt Palace, 1990",
    "title": "The Salt Palace, 1990",
@@ -3159,6 +3179,30 @@ window.UHH_DATA = {
    "holder": "Utah Digital Newspapers",
    "url": "https://newspapers.lib.utah.edu/ark:/87278/s68957wj/18628180",
    "notes": "Period game/news reference."
+  },
+  {
+   "title": "Do you remember Hygeia Iceland? (ABC4)",
+   "holder": "Web",
+   "url": "https://www.abc4.com/news/wirth/do-you-remember-hygeia-iceland",
+   "notes": "Hygeia Iceland history."
+  },
+  {
+   "title": "Hygeia Iceland video",
+   "holder": "Web",
+   "url": "https://youtu.be/u_-BrH1G7Ak",
+   "notes": "Hygeia Iceland history."
+  },
+  {
+   "title": "Hygeia Ice Building (Jacob Barlow)",
+   "holder": "Web",
+   "url": "https://jacobbarlow.com/2020/10/03/hygeia-ice-building",
+   "notes": "Hygeia Iceland history."
+  },
+  {
+   "title": "Youth Squirts at Hygeia, c.1975 (video)",
+   "holder": "Web",
+   "url": "https://youtu.be/SPky5Ckogz8",
+   "notes": "Hygeia Iceland history."
   }
  ],
  "team_histories": [
