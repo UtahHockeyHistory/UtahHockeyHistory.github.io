@@ -1417,30 +1417,41 @@ window.UHH_DATA = {
  ],
  "photos": [
   {
-   "title": "Hockey at the Winter Garden, Provo, 1960s",
-   "description": "A game inside Provo's Winter Garden Ice Rink — the thin-shell concrete dome that later became Ream's Turtle grocery store. The Winter Garden rules sign hangs behind the goal.",
-   "image_url": "assets/winter-garden-provo-1960s.jpg",
-   "source_url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
-   "credit": "Brigham Young University, Harold B. Lee Library, L. Tom Perry Special Collections; UA 1029",
-   "rights": "Public domain",
+   "title": "Skaters at Mellon's, 1905",
+   "description": "Skaters, including children with hockey sticks, on Mellen's Pond in Salt Lake City, 1905, train and Wasatch behind.",
+   "image_url": "assets/skaters-mellons-1905.jpg",
+   "source_url": "",
+   "credit": "Historical photograph",
+   "rights": "Public domain era",
    "publishable": true
   },
   {
-   "title": "Hockey looms on Intermountain scene",
-   "description": "Efforts to revive hockey in Salt Lake and the Intermountain area: Joe Rogers, Iceland Hockey Club manager-coach, discusses junior and senior amateur loop plans. Iceland team headquartered at Hygeia Iceland, string of victories over Provo Canadians, Logan, and Idaho Falls. Roster: Russ Shields, Bob Wilson, Dave and Melvin Morrow, Wilf Niederhauser, Melvin Bauman, Wilf Lieber, Rune Wallen, Jim Bosson, Ken Roberts, Ray Herzog, Clyde Jensen, Nephi Evenson, Cliff Jolley, Norm Erickson. Foreign-exchange students at Utah State and Provo a talent source; Hygeia Ice Co. backs development.",
-   "image_url": "assets/hockey-looms-intermountain.png",
-   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6sz1c8t/25665963",
-   "credit": "Utah Digital Newspapers",
+   "title": "Scenes at local rink during game of ice hockey, 1906",
+   "description": "Salt Lake Herald photo page, January 7, 1906: scenes at the local rink during the University Club–Salt Lake High School hockey game.",
+   "image_url": "assets/1906-herald-scenes-1.jpg",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6349qs7/11745571",
+   "credit": "Salt Lake Herald, via Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
    "publishable": true
   },
   {
-   "title": "Irving students visit Hygeia Ice Company",
-   "description": "Ninth graders from Irving Junior High tour the Hygeia Ice Company plant and the famous Hygeia Iceland skating rink, reported by student Patsy Hale.",
-   "image_url": "assets/irving-students-hygeia.png",
-   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s65t8jhq/25651792",
-   "credit": "Utah Digital Newspapers",
-   "rights": "No Copyright - United States (NoC-US)",
+   "category": "Documents",
+   "query": "1906 Herald",
+   "title": "Ice Sports Have Captured Zion — Facebook layout",
+   "description": "Salt Lake Herald, Jan. 7, 1906, rearranged for readability.",
+   "image_url": "assets/1906-herald-facebook.jpg",
+   "source_url": "https://newspapers.lib.utah.edu/details?id=11745572",
+   "rights": "Public domain / NoC-US",
+   "publishable": true
+  },
+  {
+   "category": "Documents",
+   "query": "1906 Herald",
+   "title": "Ice Sports Have Captured Zion — full column",
+   "description": "Faithful tall-column version of the 1906 article.",
+   "image_url": "assets/1906-herald-full-column.jpg",
+   "source_url": "https://newspapers.lib.utah.edu/details?id=11745572",
+   "rights": "Public domain / NoC-US",
    "publishable": true
   },
   {
@@ -1453,19 +1464,19 @@ window.UHH_DATA = {
    "publishable": true
   },
   {
-   "title": "Salt Lake Hockey Club feature, page 89",
-   "description": "Newspaper feature pages on the Salt Lake Hockey Club (Icelanders).",
-   "image_url": "assets/sl-hockey-club-p89-1.jpg",
-   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6vm9b92/25642783",
+   "title": "The kids have their fling at Hygeia, 1950",
+   "description": "Young hockey enthusiasts at the second instruction session of the Salt Lake Hockey Club at Hygeia Iceland, October 1950. Front: David Free, Timothy Beuhner, Boyd Larsen, Jarold Free, James Nation, Allan Giacoma, David Richards. Teaching: Ray Herzog, Cliff Jolley, Wilf Niederhauser, Mel Morrolo, Clyde Jensen; Joe Rogers team manager. Novice sessions every Wednesday at the Sugar House rink.",
+   "image_url": "assets/kids-hygeia-1950.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6159g50/25676792",
    "credit": "Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
    "publishable": true
   },
   {
-   "title": "Salt Lake Hockey Club feature, page 88",
-   "description": "Newspaper feature pages on the Salt Lake Hockey Club (Icelanders).",
-   "image_url": "assets/sl-hockey-club-p88-1.jpg",
-   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6vm9b92/25642782",
+   "title": "Salt Lake Iceland Hockey Club, victorious in 12 starts, 1950",
+   "description": "Undefeated season completed by downing Logan 9–7, 12 straight victories over Provo, Idaho Falls, and Logan. Back row: Rune Wallen, Wilf Niederhauser, Mel Morrow, Norm Erickson, Joe Rogers (coach), Bob Wilson, Wilf Lieber, Russ Shields, Al Larsen (rink manager), Alfred Lieber (referee). Front: Ray Herzog, Ken Roberts, Melvin Baumann, Dave Morrow, Jim Bosson, Neph Evenson, Clyde Jensen. Cliff Jolley absent.",
+   "image_url": "assets/iceland-hockey-club-1950.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6bp51tk/25666772",
    "credit": "Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
    "publishable": true
@@ -1485,24 +1496,6 @@ window.UHH_DATA = {
    "image_url": "assets/karl-robinson-1952.png",
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6b043w1/25640734",
    "credit": "Deseret News, via Utah Digital Newspapers",
-   "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
-  },
-  {
-   "title": "The kids have their fling at Hygeia, 1950",
-   "description": "Young hockey enthusiasts at the second instruction session of the Salt Lake Hockey Club at Hygeia Iceland, October 1950. Front: David Free, Timothy Beuhner, Boyd Larsen, Jarold Free, James Nation, Allan Giacoma, David Richards. Teaching: Ray Herzog, Cliff Jolley, Wilf Niederhauser, Mel Morrolo, Clyde Jensen; Joe Rogers team manager. Novice sessions every Wednesday at the Sugar House rink.",
-   "image_url": "assets/kids-hygeia-1950.png",
-   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6159g50/25676792",
-   "credit": "Utah Digital Newspapers",
-   "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
-  },
-  {
-   "title": "Salt Lake Iceland Hockey Club, victorious in 12 starts, 1950",
-   "description": "Undefeated season completed by downing Logan 9–7, 12 straight victories over Provo, Idaho Falls, and Logan. Back row: Rune Wallen, Wilf Niederhauser, Mel Morrow, Norm Erickson, Joe Rogers (coach), Bob Wilson, Wilf Lieber, Russ Shields, Al Larsen (rink manager), Alfred Lieber (referee). Front: Ray Herzog, Ken Roberts, Melvin Baumann, Dave Morrow, Jim Bosson, Neph Evenson, Clyde Jensen. Cliff Jolley absent.",
-   "image_url": "assets/iceland-hockey-club-1950.png",
-   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6bp51tk/25666772",
-   "credit": "Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
    "publishable": true
   },
@@ -1534,24 +1527,6 @@ window.UHH_DATA = {
    "publishable": true
   },
   {
-   "title": "Scenes at local rink during game of ice hockey, 1906",
-   "description": "Salt Lake Herald photo page, January 7, 1906: scenes at the local rink during the University Club–Salt Lake High School hockey game.",
-   "image_url": "assets/1906-herald-scenes-1.jpg",
-   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6349qs7/11745571",
-   "credit": "Salt Lake Herald, via Utah Digital Newspapers",
-   "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
-  },
-  {
-   "title": "Skaters at Mellon's, 1905",
-   "description": "Skaters, including children with hockey sticks, on Mellen's Pond in Salt Lake City, 1905, train and Wasatch behind.",
-   "image_url": "assets/skaters-mellons-1905.jpg",
-   "source_url": "",
-   "credit": "Historical photograph",
-   "rights": "Public domain era",
-   "publishable": true
-  },
-  {
    "title": "Joe Rogers and Wilf Niederhauser at Hygeia, 1957",
    "description": "Seagulls founders Joe Rogers (left) and Wilf Niederhauser (right) examine a stick at the Hygeia Iceland rink, 1957.",
    "image_url": "assets/niederhauser-rogers-hygeia-1957.png",
@@ -1561,54 +1536,56 @@ window.UHH_DATA = {
    "publishable": true
   },
   {
-   "title": "Spike Conley, Salt Lake hockey club",
-   "description": "Newspaper photograph of Spike Conley, University of Utah student and Salt Lake ice club star, ahead of the club's clash with the Utah Aggies at the Sugar House Iceland rink.",
-   "image_url": "assets/spike-conley-aggies-clash.png",
-   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s63c14jf/26712280",
-   "credit": "Utah Digital Newspapers, J. Willard Marriott Library",
-   "rights": "See source record",
+   "title": "Hockey at the Winter Garden, Provo, 1960s",
+   "description": "A game inside Provo's Winter Garden Ice Rink — the thin-shell concrete dome that later became Ream's Turtle grocery store. The Winter Garden rules sign hangs behind the goal.",
+   "image_url": "assets/winter-garden-provo-1960s.jpg",
+   "source_url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
+   "credit": "Brigham Young University, Harold B. Lee Library, L. Tom Perry Special Collections; UA 1029",
+   "rights": "Public domain",
    "publishable": true
   },
   {
-   "category": "Documents",
-   "query": "1906 Herald",
-   "title": "Ice Sports Have Captured Zion — Facebook layout",
-   "description": "Salt Lake Herald, Jan. 7, 1906, rearranged for readability.",
-   "image_url": "assets/1906-herald-facebook.jpg",
-   "source_url": "https://newspapers.lib.utah.edu/details?id=11745572",
-   "rights": "Public domain / NoC-US",
+   "category": "Facilities",
+   "query": "Salt Palace from the air, 1978",
+   "title": "Salt Palace from the air, 1978",
+   "description": "Downtown Salt Lake City and the Salt Palace during the Golden Eagles' championship era.",
+   "image_url": "assets/salt-palace-aerial-1978.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Salt_Palace,_aerial_view_-_Salt_Lake_City,_Utah_-_Summer_1978.jpg",
+   "rights": "Public domain",
+   "credit": "U.S. Forest Service aerial photograph, 1978",
    "publishable": true
   },
   {
-   "category": "Documents",
-   "query": "1906 Herald",
-   "title": "Ice Sports Have Captured Zion — full column",
-   "description": "Faithful tall-column version of the 1906 article.",
-   "image_url": "assets/1906-herald-full-column.jpg",
-   "source_url": "https://newspapers.lib.utah.edu/details?id=11745572",
-   "rights": "Public domain / NoC-US",
+   "category": "Facilities",
+   "query": "The Salt Palace, 1990",
+   "title": "The Salt Palace, 1990",
+   "description": "Golden Eagles home until 1991, seen a year before the move to the Delta Center.",
+   "image_url": "assets/salt-palace-1990.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Salt_Palace,_Salt_Lake_City_UT,_July_1990.jpg",
+   "rights": "CC BY-SA 4.0",
+   "credit": "Photo: Svanbaaren, CC BY-SA 4.0, via Wikimedia Commons",
    "publishable": true
   },
   {
-   "category": "Documents",
-   "query": "Frank Zamboni's patent drawing",
-   "title": "Frank Zamboni's patent drawing",
-   "description": "From the patent case file for the ice rink resurfacing machine, invented by Eureka-born Frank Zamboni.",
-   "image_url": "assets/zamboni-patent-1953.jpg",
-   "source_url": "https://dp.la/item/2330ce9f09afd5c7ee0404fae8021fb2",
-   "rights": "No Copyright – United States",
-   "credit": "National Archives and Records Administration",
+   "category": "Facilities",
+   "query": "Maverik Center, West Valley City",
+   "title": "Maverik Center, West Valley City",
+   "description": "Opened as the E Center in 1997; Olympic hockey venue and longtime Grizzlies home.",
+   "image_url": "assets/maverik-center-2017.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:North-northwest_at_Maverik_Center,_Aug_17.jpg",
+   "rights": "CC BY-SA 4.0",
+   "credit": "Photo: An Errant Knight, CC BY-SA 4.0, via Wikimedia Commons",
    "publishable": true
   },
   {
-   "category": "Teams",
-   "query": "Doug Doull in a Grizzlies uniform, 2004",
-   "title": "Doug Doull in a Grizzlies uniform, 2004",
-   "description": "AHL-era Utah Grizzlies action.",
-   "image_url": "assets/doug-doull-grizzlies-2004.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Doull1_(50471748321).jpg",
-   "rights": "CC BY 2.0",
-   "credit": "Photo: TheAHL, CC BY 2.0, via Wikimedia Commons",
+   "category": "Facilities",
+   "query": "Peaks Ice Arena, Provo",
+   "title": "Peaks Ice Arena, Provo",
+   "description": "Opened 1998 beneath Y Mountain; hosted 2002 Olympic hockey.",
+   "image_url": "assets/peaks-arena-2017.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Peaks_Ice_Arena,_Feb_17.jpg",
+   "rights": "CC BY-SA 4.0",
+   "credit": "Photo: An Errant Knight, CC BY-SA 4.0, via Wikimedia Commons",
    "publishable": true
   },
   {
@@ -1646,17 +1623,6 @@ window.UHH_DATA = {
   },
   {
    "category": "Facilities",
-   "query": "Peaks Ice Arena, Provo",
-   "title": "Peaks Ice Arena, Provo",
-   "description": "Opened 1998 beneath Y Mountain; hosted 2002 Olympic hockey.",
-   "image_url": "assets/peaks-arena-2017.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Peaks_Ice_Arena,_Feb_17.jpg",
-   "rights": "CC BY-SA 4.0",
-   "credit": "Photo: An Errant Knight, CC BY-SA 4.0, via Wikimedia Commons",
-   "publishable": true
-  },
-  {
-   "category": "Facilities",
    "query": "Utah Olympic Oval, Kearns",
    "title": "Utah Olympic Oval, Kearns",
    "description": "The 2002 speed-skating oval, with two hockey sheets inside the 400-meter track.",
@@ -1664,6 +1630,28 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:Utah_Olympic_Oval_(USA).jpg",
    "rights": "CC BY-SA 2.0",
    "credit": "Photo: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons",
+   "publishable": true
+  },
+  {
+   "category": "Events",
+   "query": "Lighting the 2002 cauldron",
+   "title": "Lighting the 2002 cauldron",
+   "description": "The 1980 U.S. Olympic hockey team beneath the cauldron at Rice-Eccles Stadium, February 8, 2002.",
+   "image_url": "assets/olympic-cauldron-2002.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2002_Winter_Olympics_flame.jpg",
+   "rights": "Public domain",
+   "credit": "U.S. Navy photo by Preston Keres",
+   "publishable": true
+  },
+  {
+   "category": "Teams",
+   "query": "Doug Doull in a Grizzlies uniform, 2004",
+   "title": "Doug Doull in a Grizzlies uniform, 2004",
+   "description": "AHL-era Utah Grizzlies action.",
+   "image_url": "assets/doug-doull-grizzlies-2004.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Doull1_(50471748321).jpg",
+   "rights": "CC BY 2.0",
+   "credit": "Photo: TheAHL, CC BY 2.0, via Wikimedia Commons",
    "publishable": true
   },
   {
@@ -1679,13 +1667,69 @@ window.UHH_DATA = {
   },
   {
    "category": "Facilities",
-   "query": "Maverik Center, West Valley City",
-   "title": "Maverik Center, West Valley City",
-   "description": "Opened as the E Center in 1997; Olympic hockey venue and longtime Grizzlies home.",
-   "image_url": "assets/maverik-center-2017.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:North-northwest_at_Maverik_Center,_Aug_17.jpg",
+   "query": "The Delta Center, 2023",
+   "title": "The Delta Center, 2023",
+   "description": "Home of the Golden Eagles (1991–94), the first Grizzlies, and now the Utah Mammoth.",
+   "image_url": "assets/delta-center-2023.jpg",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Delta_Center_2023.jpg",
    "rights": "CC BY-SA 4.0",
-   "credit": "Photo: An Errant Knight, CC BY-SA 4.0, via Wikimedia Commons",
+   "credit": "Photo: Lomrjyo, CC BY-SA 4.0, via Wikimedia Commons",
+   "publishable": true
+  },
+  {
+   "title": "Hockey looms on Intermountain scene",
+   "description": "Efforts to revive hockey in Salt Lake and the Intermountain area: Joe Rogers, Iceland Hockey Club manager-coach, discusses junior and senior amateur loop plans. Iceland team headquartered at Hygeia Iceland, string of victories over Provo Canadians, Logan, and Idaho Falls. Roster: Russ Shields, Bob Wilson, Dave and Melvin Morrow, Wilf Niederhauser, Melvin Bauman, Wilf Lieber, Rune Wallen, Jim Bosson, Ken Roberts, Ray Herzog, Clyde Jensen, Nephi Evenson, Cliff Jolley, Norm Erickson. Foreign-exchange students at Utah State and Provo a talent source; Hygeia Ice Co. backs development.",
+   "image_url": "assets/hockey-looms-intermountain.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6sz1c8t/25665963",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true
+  },
+  {
+   "title": "Irving students visit Hygeia Ice Company",
+   "description": "Ninth graders from Irving Junior High tour the Hygeia Ice Company plant and the famous Hygeia Iceland skating rink, reported by student Patsy Hale.",
+   "image_url": "assets/irving-students-hygeia.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s65t8jhq/25651792",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true
+  },
+  {
+   "title": "Salt Lake Hockey Club feature, page 89",
+   "description": "Newspaper feature pages on the Salt Lake Hockey Club (Icelanders).",
+   "image_url": "assets/sl-hockey-club-p89-1.jpg",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6vm9b92/25642783",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true
+  },
+  {
+   "title": "Salt Lake Hockey Club feature, page 88",
+   "description": "Newspaper feature pages on the Salt Lake Hockey Club (Icelanders).",
+   "image_url": "assets/sl-hockey-club-p88-1.jpg",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6vm9b92/25642782",
+   "credit": "Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true
+  },
+  {
+   "title": "Spike Conley, Salt Lake hockey club",
+   "description": "Newspaper photograph of Spike Conley, University of Utah student and Salt Lake ice club star, ahead of the club's clash with the Utah Aggies at the Sugar House Iceland rink.",
+   "image_url": "assets/spike-conley-aggies-clash.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s63c14jf/26712280",
+   "credit": "Utah Digital Newspapers, J. Willard Marriott Library",
+   "rights": "See source record",
+   "publishable": true
+  },
+  {
+   "category": "Documents",
+   "query": "Frank Zamboni's patent drawing",
+   "title": "Frank Zamboni's patent drawing",
+   "description": "From the patent case file for the ice rink resurfacing machine, invented by Eureka-born Frank Zamboni.",
+   "image_url": "assets/zamboni-patent-1953.jpg",
+   "source_url": "https://dp.la/item/2330ce9f09afd5c7ee0404fae8021fb2",
+   "rights": "No Copyright – United States",
+   "credit": "National Archives and Records Administration",
    "publishable": true
   },
   {
@@ -1697,50 +1741,6 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:Trevor_Lewis_LA_Kings_2025-01-18_(cropped).jpg",
    "rights": "CC BY-SA 2.0",
    "credit": "Photo: Jenn G, CC BY-SA 2.0, via Wikimedia Commons",
-   "publishable": true
-  },
-  {
-   "category": "Events",
-   "query": "Lighting the 2002 cauldron",
-   "title": "Lighting the 2002 cauldron",
-   "description": "The 1980 U.S. Olympic hockey team beneath the cauldron at Rice-Eccles Stadium, February 8, 2002.",
-   "image_url": "assets/olympic-cauldron-2002.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:2002_Winter_Olympics_flame.jpg",
-   "rights": "Public domain",
-   "credit": "U.S. Navy photo by Preston Keres",
-   "publishable": true
-  },
-  {
-   "category": "Facilities",
-   "query": "The Delta Center, 2023",
-   "title": "The Delta Center, 2023",
-   "description": "Home of the Golden Eagles (1991–94), the first Grizzlies, and now the Utah Mammoth.",
-   "image_url": "assets/delta-center-2023.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Delta_Center_2023.jpg",
-   "rights": "CC BY-SA 4.0",
-   "credit": "Photo: Lomrjyo, CC BY-SA 4.0, via Wikimedia Commons",
-   "publishable": true
-  },
-  {
-   "category": "Facilities",
-   "query": "Salt Palace from the air, 1978",
-   "title": "Salt Palace from the air, 1978",
-   "description": "Downtown Salt Lake City and the Salt Palace during the Golden Eagles' championship era.",
-   "image_url": "assets/salt-palace-aerial-1978.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Salt_Palace,_aerial_view_-_Salt_Lake_City,_Utah_-_Summer_1978.jpg",
-   "rights": "Public domain",
-   "credit": "U.S. Forest Service aerial photograph, 1978",
-   "publishable": true
-  },
-  {
-   "category": "Facilities",
-   "query": "The Salt Palace, 1990",
-   "title": "The Salt Palace, 1990",
-   "description": "Golden Eagles home until 1991, seen a year before the move to the Delta Center.",
-   "image_url": "assets/salt-palace-1990.jpg",
-   "source_url": "https://commons.wikimedia.org/wiki/File:Salt_Palace,_Salt_Lake_City_UT,_July_1990.jpg",
-   "rights": "CC BY-SA 4.0",
-   "credit": "Photo: Svanbaaren, CC BY-SA 4.0, via Wikimedia Commons",
    "publishable": true
   },
   {
