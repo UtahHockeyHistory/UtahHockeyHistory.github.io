@@ -575,6 +575,15 @@ window.UHH_DATA = {
    "confidence": "Reported",
    "summary": "The BYU Cougars beat the Salt Lake Seagulls 28–1, a measure of the college club's strength in the Winter Garden era.",
    "source": "https://icehockey.fandom.com/wiki/Salt_Lake_City_Seagulls"
+  },
+  {
+   "date": "Nov 22, 1933",
+   "title": "Salt Lake invites Provo to form hockey club and join league",
+   "place": "Provo",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "The Salt Lake Hockey Club, through officer Myron McLeese writing to Cal Bee, invites Provo to form a team and join a league with Salt Lake and Logan, offering to pay its own expenses for a first game in Provo and split gate receipts. Provo has no regular club yet but enough talented skaters; city sports director Lob Collins is preparing skating fields, and Mayor Jesse N. Ellertson backs improving the county fairgrounds skating field with civil works funds for ice carnivals and hockey. Columnist J.R. Paulson welcomes the prospect of a Provo hockey organization and a good rink at the fairgrounds.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6m658sp/22682746"
   }
  ],
  "facilities": [
