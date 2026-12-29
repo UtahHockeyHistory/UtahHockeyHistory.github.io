@@ -153,6 +153,36 @@
     "year": 1960
   },
   {
+    "title": "Winter Garden dome, Provo",
+    "year": 1963,
+    "description": "The Winter Garden ice rink dome in Provo, later Ream's Turtle.",
+    "image_url": "assets/winter-garden-exterior.png",
+    "source_url": "https://www.facebook.com/groups/311973368458907/",
+    "credit": "Shared by Mark Bales family",
+    "rights": "See source",
+    "publishable": true
+  },
+  {
+    "title": "Winter Garden Ice Skating patch",
+    "year": 1963,
+    "description": "Embroidered Winter Garden patch showing the dome.",
+    "image_url": "assets/winter-garden-patch.png",
+    "source_url": "https://www.facebook.com/groups/311973368458907/",
+    "credit": "Shared by Mark Bales family",
+    "rights": "See source",
+    "publishable": true
+  },
+  {
+    "title": "Pioneers Hockey patch",
+    "year": 1963,
+    "description": "Utah Valley Pioneers hockey patch, Winter Garden home team.",
+    "image_url": "assets/pioneers-hockey-patch.jpg",
+    "source_url": "https://www.facebook.com/groups/311973368458907/",
+    "credit": "Shared by Mark Bales family",
+    "rights": "See source",
+    "publishable": true
+  },
+  {
     "category": "Facilities",
     "query": "Salt Palace from the air, 1978",
     "title": "Salt Palace from the air, 1978",
