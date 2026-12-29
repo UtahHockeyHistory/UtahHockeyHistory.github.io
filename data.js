@@ -631,7 +631,7 @@ window.UHH_DATA = {
    "closed": "unknown",
    "sheets": 0,
    "status": "Lead",
-   "notes": "Named skating rink; whether hockey was played there is still being researched."
+   "notes": "Named skating rink; whether hockey was played there is still being researched. Named for Joseph William Mellen (1873–1947); hockey games documented there in 1902, including Mellens vs Salt Lake."
   },
   {
    "name": "Park City Parrish Rink",
@@ -2803,6 +2803,36 @@ window.UHH_DATA = {
    "holder": "Utah Digital Newspapers",
    "url": "https://newspapers.lib.utah.edu/ark:/87278/s6v4250g/13454786",
    "notes": "Period reference to hockey games on Mellen's Pond."
+  },
+  {
+   "title": "Mellen's Pond background / hockey game reference",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s66x0ggr/11745325",
+   "notes": "Period reference to Mellen's Pond (Joseph William Mellen, 1873–1947) and hockey there."
+  },
+  {
+   "title": "Mellen's Pond background / hockey game reference",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6863pmj/16704671",
+   "notes": "Period reference to Mellen's Pond (Joseph William Mellen, 1873–1947) and hockey there."
+  },
+  {
+   "title": "Mellen's Pond background / hockey game reference",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6cv5tnw/13634365",
+   "notes": "Period reference to Mellen's Pond (Joseph William Mellen, 1873–1947) and hockey there."
+  },
+  {
+   "title": "Mellen's Pond background / hockey game reference",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s64f31tj/13973475",
+   "notes": "Period reference to Mellen's Pond (Joseph William Mellen, 1873–1947) and hockey there."
+  },
+  {
+   "title": "Mellen's Pond background / hockey game reference",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6v4250g/13454942",
+   "notes": "Period reference to Mellen's Pond (Joseph William Mellen, 1873–1947) and hockey there."
   }
  ],
  "team_histories": [
