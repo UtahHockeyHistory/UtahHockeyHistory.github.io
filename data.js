@@ -2871,6 +2871,12 @@ window.UHH_DATA = {
    "holder": "International Hockey Wiki",
    "url": "https://internationalhockey.fandom.com/wiki/1906–07_American_ice_hockey_season#Utah",
    "notes": "Season-by-season Utah entries continue year by year."
+  },
+  {
+   "title": "Provo Pioneers",
+   "holder": "International Hockey Wiki",
+   "url": "https://internationalhockey.fandom.com/wiki/Provo_Pioneers",
+   "notes": "Utah Valley Pioneers team history, Winter Garden era."
   }
  ],
  "team_histories": [
@@ -3003,6 +3009,15 @@ window.UHH_DATA = {
    "place": "Hygeia Iceland",
    "confidence": "Reported",
    "notes": "Post-Icelanders senior team."
+  },
+  {
+   "name": "Utah Valley Pioneers / Provo Pioneers",
+   "years": "1962–1967",
+   "level": "Amateur",
+   "place": "Provo",
+   "confidence": "Verified",
+   "notes": "Mostly BYU students, home team of Provo's Winter Garden dome rink in the 1960s; lost 3–2 to the Salt Lake Seagulls there, played in the Utah Amateur Hockey League, later the Provo Steelers (Jan 1963) and Provo Hockey Club.",
+   "source": "https://internationalhockey.fandom.com/wiki/Provo_Pioneers"
   },
   {
    "name": "Salt Lake Golden Eagles",
