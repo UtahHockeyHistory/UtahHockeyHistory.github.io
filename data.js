@@ -631,7 +631,7 @@ window.UHH_DATA = {
    "closed": "unknown",
    "sheets": 0,
    "status": "Lead",
-   "notes": "Named skating rink; whether hockey was played there is still being researched. Named for Joseph William Mellen (1873–1947); hockey games documented there in 1902, including Mellens vs Salt Lake."
+   "notes": "Salt Lake's early hockey home: the Mellen team played here, challenging Heath's team for the state championship in 1902. Named for Joseph William Mellen (1873–1947); hockey games documented there in 1902, including Mellens vs Salt Lake."
   },
   {
    "name": "Park City Parrish Rink",
