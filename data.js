@@ -826,7 +826,7 @@ window.UHH_DATA = {
    "closed": "present",
    "sheets": 1,
    "status": "Operating",
-   "notes": "Golden Eagles 1991–94; Mammoth from 2024."
+   "notes": "Golden Eagles 1991–94; Mammoth from 2024. Professional arena sheet; not available for amateur, youth, or high school hockey."
   },
   {
    "name": "Weber County Ice Sheet",
@@ -856,7 +856,7 @@ window.UHH_DATA = {
    "closed": "present",
    "sheets": 1,
    "status": "Operating",
-   "notes": "Olympic hockey; Grizzlies until 2026."
+   "notes": "Olympic hockey; Grizzlies until 2026. Professional arena sheet; not available for amateur, youth, or high school hockey."
   },
   {
    "name": "Peaks Ice Arena",
@@ -2860,7 +2860,7 @@ window.UHH_DATA = {
   },
   {
    "year": 2025,
-   "sheets": 22
+   "sheets": 21
   }
  ],
  "sources": [
