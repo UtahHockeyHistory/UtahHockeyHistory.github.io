@@ -1115,7 +1115,8 @@ window.UHH_DATA = {
    "place": "Salt Lake City",
    "confidence": "Verified",
    "summary": "Began organizing Salt Lake's first hockey team in winter 1949–50 and remained, with Joe Rogers, the nucleus of the Seagulls. An iron-and-steel businessman, he directed the Utah Amateur Hockey League in 1963. Pictured at Hygeia in 1957.",
-   "source": "https://www.deseret.com/1999/6/12/19450300/obituary-wilford-niederhauser/"
+   "source": "https://www.deseret.com/1999/6/12/19450300/obituary-wilford-niederhauser/",
+   "notes": " Teams: Salt Lake Icelanders and Salt Lake Seagulls."
   },
   {
    "name": "Joe Rogers",
@@ -1124,7 +1125,8 @@ window.UHH_DATA = {
    "place": "Salt Lake City",
    "confidence": "Verified",
    "summary": "Joined Wilf Niederhauser almost immediately in organizing Salt Lake's first hockey team in 1949–50, coached the Seagulls, chaired the Utah Amateur Hockey League in 1963, and planned a peewee hockey program with summer clinics. Pictured at Hygeia in 1957.",
-   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6q86hwx/28708219"
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6q86hwx/28708219",
+   "notes": " Teams: Salt Lake Icelanders and Salt Lake Seagulls."
   },
   {
    "name": "Weldon Shegrud and Bob Shegrud",
@@ -1423,7 +1425,8 @@ window.UHH_DATA = {
    "source_url": "",
    "credit": "Historical photograph",
    "rights": "Public domain era",
-   "publishable": true
+   "publishable": true,
+   "year": 1905
   },
   {
    "title": "Scenes at local rink during game of ice hockey, 1906",
@@ -1432,7 +1435,8 @@ window.UHH_DATA = {
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6349qs7/11745571",
    "credit": "Salt Lake Herald, via Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
+   "publishable": true,
+   "year": 1906
   },
   {
    "category": "Documents",
@@ -1442,7 +1446,8 @@ window.UHH_DATA = {
    "image_url": "assets/1906-herald-facebook.jpg",
    "source_url": "https://newspapers.lib.utah.edu/details?id=11745572",
    "rights": "Public domain / NoC-US",
-   "publishable": true
+   "publishable": true,
+   "year": 1906
   },
   {
    "category": "Documents",
@@ -1452,7 +1457,8 @@ window.UHH_DATA = {
    "image_url": "assets/1906-herald-full-column.jpg",
    "source_url": "https://newspapers.lib.utah.edu/details?id=11745572",
    "rights": "Public domain / NoC-US",
-   "publishable": true
+   "publishable": true,
+   "year": 1906
   },
   {
    "title": "Artificial ice skating rink to be rushed, 1948",
@@ -1461,7 +1467,8 @@ window.UHH_DATA = {
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6nk8d5h/25713258",
    "credit": "Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
+   "publishable": true,
+   "year": 1948
   },
   {
    "title": "The kids have their fling at Hygeia, 1950",
@@ -1470,7 +1477,8 @@ window.UHH_DATA = {
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6159g50/25676792",
    "credit": "Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
+   "publishable": true,
+   "year": 1950
   },
   {
    "title": "Salt Lake Iceland Hockey Club, victorious in 12 starts, 1950",
@@ -1479,7 +1487,8 @@ window.UHH_DATA = {
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6bp51tk/25666772",
    "credit": "Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
+   "publishable": true,
+   "year": 1950
   },
   {
    "title": "S.L. Hockey Club faces rugged Canadian stars, 1952",
@@ -1488,7 +1497,8 @@ window.UHH_DATA = {
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6b043w1/25640734",
    "credit": "Deseret News, via Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
+   "publishable": true,
+   "year": 1952
   },
   {
    "title": "Karl Robinson, Salt Lake's top scoring ace, 1952",
@@ -1497,7 +1507,8 @@ window.UHH_DATA = {
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6b043w1/25640734",
    "credit": "Deseret News, via Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
+   "publishable": true,
+   "year": 1952
   },
   {
    "title": "S.L. Icelanders await go with Montanans, 1954",
@@ -1506,7 +1517,8 @@ window.UHH_DATA = {
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6t48rrb/25569746",
    "credit": "Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
+   "publishable": true,
+   "year": 1954
   },
   {
    "title": "Hygeia Iceland hockey ad, Feb 27–28, 1954",
@@ -1515,7 +1527,8 @@ window.UHH_DATA = {
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6t48rrb/25569746",
    "credit": "Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
+   "publishable": true,
+   "year": 1954
   },
   {
    "title": "Icelander ace Wilf Niederhauser, 1954",
@@ -1524,7 +1537,8 @@ window.UHH_DATA = {
    "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6t48rrb/25569746",
    "credit": "Utah Digital Newspapers",
    "rights": "No Copyright - United States (NoC-US)",
-   "publishable": true
+   "publishable": true,
+   "year": 1954
   },
   {
    "title": "Joe Rogers and Wilf Niederhauser at Hygeia, 1957",
@@ -1533,7 +1547,8 @@ window.UHH_DATA = {
    "source_url": "https://www.facebook.com/OldTimeUtahHockey/posts/pfbid02nozc92ucUnuDnQWm6YWaDLUir5UTDuf7mQnGjv2c292ek4usdkr2GJKtjkwQKrAZl",
    "credit": "Old-Time Utah Hockey",
    "rights": "See source",
-   "publishable": true
+   "publishable": true,
+   "year": 1957
   },
   {
    "title": "Hockey at the Winter Garden, Provo, 1960s",
@@ -1542,7 +1557,8 @@ window.UHH_DATA = {
    "source_url": "https://cdm15999.contentdm.oclc.org/digital/collection/p15999coll20/id/5113",
    "credit": "Brigham Young University, Harold B. Lee Library, L. Tom Perry Special Collections; UA 1029",
    "rights": "Public domain",
-   "publishable": true
+   "publishable": true,
+   "year": 1960
   },
   {
    "category": "Facilities",
@@ -1553,7 +1569,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:Salt_Palace,_aerial_view_-_Salt_Lake_City,_Utah_-_Summer_1978.jpg",
    "rights": "Public domain",
    "credit": "U.S. Forest Service aerial photograph, 1978",
-   "publishable": true
+   "publishable": true,
+   "year": 1978
   },
   {
    "category": "Facilities",
@@ -1564,7 +1581,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:Salt_Palace,_Salt_Lake_City_UT,_July_1990.jpg",
    "rights": "CC BY-SA 4.0",
    "credit": "Photo: Svanbaaren, CC BY-SA 4.0, via Wikimedia Commons",
-   "publishable": true
+   "publishable": true,
+   "year": 1990
   },
   {
    "category": "Facilities",
@@ -1575,7 +1593,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:North-northwest_at_Maverik_Center,_Aug_17.jpg",
    "rights": "CC BY-SA 4.0",
    "credit": "Photo: An Errant Knight, CC BY-SA 4.0, via Wikimedia Commons",
-   "publishable": true
+   "publishable": true,
+   "year": 1997
   },
   {
    "category": "Facilities",
@@ -1586,7 +1605,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:Peaks_Ice_Arena,_Feb_17.jpg",
    "rights": "CC BY-SA 4.0",
    "credit": "Photo: An Errant Knight, CC BY-SA 4.0, via Wikimedia Commons",
-   "publishable": true
+   "publishable": true,
+   "year": 1998
   },
   {
    "category": "Facilities",
@@ -1597,7 +1617,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:E_Center_outside_2002.jpg",
    "rights": "CC BY-SA 2.0",
    "credit": "Photo: Dave O, CC BY-SA 2.0, via Wikimedia Commons",
-   "publishable": true
+   "publishable": true,
+   "year": 2002
   },
   {
    "category": "Events",
@@ -1608,7 +1629,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:Olympic_hockey_game_peaks_arena.jpg",
    "rights": "CC BY-SA 2.0",
    "credit": "Photo: Dave O, CC BY-SA 2.0, via Wikimedia Commons",
-   "publishable": true
+   "publishable": true,
+   "year": 2002
   },
   {
    "category": "Events",
@@ -1619,7 +1641,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:E_center_interior_2002_olympic_venue.jpg",
    "rights": "CC BY-SA 2.0",
    "credit": "Photo: Dave O, CC BY-SA 2.0, via Wikimedia Commons",
-   "publishable": true
+   "publishable": true,
+   "year": 2002
   },
   {
    "category": "Facilities",
@@ -1630,7 +1653,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:Utah_Olympic_Oval_(USA).jpg",
    "rights": "CC BY-SA 2.0",
    "credit": "Photo: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons",
-   "publishable": true
+   "publishable": true,
+   "year": 2002
   },
   {
    "category": "Events",
@@ -1641,7 +1665,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:2002_Winter_Olympics_flame.jpg",
    "rights": "Public domain",
    "credit": "U.S. Navy photo by Preston Keres",
-   "publishable": true
+   "publishable": true,
+   "year": 2002
   },
   {
    "category": "Teams",
@@ -1652,7 +1677,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:Doull1_(50471748321).jpg",
    "rights": "CC BY 2.0",
    "credit": "Photo: TheAHL, CC BY 2.0, via Wikimedia Commons",
-   "publishable": true
+   "publishable": true,
+   "year": 2004
   },
   {
    "category": "Teams",
@@ -1663,7 +1689,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:The_E_Center_(387048493).jpg",
    "rights": "CC BY-SA 2.0",
    "credit": "Photo: Mark Mauno, CC BY-SA 2.0, via Wikimedia Commons",
-   "publishable": true
+   "publishable": true,
+   "year": 2007
   },
   {
    "category": "Facilities",
@@ -1674,7 +1701,8 @@ window.UHH_DATA = {
    "source_url": "https://commons.wikimedia.org/wiki/File:Delta_Center_2023.jpg",
    "rights": "CC BY-SA 4.0",
    "credit": "Photo: Lomrjyo, CC BY-SA 4.0, via Wikimedia Commons",
-   "publishable": true
+   "publishable": true,
+   "year": 2023
   },
   {
    "title": "Hockey looms on Intermountain scene",
@@ -3235,11 +3263,12 @@ window.UHH_DATA = {
   },
   {
    "name": "Salt Lake City Seagulls",
-   "years": "1958–1961",
+   "years": "c. 1959–1969",
    "level": "Senior/amateur",
    "place": "Hygeia Iceland",
    "confidence": "Reported",
-   "notes": "Post-Icelanders senior team."
+   "notes": "Post-Icelanders senior team organized by Wilf Niederhauser and Joe Rogers; traveled 8,000 miles a year, home games at Winter Garden in the Utah Amateur Hockey League from 1963.",
+   "source": "https://icehockey.fandom.com/wiki/Salt_Lake_City_Seagulls"
   },
   {
    "name": "Utah Valley Pioneers / Provo Pioneers",
