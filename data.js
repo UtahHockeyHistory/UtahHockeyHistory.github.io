@@ -19,6 +19,15 @@ window.UHH_DATA = {
    "source": "https://history.utah.gov/digital-collections"
   },
   {
+   "date": "Jan 19, 1902",
+   "title": "Tingles win; Mellen challenges Heath for state championship",
+   "place": "Salt Lake City",
+   "category": "Teams",
+   "confidence": "Verified",
+   "summary": "The Salt Lake Tribune reports the Tingles beat the Salt Lake team 2–0 on the Tenth South rink, Fred Foulger and H. Hartley scoring. Bert Margetts, captain of the Mellen team, challenges Manager Heath's team for the state championship and a $25 side bet at Mellen's rink; Manager Tingle accepts a Heath challenge, also $25. At least five Salt Lake teams are active: Tingles, Salt Lakes, Mellens, Heath's, and Lamplighters, with Mellens vs Salt Lake that afternoon on Mellen's pond.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6df822g/13523022"
+  },
+  {
    "date": "Dec 23, 1905",
    "title": "Skating race at the Mellen Rink",
    "place": "Salt Lake City",
