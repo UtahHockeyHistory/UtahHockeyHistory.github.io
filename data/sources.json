@@ -208,5 +208,29 @@
     "holder": "Ice Hockey Wiki",
     "url": "https://icehockey.fandom.com/wiki/Salt_Lake_City_Seagulls",
     "notes": "Team history of Niederhauser and Rogers' Seagulls; verify against newspaper sources."
+  },
+  {
+    "title": "Hygeia Iceland",
+    "holder": "Ice Hockey Wiki",
+    "url": "https://icehockey.fandom.com/wiki/Hygeia_Iceland",
+    "notes": "Rink history; verify against newspaper sources."
+  },
+  {
+    "title": "Salt Lake Golden Eagles",
+    "holder": "Ice Hockey Wiki",
+    "url": "https://icehockey.fandom.com/wiki/Salt_Lake_Golden_Eagles",
+    "notes": "Team history; verify against newspaper sources."
+  },
+  {
+    "title": "Salt Lake Tribune archive article",
+    "holder": "Salt Lake Tribune",
+    "url": "https://archive.sltrib.com/article.php?id=3234450&itype=CMSID",
+    "notes": "Tribune archive piece on Utah hockey history."
+  },
+  {
+    "title": "Salt Palace history (Tribune archive)",
+    "holder": "Salt Lake Tribune",
+    "url": "https://archive.sltrib.com/article.php?id=2678606&itype=CMSID",
+    "notes": "Tribune archive article on the Salt Palace."
   }
 ]
