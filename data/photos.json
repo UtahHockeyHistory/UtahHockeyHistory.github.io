@@ -195,6 +195,26 @@
     "year": 1978
   },
   {
+    "title": "Hygeia Iceland interior",
+    "year": 1980,
+    "description": "Inside Hygeia Iceland, Sugar House.",
+    "image_url": "assets/hygeia-interior.png",
+    "source_url": "https://www.abc4.com/news/wirth/do-you-remember-hygeia-iceland",
+    "credit": "ABC4 Utah",
+    "rights": "See source",
+    "publishable": true
+  },
+  {
+    "title": "Hygeia Iceland exterior",
+    "year": 1980,
+    "description": "Hygeia Iceland entrance in winter, Sugar House.",
+    "image_url": "assets/hygeia-exterior.png",
+    "source_url": "https://www.abc4.com/news/wirth/do-you-remember-hygeia-iceland",
+    "credit": "ABC4 Utah",
+    "rights": "See source",
+    "publishable": true
+  },
+  {
     "category": "Facilities",
     "query": "The Salt Palace, 1990",
     "title": "The Salt Palace, 1990",
