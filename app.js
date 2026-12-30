@@ -25,7 +25,7 @@ document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ closeDetail(); c
 const detailAttr = html => ` data-detail="${esc(html)}" tabindex="0" role="button" aria-label="Open details"`;
 
 const EVENT_IMAGES = [
-  [/1906|first game|shinny/i,'assets/1906-herald-full-column.jpg'],
+  [/1906|University Club|Salt Lake High School/i,'assets/1906-herald-full-column.jpg'],
   [/golden eagles|salt palace/i,'assets/salt-palace-1990.jpg'],
   [/olympic|2002|cauldron/i,'assets/olympic-cauldron-2002.jpg'],
   [/grizzlies|turner cup/i,'assets/doug-doull-grizzlies-2004.jpg'],
@@ -35,7 +35,7 @@ const EVENT_IMAGES = [
   [/peaks ice arena/i,'assets/peaks-arena-2017.jpg'],
   [/maverik|e center|west valley/i,'assets/maverik-center-2017.jpg'],
 ];
-const eventImage = e => (EVENT_IMAGES.find(([re])=>re.test(e.title+' '+e.summary+' '+e.place))||[])[1];
+const eventImage = e => e.image || (EVENT_IMAGES.find(([re])=>re.test(e.title+' '+e.summary+' '+e.place))||[])[1];
 const yearOf = e => { const m=String(e.date).match(/(1[89]\d\d|20\d\d)/); return m?+m[1]:0; };
 
 function eventHtml(e){
@@ -54,7 +54,7 @@ function renderEvents(){
 }
 function renderTeaser(){
   if(!$('eventTeaser')) return;
-  const picks=[1906,1949,1957,1963,1969,1996,2002,2024];
+  const picks=[1895,1906,1949,1963,1969,1996,2002,2024];
   const chosen=picks.map(y=>D.events.find(e=>yearOf(e)===y)).filter(Boolean);
   $('eventTeaser').innerHTML=chosen.map(eventHtml).join('');
 }
@@ -102,7 +102,7 @@ function renderChart(){
 }
 function renderGallery(){
   if(!$('photoGrid')) return;
-  $('photoGrid').innerHTML=D.photos.filter(x=>x.publishable).map(x=>`<article>
+  $('photoGrid').innerHTML=D.photos.filter(x=>x.publishable).slice().sort((a,b)=>(a.year||9999)-(b.year||9999)).map(x=>`<article>
     <a href="${esc(x.source_url||x.image_url)}"><img loading="lazy" src="${esc(x.image_url)}" alt="${esc(x.title)}"></a>
     <div class="photo-body"><h3>${esc(x.title)}</h3><p>${esc(clip(x.description||'',160))}</p>
     <p class="meta">${esc(x.credit||x.rights)}</p>${sourceLink(x.source_url,'View original')}</div></article>`).join('');
