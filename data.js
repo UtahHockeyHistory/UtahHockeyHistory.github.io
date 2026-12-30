@@ -11,12 +11,13 @@ window.UHH_DATA = {
   },
   {
    "date": "Dec 28, 1895",
-   "title": "Park City hockey club forms for New Year's shinty game",
-   "place": "Park City",
-   "category": "Teams",
+   "title": "Park City hockey club announces New Year's Day game",
+   "place": "Park City — old Kidder rink",
+   "category": "Origins",
    "confidence": "Verified",
-   "summary": "A hockey club forms in Park City, with a game like shinty to be played on New Year's Day — the earliest Utah hockey club yet documented.",
-   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6669gfg/8320841"
+   "summary": "The Park Record's “Park Float” town-news column reported that a hockey club had been organized at Christmas by Joe Franklin, Oscar Lowe, John Lowe, W. G. Thees, H. W. Perry, R. Widdison, and George M. Douglas. The club planned its first game for New Year's Day, Jan. 1, 1896, between two picked teams. The paper compared hockey with “the old fashioned sport of shinty” and said it was enjoyed “with great relish by both gents and ladies.” An adjacent announcement placed a speed-skating contest at the old Kidder rink that afternoon between 3 and 4 o'clock, with pairs of nickel-steel skates for the “swiftest lady” and “speediest gentleman,” and a hockey match during the same hour. The wording suggests hockey was already familiar in Park City before the club organized. The scheduled game fell three days before Utah statehood on Jan. 4, 1896, making this the earliest reported hockey game in Utah yet documented.",
+   "source": "https://newspapers.lib.utah.edu/ark:/87278/s6669gfg/8320841",
+   "image": "assets/park-city-hockey-club-1895.png"
   },
   {
    "date": "c. 1900",
@@ -1063,7 +1064,7 @@ window.UHH_DATA = {
    "role": "Early player",
    "years": "1906",
    "place": "Salt Lake City",
-   "summary": "Scored twice for Salt Lake High School in Utah's earliest known organized game.",
+   "summary": "Scored twice for Salt Lake High School in the Jan. 6, 1906 University Club–Salt Lake High School game.",
    "confidence": "Verified",
    "source": "https://newspapers.lib.utah.edu/details?id=11745572"
   },
@@ -1422,6 +1423,16 @@ window.UHH_DATA = {
   }
  ],
  "photos": [
+  {
+   "title": "Park City hockey club announcement, 1895",
+   "description": "Park Record, Dec. 28, 1895, p. 3, “Park Float”: Joe Franklin, Oscar Lowe, John Lowe, W. G. Thees, H. W. Perry, R. Widdison, and George M. Douglas organized a hockey club at Christmas and planned a New Year's Day game between two picked teams. An adjacent notice put a 3–4 p.m. speed-skating contest and hockey match at Park City's old Kidder rink. The scheduled Jan. 1, 1896 game came three days before Utah statehood.",
+   "image_url": "assets/park-city-hockey-club-1895.png",
+   "source_url": "https://newspapers.lib.utah.edu/ark:/87278/s6669gfg/8320841",
+   "credit": "Park Record, via Utah Digital Newspapers",
+   "rights": "No Copyright - United States (NoC-US)",
+   "publishable": true,
+   "year": 1895
+  },
   {
    "title": "Skaters at Mellon's, 1905",
    "description": "Skaters, including children with hockey sticks, on Mellen's Pond in Salt Lake City, 1905, train and Wasatch behind.",
@@ -2873,6 +2884,18 @@ window.UHH_DATA = {
    "holder": "Marriott Library",
    "url": "https://newspapers.lib.utah.edu/",
    "notes": "Millions of Utah newspaper pages, including 1906 Herald and rink coverage."
+  },
+  {
+   "title": "Park City hockey club announcement — Park Record, Dec. 28, 1895",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6669gfg/8320841",
+   "notes": "“Park Float,” p. 3: Christmas organization of the Park City hockey club and its scheduled New Year's Day game, three days before Utah statehood."
+  },
+  {
+   "title": "A Skating Contest for Speed — Park Record, Dec. 28, 1895",
+   "holder": "Utah Digital Newspapers",
+   "url": "https://newspapers.lib.utah.edu/ark:/87278/s6669gfg/8320844",
+   "notes": "Adjacent p. 3 announcement: New Year's Day speed-skating contest at Park City's old Kidder rink, 3–4 p.m., with a hockey match during the same hour."
   },
   {
    "title": "Ida Shimizu Tateoka Photograph Collection P0923",
