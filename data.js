@@ -196,8 +196,7 @@ window.UHH_DATA = {
    "place": "Salt Lake City",
    "category": "Teams",
    "confidence": "Reported",
-   "summary": "Senior/amateur hockey anchored at Hygeia, with Logan, Provo and college opponents by the early 1950s.",
-   "source": "https://newspapers.lib.utah.edu/"
+   "summary": "Senior/amateur hockey anchored at Hygeia, with Logan, Provo and college opponents by the early 1950s."
   },
   {
    "date": "Feb 1949",
@@ -277,8 +276,7 @@ window.UHH_DATA = {
    "place": "Logan / Salt Lake City",
    "category": "College",
    "confidence": "Reported",
-   "summary": "College hockey in Logan by 1953.",
-   "source": "https://newspapers.lib.utah.edu/"
+   "summary": "College hockey in Logan by 1953."
   },
   {
    "date": "1954",
@@ -286,8 +284,7 @@ window.UHH_DATA = {
    "place": "Utah–Idaho–Wyoming–Montana",
    "category": "Teams",
    "confidence": "Reported",
-   "summary": "Iceland, Logan, Idaho Falls, Jackson Hole and Montana School of Mines formed a regional loop.",
-   "source": "https://newspapers.lib.utah.edu/"
+   "summary": "Iceland, Logan, Idaho Falls, Jackson Hole and Montana School of Mines formed a regional loop."
   },
   {
    "date": "1954",
@@ -340,8 +337,7 @@ window.UHH_DATA = {
    "place": "Salt Lake City",
    "category": "Teams",
    "confidence": "Reported",
-   "summary": "Senior team succeeds the Icelanders at Hygeia.",
-   "source": "https://newspapers.lib.utah.edu/"
+   "summary": "Senior team succeeds the Icelanders at Hygeia."
   },
   {
    "date": "1961",
@@ -434,13 +430,12 @@ window.UHH_DATA = {
    "source": "https://thehockeynews.com/hockey-history/history/golden-eagles-brought-pro-hockey-to-utah"
   },
   {
-   "date": "c. 1974",
+   "date": "Feb 7, 1975",
    "title": "Bountiful Recreation Center / “Bountiful Bubble”",
    "place": "Bountiful",
    "category": "Rinks",
    "confidence": "Reported",
-   "summary": "Start year inferred from later reporting; replaced by South Davis Recreation Center in 2007.",
-   "source": "https://newspapers.lib.utah.edu/"
+   "summary": "The Bountiful ice rink reportedly opened February 7, 1975; it was replaced by South Davis Recreation Center in 2007."
   },
   {
    "date": "Dec 24, 1976",
@@ -592,8 +587,7 @@ window.UHH_DATA = {
    "place": "Park City / Bountiful",
    "category": "Rinks",
    "confidence": "Reported",
-   "summary": "Olympic legacy spreads beyond the Wasatch Front core.",
-   "source": "https://newspapers.lib.utah.edu/"
+   "summary": "Olympic legacy spreads beyond the Wasatch Front core."
   },
   {
    "date": "2013",
@@ -803,7 +797,7 @@ window.UHH_DATA = {
    "name": "Bountiful Bubble",
    "place": "Bountiful",
    "type": "Indoor",
-   "opened": "c. 1974",
+   "opened": "Feb 7, 1975",
    "closed": "2006",
    "sheets": 1,
    "status": "Lost",
@@ -2826,40 +2820,40 @@ window.UHH_DATA = {
    "sheets": 4
   },
   {
-   "year": 1974,
+   "year": 1975,
    "sheets": 5
   },
   {
-   "year": 1986,
-   "sheets": 4
+   "year": 1987,
+   "sheets": 5
   },
   {
-   "year": 1989,
-   "sheets": 5
+   "year": 1991,
+   "sheets": 6
   },
   {
    "year": 1994,
-   "sheets": 5
+   "sheets": 4
   },
   {
    "year": 1997,
-   "sheets": 7
+   "sheets": 6
   },
   {
    "year": 1998,
-   "sheets": 9
+   "sheets": 8
   },
   {
    "year": 1999,
-   "sheets": 10
+   "sheets": 9
   },
   {
    "year": 2001,
-   "sheets": 14
+   "sheets": 13
   },
   {
    "year": 2002,
-   "sheets": 16
+   "sheets": 14
   },
   {
    "year": 2007,
@@ -2871,7 +2865,7 @@ window.UHH_DATA = {
   },
   {
    "year": 2024,
-   "sheets": 19
+   "sheets": 18
   },
   {
    "year": 2025,
