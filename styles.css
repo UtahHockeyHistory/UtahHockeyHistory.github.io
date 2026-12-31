@@ -313,3 +313,4 @@ input:focus,select:focus{outline:2px solid var(--mammoth);outline-offset:1px}
 }
 .future-chart-card,.map-card,.age-card{min-width:0}
 .line-chart,.us-map-wrap{max-width:100%}
+.org-table-wrap{margin-top:1rem}.org-table{min-width:760px}.org-table td:first-child{width:18%}.org-table td:nth-child(2){width:22%;white-space:normal}.org-table td:nth-child(3){white-space:normal}
